@@ -13,6 +13,11 @@ from langchain_core.language_models.chat_models import BaseChatModel
 
 from app.config import get_settings, load_params
 
+OLLAMA_CONTEXT_TOKENS = 8192
+# Chặn vòng lặp sinh vô hạn (đã gặp ở Llama 3.1/Mistral: >100k ký tự, ~13 phút/câu);
+# câu trả lời hợp lệ dài nhất quan sát được < 2.000 ký tự, tức dưới ~700 token.
+OLLAMA_MAX_OUTPUT_TOKENS = 1024
+
 
 class ModelConfigError(ValueError):
     """Key mô hình không tồn tại hoặc thiếu API key."""
@@ -112,7 +117,8 @@ def get_chat_model(key: str, temperature: float = 0.1) -> BaseChatModel:
             model=config["model"],
             base_url=settings.ollama_base_url,
             temperature=temperature,
-            num_ctx=8192,
+            num_ctx=OLLAMA_CONTEXT_TOKENS,
+            num_predict=OLLAMA_MAX_OUTPUT_TOKENS,
             reasoning=False,
         )
     if provider == "google":
