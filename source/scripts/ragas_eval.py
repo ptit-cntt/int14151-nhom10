@@ -35,6 +35,7 @@ def build_pipeline(llm_key: str, embedding_key: str, prompt_ref: str = "producti
         persist_dir=settings.chroma_dir,
         embedding_key=embedding_key,
         top_k=rag["top_k"],
+        contextual_header=rag.get("contextual_header", False),
     )
 
 
@@ -101,7 +102,7 @@ def score_with_ragas(records: list[dict], judge_llm_key: str, judge_embedding_ke
     embeddings = LangchainEmbeddingsWrapper(get_embeddings(judge_embedding_key))
     result = evaluate(
         dataset,
-        metrics=[Faithfulness(), AnswerRelevancy(), ContextPrecision(), ContextRecall()],
+        metrics=[Faithfulness(), AnswerRelevancy(strictness=1), ContextPrecision(), ContextRecall()],
         llm=judge,
         embeddings=embeddings,
         run_config=RunConfig(max_workers=8, timeout=180, max_retries=5),
