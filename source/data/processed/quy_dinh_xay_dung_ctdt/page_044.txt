@@ -1,0 +1,31 @@
+TT Các kỹ năng mềm Mức độ cần thiết Mức độ đạt được các kỹ năng
+1. Không cần thiết - 2. Ít cần thiết - 3. Không biết - 4. Cần thiết - 5. Rất cần thiết
+1.Biết - 2. Tham gia - 3. Hiểu và giải thích - 4. Thực hành thành thạo - 5. Lãnh đạo và sáng tạo
+
+1 Các kỹ năng cá nhân 1.1.............. 1 2 3 4 5 1 2 3 4 5
+1.2.............. 1 2 3 4 5 1 2 3 4 5
+1.n..............
+
+2 Làm việc theo nhóm 2.1.............. 1 2 3 4 5 1 2 3 4 5
+2.2.............. 1 2 3 4 5 1 2 3 4 5
+2.n..............
+
+3 Quản lý và lãnh đạo 3.1.............. 1 2 3 4 5 1 2 3 4 5
+3.2.............. 1 2 3 4 5 1 2 3 4 5
+3.n..............
+
+4 Kỹ năng giao tiếp 4.1.............. 1 2 3 4 5 1 2 3 4 5
+4.2.............. 1 2 3 4 5 1 2 3 4 5
+4.n..............
+
+5 Kỹ năng giao tiếp sử dụng ngoại ngữ 5.1.............. 1 2 3 4 5 1 2 3 4 5
+5.2.............. 1 2 3 4 5 1 2 3 4 5
+5.n..............
+
+18. Ngoài các kỹ năng mềm với nhau đã được liệt kê trong câu hỏi 17, theo Ông/bà, sinh viên tốt nghiệp ngành ............... ra trường cần có thêm các kỹ năng mềm nào?
+Xin ghi rõ các kỹ năng cứng đó:
+
+Phần 4 – Đánh giá tự chủ và trách nhiệm cần có của các sinh viên ngành ..............
+
+19. Quý Ông/Bà đánh giá như thế nào về mức độ cần thiết của tính tự chủ và trách nhiệm sau đây đối với sinh viên tốt nghiệp ngành ...............? (Khoanh tròn vào mức độ lựa chọn)
+- Theo quý Ông/Bà, sinh viên tốt nghiệp ngành ............... đang làm việc ở doanh nghiệp/tổ chức của quý Ông/Bà nếu có đã đạt được tính tự chủ và trách nhiệm ở mức độ nào? (Khoanh tròn vào mức độ lựa chọn)

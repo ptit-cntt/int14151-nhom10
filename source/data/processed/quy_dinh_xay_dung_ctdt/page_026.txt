@@ -1,0 +1,22 @@
+```markdown
+## Chương trình đào tạo
+
+### b) Chuẩn đầu ra cấp chương trình (Program Outcomes)
+
+Chuẩn đầu ra cấp chương trình bao gồm có hai nội dung: (1) chuyển hóa hay sắp đặt chuẩn tốt nghiệp vào chương trình đào tạo và (2) thiết kế chuẩn đầu ra của chương trình đào tạo theo mục tiêu của chương trình đào tạo theo ngành. Để xây dựng chuẩn đầu ra cho CTĐT, cần bắt đầu với mục tiêu: những gì cần đạt được, những gì là trọng tâm, những gì là bối cảnh của chương trình, của ngành đào tạo.
+
+### c) Chuẩn đầu ra môn học (Course Outcomes)
+
+Chuẩn đầu ra môn học là năng lực dự kiến người học làm được sau khi hoàn thành một môn học mà trước đó họ không thể thực hiện được và để chứng tỏ về kiến thức, sự hiểu biết, kỹ năng hay năng lực của người học. Khác với mục đích hay mục tiêu của môn học, chuẩn đầu ra môn học phải cụ thể, đo lường được, có thể đạt được, thực tế và phù hợp với thời lượng học tập.
+
+**Ví dụ cụ thể:**
+
+| Mục đích/mục tiêu | Chuẩn đầu ra |
+|------------------|---------------|
+| 1. Cung cấp kiến thức về chuyển động học và động học của thiết bị và những khái niệm cơ sở về phân tích ứng suất nén và ứng suất kéo. | 1. Diễn đạt được các nguyên lý cơ bản về chuyển động học và động học của thiết bị và những khái niệm cơ sở về phân tích ứng suất nén và ứng suất kéo. |
+| 2. Phát triển tư duy phân tích về chuyển động học và động học, và ứng xử đàn dẻo của các chi tiết máy dưới chế độ có tải. | 2. Giải quyết các vấn đề cơ khí liên quan đến tải trọng và chuyển động trên cơ sở các nguyên lý. |
+| 3. Lựa chọn nguyên lý thích hợp để tìm ra giải pháp cho các vấn đề cơ khí. | 3. Lựa chọn nguyên lý thích hợp để tìm ra giải pháp cho các vấn đề cơ khí. |
+| 4. Trình bày các phân tích và kết quả thí nghiệm theo định dạng phù hợp với một báo cáo mà người tốt nghiệp ngành kỹ thuật có thể nắm bắt và đạt được những kết quả tương tự. | 4. Trình bày các phân tích và kết quả thí nghiệm theo định dạng phù hợp với một báo cáo mà người tốt nghiệp ngành kỹ thuật có thể nắm bắt và đạt được những kết quả tương tự. |
+
+### 3. Quy trình xây dựng và phát triển chuẩn đầu ra chương trình đào tạo
+```

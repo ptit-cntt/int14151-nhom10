@@ -1,0 +1,43 @@
+Chương 3
+
+6. Học liệu
+
+6.1 Học liệu bắt buộc: ghi theo thứ tự ưu tiên (tên tác giả, tên sách, nhà xuất bản, năm xuất bản, nơi có tài liệu này, website...)
+
+6.2 Học liệu tham khảo: ghi theo thứ tự ưu tiên (tên tác giả, tên sách, nhà xuất bản, năm xuất bản, nơi có tài liệu này, website...)
+
+7. Hình thức tổ chức dạy học
+
+7.1 Lịch trình chung
+
+| Nội dung | Hình thức tổ chức dạy học | Tổng số |
+| --- | --- | --- |
+|  | Lên lớp |  |
+|  | Lý thuyết | BT | TN-TH | Tự học |  |
+| Nội dung 1: |  |  |  |  |  |
+| Nội dung 2: |  |  |  |  |  |
+| Nội dung 3: |  |  |  |  |  |
+| Nội dung 4: |  |  |  |  |  |
+| Nội dung 5: |  |  |  |  |  |
+| Nội dung 6: |  |  |  |  |  |
+| Nội dung 7: |  |  |  |  |  |
+| Nội dung 8: |  |  |  |  |  |
+| Nội dung 9: |  |  |  |  |  |
+| Nội dung 10: |  |  |  |  |  |
+| ... |  |  |  |  |  |
+| Tổng cộng: |  |  |  |  |  |
+
+7.2 Lịch trình tổ chức dạy học cụ thể
+
+(Lịch trình tổ chức dạy học cụ thể này được thiết kế cho từng nội dung ứng với 1 tuần học; Lịch trình tổ chức dạy học được thiết kế chuẩn là 15 tuần, trong các trường hợp đặc biệt thì Lịch trình tổ chức dạy học có thể rút ngắn hơn 15 tuần theo thực tế phù hợp với kế hoạch đào tạo)
+
+Tuần 1, Nội dung:
+
+| Hình thức tổ chức dạy học | Thời lượng (tiết) | Nội dung chính | Yêu cầu đối với sinh viên | Ghi chú |
+| --- | --- | --- | --- | --- |
+| Lý thuyết | ... | ... | ... |  |
+| Bài tập/Chữa bài tập/Thảo luận | ... | ... | ... |  |
+| Thực hành/Thí nghiệm | ... | ... | ... | Tại địa điểm: ... |
+| Tự học/Tự nghiên cứu | ... | ... | ... |  |
+
+Tuần 2, Nội dung:

@@ -1,0 +1,30 @@
+PHỤ LỤC 1. QUY TRÌNH THIẾT KẾ VÀ PHÁT TRIỂN CHƯƠNG TRÌNH ĐÀO TẠO
+
+1. CÁC THÀNH PHẦN CỦA CHƯƠNG TRÌNH ĐÀO TẠO
+
+| Mục tiêu CTĐT | Ý tưởng thiết kế CTĐT | Khung CTĐT |
+| --- | --- | --- |
+| ... | ... | 1 |
+| ... | ... | 3 |
+| ... | ... | 4 |
+| ... | ... | ... |
+
+| Chuẩn đầu ra CTĐT | Ma trận các MH | Đề cương MH |
+| --- | --- | --- |
+| 1.1<br>1.2<br>2.1<br>2.1.1<br>2.1.2<br>3.1<br>3.1.1 | ... | ... |
+
+Hình 1. Các thành phần của chương trình đào tạo
+
+2. QUY TRÌNH THIẾT KẾ VÀ PHÁT TRIỂN CHƯƠNG TRÌNH ĐÀO TẠO
+
+| (1) Tuyển bổ mục tiêu CTĐT | (3) Hình thành ý tưởng thiết kế CTĐT | (4) Thiết kế khung CTĐT |
+| --- | --- | --- |
+| ... | ... | ... |
+
+| (2) Xây dựng và phê chuẩn đầu ra CTĐT | (5) Thiết lập ma trận các MH | (6) Thiết kế đề cương MH |
+| --- | --- | --- |
+| 1.1<br>1.2<br>...<br>2.1<br>2.1.1<br>2.1.2<br>3.1<br>3.1.1<br>... | ... | ... |
+
+Hình 2. Quy trình thiết kế và phát triển chương trình đào tạo
+
+(Nguồn: Johan Malqvist, Soren Ostlund, Kristina Edstrom, Intergrate Program Descriptions – A Tool for Communicating Goals and Design of CDIO Programs, 2nd International CDIO Conference, Linkoping University, Linkoping, Sweden, June 13 to 14, 2006)

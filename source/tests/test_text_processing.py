@@ -42,3 +42,17 @@ def test_split_documents_same_input_stable_ids():
     first = split_documents([page], 100, 0)[0].metadata["chunk_id"]
     second = split_documents([page], 100, 0)[0].metadata["chunk_id"]
     assert first == second
+
+
+def test_split_documents_chunk_starting_mid_article_keeps_previous_article():
+    pages = [
+        _page("Điều 16. Cảnh báo kết quả học tập\nNội dung điều 16 phần đầu.", 1),
+        _page("tiếp nội dung điều 16 trên trang sau.\n**Điều 17.** Buộc thôi học\nNội dung.", 2),
+    ]
+    chunks = split_documents(pages, 500, 0)
+    assert chunks[-1].metadata["article"].startswith("Điều 16")
+
+
+def test_split_documents_markdown_bold_heading_parsed():
+    chunks = split_documents([_page("**Điều 9.** Học phí\nMức thu theo tín chỉ.")], 200, 0)
+    assert chunks[0].metadata["article"] == "Điều 9. Học phí"

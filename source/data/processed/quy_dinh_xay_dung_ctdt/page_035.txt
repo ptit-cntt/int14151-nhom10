@@ -1,0 +1,38 @@
+Từ số liệu khảo sát, phân tích và thống kê; tiến hành thảo luận về từng chủ đề chuẩn đầu ra để xem xét, đánh giá, quyết định về trình độ/mức độ năng lực mong muốn (từ 0 đến 5) đối với từng chủ đề chuẩn đầu ra. Phạm vi trình độ năng lực mong muốn này được phân thành 6 khoảng tương ứng với sáu nhóm theo phân loại Bloom.
+
+**Cụ thể:**
+
+| Nhóm | Trình độ năng lực mong muốn (NLMM) | Ý nghĩa |
+|------|----------------------------------|---------|
+| 1.   | Knowledge                        | 0.0 → 2.0 | Có hiểu qua/có nghe qua |
+| 2.   | Comprehension                    | 2.0 → 3.0 | Có hiểu biết/có thể tham gia |
+| 3.   | Application                      | 3.0 → 3.5 | Có khả năng ứng dụng |
+| 4.   | Analysis                         | 3.5 → 4.0 | Có khả năng phân tích |
+| 5.   | Synthesis                        | 4.0 → 4.5 | Có khả năng tổng hợp |
+| 6.   | Evaluation                       | 4.5 → 5.0 | Có khả năng đánh giá |
+
+**Ví dụ minh họa:**
+
+| 1. | NLMM | Chuẩn về kiến thức |
+|----|------|---------------------|
+| 1.1 | (4.0) | Kiến thức khoa học tự nhiên |
+| 1.1.1 | (4.0) | Giải tích |
+| 1.1.2 | (3.5) | Đại số |
+| 1.1.3 | (3.5) | Xác suất thống kê |
+| 1.1.4 | (3.5) | Vật lý và thí nghiệm |
+
+**8. Xác định và phát biểu khái quát chuẩn đầu ra**
+
+a) Mỗi nội dung chuẩn đầu ra được xem xét và lựa chọn để phát biểu khái quát chuẩn đầu ra. Nội dung chuẩn đầu ra được bắt đầu bằng động từ chủ động để đảm bảo có thể đánh giá được. Các động từ chủ động lựa chọn từ phân loại Bloom.
+
+b) Bảng các động từ theo phân loại Bloom thích hợp cho các chủ đề Kỹ thuật
+
+| Cấp độ - Nhóm | Động từ |
+|----------------|---------|
+| Biết: Khả năng nhớ lại những thông tin từ tài liệu đã học |
+| 1              | Nhận biết (Recognize) | Đặt nhãn, đặt tên, nhận biết, nhớ lại, nhấn mạnh, lựa chọn (label, name, recognize, recall, underline, select) |
+|                | Liệt kê (List)       | Liệt kê, ghi chép, lặp lại, bắt chước, phát biểu, thuật lại, phác thảo (List, record, repeat, reproduce, state, recite, outline) |
+|                | Mô tả (Describe)     | Định nghĩa, mô tả (define, describe) |
+|                | Liên kết (Match)      | Sắp xếp, liên kết, xếp đặt theo thứ tự, liên hệ, xác định, chỉ ra (arrange, match, order, relate, identify, point out) |
+| Hiểu: Khả năng nắm được ý nghĩa các tài liệu đã học |
+| 2              | Xác định & phân loại   | Sắp xếp, phân loại, nhận diện, chỉ ra, xác định vị trí, phân hạng (arrange, classify, identify, indicate, locate, sort) |

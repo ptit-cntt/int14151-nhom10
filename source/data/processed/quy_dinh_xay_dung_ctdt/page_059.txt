@@ -1,0 +1,51 @@
+Điểm đạt
+
+Thang điểm 10 (điểm thành phần)
+Từ 9,0 đến 10,0 A+ 4,0
+Từ 8,5 đến 8,9 A 3,7
+Từ 8,0 đến 8,4 B+ 3,5
+Từ 7,0 đến 7,9 B 3,0
+Từ 6,5 đến 6,9 C+ 2,5
+Từ 5,5 đến 6,4 C 2,0
+Từ 5,0 đến 5,5 D+ 1,5
+Từ 4,0 đến 4,9 D 1,0
+
+Không đạt Dưới 4,0 F 0,0
+
+Thang điểm 4
+Điểm chữ Điểm số
+A+ 4,0
+A 3,7
+B+ 3,5
+B 3,0
+C+ 2,5
+C 2,0
+D+ 1,5
+D 1,0
+
+F 0,0
+
+7. NỘI DUNG CHƯƠNG TRÌNH ĐÀO TẠO
+
+7.1 Cấu trúc chương trình đào tạo
+
+STT Khối kiến thức Số tín chỉ
+1. Kiến thức giáo dục đại cương
+1.1 Khối kiến thức chung
+1.1.1 Lý luận chính trị
+1.1.2 Tiếng Anh
+1.1.3 Tin học
+1.2 Khối kiến thức khoa học cơ bản/khoa học xã hội
+2. Kiến thức giáo dục chuyên nghiệp
+2.1 Khối kiến thức cơ sở (nhóm ngành và ngành)
+2.2 Khối kiến thức chuyên chuyên ngành
+2.3 Thực tập và Tốt nghiệp
+
+7.2 Nội dung chương trình đào tạo
+
+7.2.1 Khối kiến thức chung
+
+TT Tên môn học/học phần Mã số Số tín chỉ Lên lớp (tiết) Lý thuyết Bài tập Thí nghiệm/Thực hành (tiết) Tự học (tiết) Mã số môn học tiên quyết
+Cộng
+
+7.2.2 Khối kiến thức khoa học cơ bản/khoa học xã hội

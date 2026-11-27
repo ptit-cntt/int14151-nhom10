@@ -1,0 +1,20 @@
+```markdown
+| TT | Phẩm chất đạo đức | Mức độ cần thiết | Mức độ đạt được các kỹ năng |
+|----|-------------------|------------------|----------------------------|
+|    |                   | 1. Không cần thiết - 2. Ít cần thiết - 3. Không biết - 4. Cần thiết - 5. Rất cần thiết | 1. Biết - 2. Tham gia - 3. Hiểu và giải thích - 4. Thực hành thành thạo - 5. Lãnh đạo và sáng tạo |
+| 1  | Phẩm chất đạo đức cá nhân | 1.1... | 1 2 3 4 5 | 1 2 3 4 5 |
+|    |                        | 1.2... | 1 2 3 4 5 | 1 2 3 4 5 |
+|    |                        | 1.n... | 1 2 3 4 5 | 1 2 3 4 5 |
+| 2  | Phẩm chất đạo đức nghề nghiệp | 2.1... | 1 2 3 4 5 | 1 2 3 4 5 |
+|    |                        | 2.2... | 1 2 3 4 5 | 1 2 3 4 5 |
+|    |                        | 2.n... | 1 2 3 4 5 | 1 2 3 4 5 |
+| 3  | Phẩm chất đạo đức xã hội | 3.1... | 1 2 3 4 5 | 1 2 3 4 5 |
+|    |                        | 3.2... | 1 2 3 4 5 | 1 2 3 4 5 |
+|    |                        | 3.n... | 1 2 3 4 5 | 1 2 3 4 5 |
+
+20. Ngoài các đặc điểm đã được liệt kê trong câu hỏi 19, theo Ông/bà, sinh viên tốt nghiệp ngành............. ra trường cần có thêm các phẩm chất nào?
+
+Xin ghi rõ các phẩm chất đạo đức đó:
+
+Xin chân thành cảm ơn!
+```

@@ -1,0 +1,23 @@
+5.2 Công nhận tốt nghiệp
+
+Kết thúc khóa học, sinh viên được công nhận tốt nghiệp và cấp bằng Kỹ sư/Cử nhân... trình độ đại học hệ chính quy khi đã hội tụ đủ các tiêu chuẩn theo quy chế đào tạo đại học theo hệ thống tín chỉ.
+
+7. NỘI DUNG CHƯƠNG TRÌNH ĐÀO TẠO
+
+8. MA TRẬN LIÊN KẾT CÁC HỌC PHẦN VỚI CHUẨN ĐẦU RA
+
+| TT | Tên học phần | Các chủ đề Chuẩn đầu ra |
+|----|--------------|--------------------------|
+| 1. | Đại số       | LO1 LO2 LO3 ... LO<sub>n</sub> |
+| 2. | Giải tích     |                          |
+| 3. | Xác suất thống kê |                      |
+| 4. | Tiếng Anh    |                      |
+| ... | ...          |                      |
+| n  | Thực tập tốt nghiệp |                      |
+
+9. MÔ TẢ CÁC HỌC PHẦN CÓT LÔI
+
+10. THỜI ĐIỂM THIẾT KẾ (HOẶC HIỆU CHỈNH) CHƯƠNG TRÌNH ĐÀO TẠO
+
+Hà Nội, ngày ... tháng ... năm 20...
+GIÁM ĐỐC

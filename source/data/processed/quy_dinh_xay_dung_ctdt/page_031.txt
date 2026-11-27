@@ -1,0 +1,38 @@
+```markdown
+# Tiêu chí về chuẩn đầu ra theo thỏa ước WASHINGTON (có 14 tổ chức kiểm định trên thế giới tham gia thỏa ước này)
+
+## CE4. Thiết kế
+- Có khả năng thiết kế các giải pháp cho các vấn đề kỹ thuật phức tạp và có khả năng thiết kế các hệ thống, các bộ phận hoặc các quy trình đáp ứng các nhu cầu cụ thể, phù hợp đối với sức khỏe và các rủi ro an toàn, phù hợp với tiêu chuẩn áp dụng và có xem xét đến các vấn đề kinh tế, môi trường, văn hóa và xã hội
+
+## CE5. Sử dụng công cụ kỹ thuật
+- Có khả năng sáng tạo, lựa chọn, áp dụng, điều chỉnh và mở rộng các kỹ thuật, nguồn lực, các công cụ kỹ thuật hiện đại thích hợp cho một loạt các hoạt động kỹ thuật từ đơn giản đến phức tạp, với hiểu biết về những giới hạn liên quan đến vấn đề đang thực hiện
+
+## CE6. Làm việc cá nhân và làm việc nhóm
+- Có khả năng làm việc hiệu quả như là một thành viên cũng như là trưởng nhóm, nhất là trong bối cảnh đa ngành
+
+## CE7. Kỹ năng giao tiếp
+- Có khả năng trao đổi các khái niệm kỹ thuật chuyên ngành phức tạp cũng như giao tiếp trong xã hội. Có khả năng nghe, nói, đọc, viết và có khả năng hiểu và viết các bài báo cáo cũng như thiết kế các tài liệu; để cung cấp các hướng dẫn sử dụng rõ ràng
+
+## CE8. Phẩm chất chuyên môn
+- Có hiểu biết về vai trò và trách nhiệm của người kỵ sư chuyên nghiệp trong xã hội, đặc biệt là vai trò chính trong bảo vệ cộng đồng và lợi ích cộng đồng
+
+## CE9. Tác động của kỹ thuật đối với xã hội và môi trường
+- Có khả năng phân tích các khía cạnh xã hội, môi trường của các hoạt động kỹ thuật; bao gồm sự hiểu biết về tương tác giữa kỹ thuật với kinh tế, xã hội, sức khỏe, an toàn, luật pháp và các khía cạnh văn hóa của xã hội, và sự hiểu biết về những rủi ro trong dự đoán các tương tác, các khái niệm về thiết kế bền vững và quản lý môi trường
+
+## CE10. Đạo đức và công bằng
+- Có đạo đức nghề nghiệp, trách nhiệm và công bằng
+
+## CE11. Quản lý dự án và kinh tế
+- Có khả năng kết hợp hợp lý giữa kinh tế và thực tiễn kinh doanh bao gồm quản lý dự án, quản lý rủi ro và quản lý thay đổi vào thực tiễn kỹ thuật và hiểu được các giới hạn của nó
+
+## CE12. Học tập suốt đời
+- Có khả năng nhận diện và giải quyết các nhu cầu giáo dục của bản thân trong một thế giới luôn thay đổi theo những cách hiệu quả để duy trì năng lực của bản thân và cho phép bản thân đóng góp vào tiến bộ của tri thức
+
+## d) Tiêu chí về chuẩn đầu ra theo thỏa ước WASHINGTON (có 14 tổ chức kiểm định trên thế giới tham gia thỏa ước này)
+
+| WA 1. Kiến thức kỹ thuật | Áp dụng kiến thức toán học, khoa học, kỹ thuật cơ sở và kỹ thuật chuyên ngành để giải quyết các vấn đề kỹ thuật phức tạp |
+|--------------------------|-------------------------------------------------------------|
+| WA 2. Phân tích vấn đề | Xác định, lập công thức, nghiên cứu tài liệu và phân tích các vấn đề kỹ thuật phức tạp, đạt được các kết luận vững chắc bằng cách sử dụng các nguyên tắc toán học và khoa học kỹ thuật |
+| WA 3. Thiết kế/phát triển các giải pháp | Thiết kế các giải pháp cho các vấn đề kỹ thuật phức tạp và thiết kế hệ thống, bộ phận, quá trình để đạt được các yêu cầu cụ thể, trong đó có xem xét đến sức khỏe và an toàn cộng đồng, văn hóa, xã hội và môi trường |
+| WA 4. Khảo sát | Tiến hành khảo sát các vấn đề phức tạp bằng cách sử dụng các kiến thức có được từ nghiên cứu, phương pháp nghiên cứu bao gồm thiết |
+```

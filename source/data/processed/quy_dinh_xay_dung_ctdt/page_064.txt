@@ -1,0 +1,30 @@
+3.1. Chuẩn về kiến thức
+LO1: ...
+LO2: ...
+
+3.2. Chuẩn về kỹ năng
+3.2.1 Kỹ năng nghề nghiệp
+LO3: ...
+LO4: ...
+
+3.2.2 Kỹ năng mềm
+LO5: ...
+LO6: ...
+
+3.3. Năng lực tự chủ và trách nhiệm
+LO7: ....
+LO8: ....
+4. MA TRẬN CHUẨN ĐẦU RA VỚI MỤC TIÊU ĐÀO TẠO
+| TT | Mục tiêu | PO1 | PO2 | PO3 | PO4 | PO5 | PO6 | PO7 | PO8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. | LO1 |  |  |  |  |  |  |  |  |
+| 2. | LO2 |  |  |  |  |  |  |  |  |
+| 3. | LO3 |  |  |  |  |  |  |  |  |
+| ... | ... |  |  |  |  |  |  |  |  |
+| | LOₙ |  |  |  |  |  |  |  |  |
+5. ĐỐI TƯỢNG TUYỂN SINH VÀ YÊU CẦU ĐẦU VÀO
+Là người đã tốt nghiệp THPT hoặc tương đương, tham dự và trúng tuyển (đạt các yêu cầu đầu vào) trong kỳ tuyển sinh đại học hệ chính quy với Tổ hợp xét tuyển: Toán, Lý, Hóa (A00 – khối A); hoặc Toán, Lý, Anh văn (A01 – khối A1) hoặc các phương án xét tuyển riêng của Học viện Công nghệ Bưu chính Viễn thông.
+6. QUY TRÌNH ĐÀO TẠO, ĐIỀU KIỆN TỐT NGHIỆP
+6.1 Quy trình đào tạo
+Chương trình đào tạo chuẩn được tổ chức thực hiện trong ... năm gồm ... học kỳ, trong đó ... học kỳ tích lũy kiến thức tại Học viện và 01 kỳ thực tập chuyên sâu, thực tập thực tế tại cơ sở. Cuối khóa, sinh viên làm Đồ án/Khóa luận tốt nghiệp hoặc hoàn thành các học phần thay thế tốt nghiệp.
+Sinh viên được đào tạo theo phương thức đào tạo tín chỉ, áp dụng Quy chế đào tạo tín chỉ hiện hành của Bộ Giáo dục & Đào tạo và của Học viện.

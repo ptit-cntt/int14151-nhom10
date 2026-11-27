@@ -1,0 +1,49 @@
+```markdown
+# Giới thiệu về TOEIC PLACEMENT ONLINE
+
+**TOEIC Placement online là bài thi trắc nghiệm được tiến hành trong 2 giờ, gồm 200 câu hỏi chia thành 2 phần như sau:**
+
+- **Phần nghe hiểu:** Đánh giá trình độ nghe hiểu ngôn ngữ nói tiếng Anh, bao gồm 100 câu hỏi với 4 phần được thực hiện qua audio trong thời gian 45 phút. Thí sinh sẽ nghe các câu miêu tả, câu hỏi, hội thoại và đoạn thông tin bằng tiếng Anh, sau đó lựa chọn câu trả lời dựa trên những nội dung đã nghe.
+
+- **Phần đọc hiểu:** Đánh giá trình độ hiểu ngôn ngữ viết tiếng Anh, bao gồm 100 câu hỏi với 3 phần được thực hiện trong thời gian 75 phút. Thí sinh sẽ đọc các thông tin trong đề thi và lựa chọn câu trả lời dựa vào nội dung đã đọc.
+
+## Cấu trúc bài thi TOEIC Placement Online
+
+| Phần nghe hiểu | Số lượng câu hỏi |
+|---------------|------------------|
+| Phần 1        | Mô tả tranh      | 6 câu hỏi       |
+| Phần 2        | Hỏi – đáp       | 25 câu hỏi      |
+| Phần 3        | Hội thoại ngắn   | 39 câu hỏi (13 đoạn hội thoại, mỗi đoạn có 3 câu hỏi tương ứng) |
+| Phần 4        | Độc thoại       | 30 câu hỏi (10 đoạn thông tin, mỗi đoạn có 3 câu hỏi tương ứng) |
+| Tổng số        |                  | 100 câu hỏi      |
+
+| Phần đọc hiểu | Số lượng câu hỏi |
+|---------------|------------------|
+| Phần 5        | Hoàn thành câu    | 30 câu hỏi       |
+| Phần 6        | Hoàn thành đoạn văn | 16 câu hỏi      |
+| Phần 7        | Đọc hiểu đoạn đơn | 29 câu hỏi (10 đoạn văn, mỗi đoạn có 2-4 câu hỏi tương ứng) |
+| Phần 8        | Đọc hiểu đoạn kép | 25 câu hỏi (5 nhóm đoạn văn, mỗi nhóm có 5 câu hỏi) |
+| Tổng số        |                  | 100 câu hỏi      |
+
+## Những câu hỏi thường gặp liên quan đến TOEIC Placement online
+
+### Người khuyết tật có thể thi TOEIC Placement online?
+
+Nếu bạn là người khuyết tật và cần sự trợ giúp đặc biệt trong kỳ thi TOEIC Placement online, hãy liên hệ với các văn phòng của IIG Việt Nam để thảo luận về yêu cầu của mình trước 2 tuần. Chúng tôi sẽ cố gắng trong khả năng tối đa để đáp ứng yêu cầu của bạn.
+
+### Tại sao nội dung và đáp án bài thi TOEIC Placement online không được công bố?
+
+Nội dung và đáp án bài thi TOEIC Placement online được bảo vệ bởi luật bản quyền như một tài sản của ETS - chủ sở hữu bản quyền của bài thi TOEIC. Với điều khoản này, nội dung và đáp án bài thi TOEIC Placement online sẽ không được phép công bố hoặc sử dụng với bất kỳ mục đích nào mà không được sự cho phép bằng văn bản từ phía ETS.
+
+### Bối cảnh thường gặp trong bài thi TOEIC Placement online
+
+Dưới đây là một số tình huống và ngữ cảnh thường gặp trong các câu hỏi của bài thi TOEIC Placement online:
+
+- Hợp tác phát triển: nghiên cứu, phát triển sản phẩm
+- Nhà hàng: bữa trưa thâm mật, tiếp khách, đặt bàn ăn
+- Giải trí: rạp chiếu phim, nhà hát, âm nhạc, triểm lãm, viện bảo tàng, thông tin đại chúng
+- Tài chính và ngân hàng: ngân hàng, đầu tư, thuế, kế toán, thanh toán
+- Kinh doanh: hợp đồng, đàm phán, liên kết, marketing, kinh doanh, bảo hiểm, kế hoạch kinh doanh, hội nghị, quan hệ lao động
+- Sức khỏe: bảo hiểm y tế, khám bệnh, nha khoa, trạm xá, bệnh viện
+- Kinh doanh bất động sản: xây dựng, mua và thuê, dịch vụ điện và ga
+```

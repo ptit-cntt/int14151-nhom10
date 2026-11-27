@@ -1,0 +1,27 @@
+```markdown
+# PHỤ LỤC 2. MỤC TIÊU VÀ CHUẨN ĐẦU RA CỦA CHƯƠNG TRÌNH ĐÀO TẠO
+(Kèm theo Quyết định số 393/QĐ-HV ngày 22 tháng 5 năm 2022 của Giám đốc Học viện)
+
+## 1. Mục tiêu chương trình đào tạo (CTĐT)
+Mục tiêu CTĐT (Program Objectives – POs) là tuyên bố tổng quát về lý do tồn tại của chương trình đào tạo, trong đó xác định mục tiêu tổng thể của chương trình bao gồm bối cảnh, nghề nghiệp và sự nghiệp tương lai của sinh viên sau khi tốt nghiệp.
+
+Mục tiêu CTĐT ít nhất phải xác định lĩnh vực chuyên ngành cụ thể của chương trình đào tạo (ví dụ như ngành khoa học máy tính, kỹ thuật máy tính, điện tử viễn thông, …), bối cảnh hoạt động nghề nghiệp và có thể bao hàm một hướng chuyên sâu cụ thể.
+
+(*) Ví dụ về TUYÊN BỘ MỤC TIÊU CHƯƠNG TRÌNH ĐÀO TẠO CƠ KHÍ GIAO THÔNG của Học viện Hoàng gia ở Stockholm, Thuỵ Điển như sau:
+
+"Ngành Cơ khí Giao thông đào tạo về thiết bị bay, thiết bị không gian, tàu biển, xe đường bộ và đường sắt, và các hệ thống liên quan. Mục tiêu chương trình cung cấp cho sinh viên kiến thức, kỹ năng và thái độ cần thiết để hình thành ý tưởng, thiết kế, triển khai và vận hành các loại thiết bị và hệ thống liên quan. Chương trình đào tạo cũng chuẩn bị cho sinh viên làm việc trong các lĩnh vực khác, yêu cầu kiến thức nâng cao về cơ học ứng dụng và kỹ thuật hệ thống; và chuẩn bị cho nghiên cứu sau đại học".
+
+## 2. Chuẩn đầu ra chương trình đào tạo
+Chuẩn đầu ra CTĐT (Program-level Learning Outcomes/Learning Outcomes - LOs) là những nội dung cụ thể hóa mục tiêu CTĐT được trình bày thành một danh sách các chuẩn đầu ra đánh giá được.
+
+Chuẩn đầu ra của CTĐT xác định những kiến thức, kỹ năng và thái độ dự kiến sinh viên đạt được khi tốt nghiệp; các chuẩn đầu ra được cụ thể bằng các động từ nhận thức thích hợp theo phân loại Bloom. Một số định nghĩa chuẩn đầu ra của CTĐT phổ biến:
+
+a) Chuẩn đầu ra thể hiện những gì sinh viên nên biết, hiểu và có năng lực thực hiện trên cơ sở trình độ văn bằng yêu cầu (theo Bologna Process, www.ond.vlaanderen.be/hogeronderwijs/bologna/about, 25/3/2012).
+
+b) Chuẩn đầu ra là khẳng định những điều mà chúng ta muốn sinh viên có khả năng làm, biết, hoặc hiểu nhờ hoàn thành một khóa học, một chương trình (theo Joao Duque, Learning Outcomes – A practical approach, Technical University of Lisbon, 2006).
+
+c) Chuẩn đầu ra là quy định về nội dung kiến thức chuyên môn; kỹ năng thực hành, khả năng nhận thức công nghệ và giải quyết vấn đề; công việc mà người học có thể đảm nhận sau khi tốt nghiệp và các yêu cầu khác đối với từng trình độ, ngành đào tạo (Bộ Giáo dục và Đào tạo, 2010).
+
+## 3. Phân biệt giữa chuẩn đầu ra và mục tiêu của chương trình đào tạo
+Chuẩn đầu ra là tuyên bố chỉ rõ những gì người học sẽ biết và làm được sau một quá trình học tập; là những cam kết của cơ sở giáo dục đại học với xã hội về chất lượng đào tạo do cơ sở cung cấp, những tiêu chí cụ thể để thiết kế chương trình giảng dạy, thiết kế dạy và học, và đánh giá. Như vậy, Mục tiêu CTĐT là tuyên bố mô tả năng lực của người tốt nghiệp
+```

@@ -1,0 +1,34 @@
+```markdown
+PHỤI THU THẬP THÔNG TIN
+
+- Nếu rõ lý do, mục đích, mục tiêu xin ý kiến (nói rõ muốn thông tin gì ở người được hỏi?)
+
+Ngày thu thập thông tin:.........../.........../...........
+
+Phương pháp thu thập thông tin: Điện thoại ☐ Email ☐ Phỏng vấn trực tiếp ☐
+
+Phần 1 – Thông tin chung về cơ quan/tổ chức/cá nhân cung cấp thông tin
+
+A. Thông tin chung về người cung cấp thông tin
+1. Họ và tên:.....................
+2. Năm sinh:....................... Giới tính: Nam ☐ Nữ ☐
+3. Trình độ học vấn:
+   Tiến sĩ ☐ Thạc sĩ ☐ Cử nhân ☐ Khác ☐
+4. Nghề nghiệp:................... Chức vụ (nếu có):...................
+5. Điện thoại:..................... Email:......................
+
+B. Thông tin chung về doanh nghiệp/tổ chức
+6. Tên đơn vị/tổ chức:.....................
+7. Địa chỉ:.......................
+   Điện thoại:..................... Email:......................
+
+8. Đơn vị/tổ chức thuộc thành phần/ngành nào?
+   Quản lý nhà nước ☐
+   Khu vực viện nghiên cứu, trường Đại học ☐
+   Khu vực kinh tế Nhà nước ☐
+   Khu vực kinh tế tư nhân ☐
+   Khu vực có vốn đầu tư nước ngoài ☐
+   Các tổ chức quốc tế, NGOs... ☐
+   Thành phần khác:.....................
+9. Đơn vị/tổ chức thuộc lĩnh vực/ngành nào?
+```

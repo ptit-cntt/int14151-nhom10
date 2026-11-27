@@ -1,0 +1,57 @@
+```markdown
+# Câu hỏi mẫu
+
+Với 200 câu hỏi, bài thi TOEIC Placement online đánh giá trình độ Anh ngữ ở mọi cấp độ. Những câu hỏi mẫu dưới đây sẽ phản ánh phần nào độ khó của các câu hỏi trong đề thi TOEIC Placement online.
+
+## Hướng dẫn chung
+
+Bài thi TOEIC Placement online được thiết kế để đánh giá trình độ sử dụng tiếng Anh của thí sinh từ mức sơ cấp đến mức thành thạo như người bản ngữ. Bài thi được chia thành hai phần: phần Nghe hiểu và phần Đọc hiểu.
+
+Với mỗi câu hỏi, thí sinh sẽ chọn 1 đáp án chính xác nhất sau đó bấm chọn vào ô chứa chữ cái tương ứng trên màn hình. Nếu thay đổi phương án trả lời, thí sinh phải bấm vào phương án mới.
+
+### Phần I: Nghe hiểu
+
+Trong phần này, thí sinh phải chứng minh khả năng nghe hiểu ngôn ngữ nói tiếng Anh của mình. Phần nghe hiểu sẽ được thực hiện trong 45 phút với 4 phần. Ở mỗi phần, thí sinh sẽ được nghe hướng dẫn cụ thể và chọn câu trả lời tương ứng trên màn hình.
+
+#### 1-Phần 1: Mô tả tranh
+
+**Hướng dẫn:** Với mỗi câu hỏi, thí sinh sẽ nghe 4 câu miêu tả về một bức tranh trên màn hình. Khi nghe, thí sinh phải chọn câu
+
+**Câu hỏi mẫu**
+
+**Câu hỏi 1:**
+
+Bạn sẽ xem
+
+1. ![Bức tranh 1](https://example.com/image1.jpg)
+
+Bạn sẽ nghe: 1. Look at the picture marked number 1 in your test book.
+(A) He’s shoveling some soil.
+(B) He’s moving a wheelbarrow.
+(C) He’s cutting some grass.
+(D) He’s planting a tree.
+
+**Câu hỏi 2:**
+
+Bạn sẽ xem
+
+2. ![Bức tranh 2](https://example.com/image2.jpg)
+
+Bạn sẽ nghe: 2. Look at the picture marked number 2 in your test book.
+(A) A woman is putting on a pair of shoes.
+(B) A woman is dusting a television screen.
+(C) A woman is watching television.
+(D) A woman is plugging a power cord into outlet.
+
+### Phần 2: Hỏi – đáp
+
+**Hướng dẫn:** Trong mỗi câu, thí sinh sẽ được nghe một câu hỏi hoặc một câu miêu tả và 3 phương án trả lời. Các câu hỏi và trả lời sẽ không có trên màn hình và chỉ được nghe một lần. Thí sinh sẽ chọn một phương án trả lời chính xác nhất (A), (B) hoặc (C) cho mỗi câu hỏi, sau đó chọn phương án trả lời tương ứng trên màn hình
+
+**Ví dụ**
+
+Bạn sẽ nghe: Where is the meeting room?
+Bạn cũng sẽ nghe: (A) To meet the new director.
+(B) It’s the first room on the right.
+(C) Yes, at two o’clock.
+Phương án trả lời chính xác nhất cho câu hỏi “Where is the meeting room?” là (B), “It’s the first room on the right”. Vì vậy, sẽ chọn đáp án (B).
+```

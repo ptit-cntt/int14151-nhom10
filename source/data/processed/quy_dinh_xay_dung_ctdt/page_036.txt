@@ -1,0 +1,22 @@
+| Cấp độ - Nhóm | Động từ |
+| --- | --- |
+| Giải thích (Explain) | Thảo luận, giải thích, diễn giải, phát biểu lại, diễn dịch, viết lại (convert, interpret, paraphrase, restate, translate, rewrite) |
+| Nội suy (Interpolate) | Nội suy, suy luận (Interpolate, infer) |
+| Ngoại suy (Extrapolate) | Mở rộng, ngoại suy, khái quát, dự đoán, minh họa (extend, extrapolate, generalize, predict, illustrate) |
+| Áp dụng: Khả năng sử dụng kiến thức đã học trong các tình huống mới và cụ thể |
+| 3 | Chuẩn bị (Prepare) | Lựa chọn, chuẩn bị, lập thời biểu, chọn lọc, phác thảo (choose, prepare, schedule, select, sketch) |
+| Sử dụng (Use) | Áp dụng, thay đổi, vận dụng, thao tác, sửa đổi, vận hành, sử dụng, xây dựng (apply, change, employ, manipulate, modify, operate, use, construct) |
+| Thực hành (Practice) | Chứng minh, thực hiện, minh họa, thực hành, thể hiện, sản xuất, ước tính (demonstrate, execute, illustrate, practice, show, produce, conduct, estimate) |
+| Giải quyết (Resolve) | Tính toán, đo lường, giải quyết (Compute, measure, solve) |
+| Phân tích: Khả năng phân tích thông tin |
+| 4 | Phân tích (Analyze) | Phân tích, thẩm định, tính toán, kiểm tra, thí nghiệm, đặt vấn đề, giải cấu trúc (analyze, appraise, calculate, examine, experiment, question, deconstruct) |
+| Phân loại (Categorize) | Phân tích, phân loại, sơ đồ, kiểm kê, phác thảo, phân biệt, chia nhỏ (Breakdown, categorize, diagram, inventory, outline, separate, subdivide) |
+| Phân biệt (Discriminate) | So sánh, phân biệt, đối chiếu, chỉ ra (Compare, differentiate, distinguish, discriminate, reconcile, point out) |
+| Tổng hợp: Khả năng liên kết các ý với nhau để đưa ra nội dung mới |
+| 5 | Lập kế hoạch (Plan) | Thu thập, lập kế hoạch, đề xuất (collect, plan, propose) |
+| Sáng tạo (Create) | Tổng hợp, sáng tạo, thiết kế, sáng chế, công thức hóa, tạo ra, thiết lập, nói, viết, khám phá (compose, create, design, devise, formulate, generate, set up, tell, write, discover) |
+| Xây dựng (Construct) | Sắp xếp, lắp ráp, xây dựng, kết hợp, biên dịch, quản lý, tổ chức, tổng hợp, thiết lập (arrange, assemble, construct, combines, compiles, manage, organize, synthesize, set up) |
+| Sắp xếp lại (Rearrange) | Điều chỉnh, sắp xếp lại, tái tạo lại, tổ chức lại, chỉnh sửa, viết lại (modify, rearrange, reconstruct, reorganize, revise, rewrite) |
+| Đánh giá: Khả năng đánh giá giá trị của tài liệu |
+| 6 | Kiểm tra (Assess) | Kiểm tra, kết luận, ước chừng, dự đoán, đánh giá, định giá, thẩm định (Assess, conclude, estimate, predict, rate, score, appraise) |
+| Đánh giá (Evaluate) | Phản biện, chỉ trích, phê bình, đánh giá, định giá (Attack, criticize, critique, evaluate, value) |

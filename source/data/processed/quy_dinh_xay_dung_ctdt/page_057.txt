@@ -1,0 +1,48 @@
+```markdown
+PHỤ LỤC 8. MẪU CHƯƠNG TRÌNH ĐÀO TẠO
+(Kèm theo Quyết định số 93 QĐ-HV ngày 15 tháng 5 năm 2022 của Giám đốc Học viện)
+
+BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+HỌC VIỆN CÔNG NGHỆ
+BƯU CHÍNH VIỄN THÔNG
+
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+CHƯƠNG TRÌNH GIÁO DỤC ĐẠI HỌC
+
+| Tên chương trình: |  |
+|------------------|---|
+| Ngành đào tạo (tiếng Việt): |  |
+| Ngành đào tạo (tiếng Anh): |  |
+| Trình độ đào tạo: |  |
+| Mã số: |  |
+| Hình thức đào tạo: |  |
+| (Ban hành theo Quyết định số ... ngày ... tháng ... năm 20... của Giám đốc Học viện) |
+
+1. Mục tiêu
+1.1 Mục tiêu chung (Goals)
+
+1.2 Mục tiêu cụ thể (Program Objectives - POs):
+1.2.1 Về Kiến thức:
+PO1: ...
+PO2: ...
+
+1.2.2 Về Kỹ năng:
+PO3: ...
+PO4: ...
+
+1.2.3 Về Thái độ:
+PO5: ...
+PO6: ...
+
+1.2.4 Trình độ ngoại ngữ và tin học:
+PO7: ...
+PO8: ...
+
+1.2.5 Vị trí làm việc sau tốt nghiệp:
+
+2. Chuẩn đầu ra (Learning Outcomes - LOs)
+2.1. Chuẩn về kiến thức
+LO1: ...
+```

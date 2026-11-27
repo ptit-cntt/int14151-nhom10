@@ -1,0 +1,22 @@
+ĐỀ CƯƠNG GDĐO/ KHUNG CHUẨN ĐẦU RA
+
+| SỨ MỆNH VÀ TẦM NHÌN của trường ĐH | Xây dựng chuẩn đầu ra x.x.x |
+| --- | --- |
+| MỤC TIÊU CTĐT | Dự thảo chuẩn đầu ra x.x.x |
+| GIÁ TRỊ RIÊNG của trường ĐH, CTĐT | Phê duyệt chuẩn đầu ra x.x.x để khảo sát |
+| Khảo sát chuẩn đầu ra x.x.x | Xác lập trình độ năng lực dự kiến |
+| Xử lý dữ liệu khảo sát | Phát triển chuẩn đầu ra x.x.x |
+| Dự thảo chuẩn đầu ra x.x.x.x | Chuẩn đầu ra x.x.x |
+| Phát triển chuẩn đầu ra x.x.x.x | Chuẩn đầu ra x.x.x.x |
+
+Hình 4. Quy trình xây dựng và phát triển chuẩn đầu ra chương trình đào tạo
+
+4. Một số Chuẩn văn bằng
+
+a) Bốn trụ cột giáo dục do Tổ chức UNESCO đưa ra mà mỗi con người nên được giáo dục và đào tạo: "học để biết" (learning to know), "học để làm" (learning to do), "học để cùng sống" (learning to live together) và "học để trưởng thành" (learning to be).
+
+b) Chuẩn văn bằng EHEA (European Higher Education Area)
+
+Chuẩn văn bằng EHEA được thông qua tại Tiến trình Bologna (Bologna Process) năm 2005 để quy định chuẩn văn bằng đối với ba trình độ đào tạo (đại học, thạc sĩ, tiến sĩ). Nhằm mô tả chi tiết văn bằng, một bản mô tả được gọi là Mô tả Dublin đã được phát triển.
+
+Mô tả Dublin trình độ đại học như sau:

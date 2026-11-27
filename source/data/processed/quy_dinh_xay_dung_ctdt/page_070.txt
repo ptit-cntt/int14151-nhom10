@@ -1,0 +1,27 @@
+```markdown
+# 8. Chính sách đối với môn học và các yêu cầu khác
+
+Yêu cầu và cách thức đánh giá, chuyên cần, mức độ tích cực tham gia các hoạt động trên lớp, các quy định về thời gian, chất lượng các bài tập, kiểm tra...
+
+(Phần này căn cứ vào đặc thù môn học, phương pháp tổ chức giảng dạy, giảng viên chủ động đề xuất Chính sách đối với môn học. Riêng phần kiểm tra cuối kỳ tỷ lệ đánh giá thấp nhất là 50%)
+
+Ví dụ:
+
+## Tuần 3, Nội dung:
+
+| Hình thức tổ chức dạy học | Thời lượng (tiết) | Nội dung chính | Yêu cầu đối với sinh viên | Ghi chú |
+|--------------------------|------------------|---------------|--------------------------|---------|
+| Lý thuyết               | ...              | ...           | ...                      |         |
+| Bài tập/Chữa bài tập/Thảo luận | ...              | ...           | ...                      |         |
+| Thực hành/Thí nghiệm     | ...              | ...           | ...                      | Tại địa điểm: ... |
+| Tự học/Tự nghiên cứu   | ...              | ...           | ...                      |         |
+
+## Tuần 15, Nội dung:
+
+| Hình thức tổ chức dạy học | Thời lượng (tiết) | Nội dung chính | Yêu cầu đối với sinh viên | Ghi chú |
+|--------------------------|------------------|---------------|--------------------------|---------|
+| Lý thuyết               | ...              | ...           | ...                      |         |
+| Bài tập/Chữa bài tập/Thảo luận | ...              | ...           | ...                      |         |
+| Thực hành/Thí nghiệm     | ...              | ...           | ...                      | Tại địa điểm: ... |
+| Tự học/Tự nghiên cứu   | ...              | ...           | ...                      |         |
+```

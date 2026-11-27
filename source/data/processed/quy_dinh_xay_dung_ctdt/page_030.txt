@@ -1,0 +1,26 @@
+```markdown
+| 6.2 | Sử dụng phương pháp giao tiếp đa dạng để giao tiếp hiệu quả trong cộng đồng kỹ thuật cũng như trong xã hội |
+| 6.3 | Thể hiện nhận thức về các vấn đề sức khỏe, an toàn, pháp luật và có trách nhiệm về thực hành kỹ thuật, nhận thức về các tác động của giải pháp kỹ thuật trong bối cảnh xã hội và môi trường; cam kết thực hiện đạo đức, trách nhiệm nghề nghiệp và các chuẩn mực thực hành kỹ thuật |
+| 6.4 | Thể hiện nhận thức về quản lý dự án và thực thi kinh doanh như quản lý rủi ro và quản lý thay đổi, và hiểu được các giới hạn của chúng |
+| 6.5 | Nhận thức sự cần thiết và có khả năng tham gia học tập độc lập và học tập suốt đời |
+
+b) Tiêu chuẩn ABET (Accreditation Board for Engineering and Technology) – quy định chuẩn đầu ra đối với các chương trình kỹ thuật của Hội đồng kiểm định các chương trình khoa học ứng dụng, tính toán, kỹ thuật, công nghệ Hoa Kỳ
+
+| 3a | Có khả năng ứng dụng kiến thức toán học, khoa học và kỹ thuật |
+| 3b | Có khả năng thiết kế và làm các thí nghiệm cùng như phân tích và giải thích số liệu |
+| 3c | Có khả năng thiết kế hệ thống, bộ phận hoặc quá trình để đáp ứng các yêu cầu mong muốn trong môi trường quan với thực tế như kinh tế, môi trường, xã hội, chính trị, đạo đức, sức khỏe và an toàn, tính công nghệ và tính bền vững |
+| 3d | Có khả năng làm việc trong nhóm đa ngành |
+| 3e | Có khả năng nhận biết, lập công thức và giải quyết các vấn đề kỹ thuật |
+| 3f | Có hiểu biết về trách nhiệm nghề nghiệp và đạo đức |
+| 3g | Có khả năng giao tiếp hiệu quả |
+| 3h | Có kiến thức rộng để từ đó hiểu được tác động của các giải pháp kỹ thuật trong bối cảnh xã hội, môi trường, kinh tế toàn cầu |
+| 3i | Có nhận thức về sự cần thiết và khả năng tham gia vào việc học tập suốt đời |
+| 3j | Có hiểu biết về các vấn đề đương đại |
+| 3k | Có khả năng sử dụng những kỹ thuật, kỹ năng và công cụ khoa học và kỹ thuật hiện đại cần thiết cho thực hành kỹ thuật |
+
+c) Tiêu chuẩn CEAB (Canadian Engineering Accreditation Board) – quy định chuẩn đầu ra đối với các chương trình kỹ thuật của Hội đồng kiểm định các chương trình kỹ thuật của Hiệp hội kỹ sư Canada
+
+| CE1. Kiến thức kỹ thuật cơ bản | Có năng lực trong toán học, khoa học tự nhiên, kỹ thuật cơ bản, và các kỹ thuật chuyên ngành phù hợp với ngành phù hợp với ngành học ở trình độ đại học. |
+| CE2. Phân tích các vấn đề | Có khả năng sử dụng kiến thức và kỹ năng thích hợp để xác định, lập công thức, phân tích và giải quyết các vấn đề kỹ thuật phức tạp để chứng minh các kết luận đã có |
+| CE3. Khảo sát | Có khả năng thực hiện khảo sát các vấn đề phức tạp bằng nhiều phương pháp bao gồm: thí nghiệm, phân tích và giải thích số liệu, sau đó tổng hợp thông tin để có kết luận đúng đắn |
+```

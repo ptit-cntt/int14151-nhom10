@@ -1,0 +1,28 @@
+5. Một số tiêu chuẩn, tiêu chí quốc tế về Chuẩn đầu ra
+
+a) Tiêu chuẩn EUR-ACE (European Accredited Enginner), tiêu chuẩn kiểm định các chương trình kỹ thuật của các tổ chức kiểm định Châu Âu (ENAEE)
+
+| 1 | Kiến thức và sự hiểu biết |
+|---|--------------------------|
+| 1.1 | Có kiến thức và hiểu biết về các nguyên lý toán học và khoa học cơ bản thuộc chuyên ngành kỹ thuật |
+| 1.2 | Hiểu biết có hệ thống các khía cạnh và khái niệm chính thuộc chuyên ngành kỹ thuật |
+| 1.3 | Có kiến thức căn bản về chuyên ngành kỹ thuật bao gồm một số lĩnh vực tiên tiến của chuyên ngành |
+| 1.4 | Có nhận thức về bối cảnh đa ngành rộng của kỹ thuật |
+| 2 | Phân tích kỹ thuật |
+| 2.1 | Có khả năng áp dụng kiến thức và sự hiểu biết để xác định, đề ra và giải quyết các vấn đề kỹ thuật bằng cách sử dụng các phương pháp đã được thiết lập |
+| 2.2 | Có khả năng áp dụng kiến thức và sự hiểu biết để phân tích các sản phẩm, quy trình và phương pháp kỹ thuật |
+| 2.3 | Có khả năng lựa chọn và áp dụng các phương pháp phân tích và mô hình liên quan |
+| 3 | Thiết kế kỹ thuật |
+| 3.1 | Có khả năng áp dụng kiến thức và sự hiểu biết vào phát triển và thiết kế để đáp ứng các yêu cầu xác định và cụ thể |
+| 3.2 | Có hiểu biết về các phương pháp thiết kế và có khả năng sử dụng chúng |
+| 4 | Điều nghiên |
+| 4.1 | Có khả năng tiến hành tìm kiếm tài liệu, sử dụng dữ liệu và thông tin từ các nguồn khác |
+| 4.2 | Có khả năng thiết kế và tiến hành các thí nghiệm thích hợp, giải thích dữ liệu và mô tả chúng |
+| 4.3 | Có các kỹ năng hội thảo và làm thí nghiệm |
+| 5 | Thực hành kỹ thuật |
+| 5.1 | Có khả năng lựa chọn và sử dụng trang thiết bị, công cụ và phương pháp thích hợp |
+| 5.2 | Có khả năng kết hợp lý thuyết và thực hành để giải quyết các vấn đề kỹ thuật |
+| 5.3 | Có hiểu biết về các kỹ thuật và phương pháp có thể áp dụng và giới hạn của chúng |
+| 5.4 | Có nhận thức về các tác động phi kỹ thuật của thực hành kỹ thuật |
+| 6 | Các kỹ năng giao tiếp |
+| 6.1 | Làm việc hiệu quả khi làm việc cá nhân cũng như là thành viên trong nhóm |

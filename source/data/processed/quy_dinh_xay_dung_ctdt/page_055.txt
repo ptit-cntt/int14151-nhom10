@@ -1,0 +1,13 @@
+| TT | NLMM (*) | NỘI DUNG | GHI CHÚ |
+| --- | --- | --- | --- |
+|  | (3.5) | Tin học đại cương 1 |  |
+|  | ... | ... |  |
+| 4 |  | KỸ NĂNG TIẾNG ANH |  |
+| 4.1 | (4.0) | Tiếng Anh Course 1 |  |
+|  | ... | ... |  |
+| 5 |  | KỸ NĂNG MỀM |  |
+| 5.1 | (4.0) | Kỹ năng giao tiếp |  |
+| 5.2 | (4.0) | Kỹ năng làm việc nhóm |  |
+|  | ... | ... |  |
+
+(*) Năng lực mong muốn (NLMM) phổ biến sử dụng từ mức độ 2.0 đến 4.0

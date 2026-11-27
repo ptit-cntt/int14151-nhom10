@@ -1,0 +1,17 @@
+```markdown
+2. Theo quý Ông/Bà, sinh viên tốt nghiệp ngành …………… đang (hoặc sẽ) làm việc ở doanh nghiệp/tổ chức của quý Ông/Bà đã (hoặc cần) lĩnh hội kiến thức từ các môn học trong chương trình …………… ở mức độ nào? (Khoanh tròn vào mức độ lựa chọn)
+   (1) Biết
+   (2) Hiểu
+   (3) Áp dụng linh hoạt
+   (4) Phân tích và tổng hợp
+   (5) Đánh giá và sáng tạo
+
+3. Theo Ông/Bà, nên bổ sung môn học nào dưới đây vào khung chương trình ngành …………… (Khoanh tròn vào phương án lựa chọn)?
+| STT | Môn học | Lựa chọn |
+| --- | --- | --- |
+| 1 | Môn học 1 | 1. Nên bổ sung<br>2. Không nên bổ sung |
+| 2 | …………… | 1. Nên bổ sung<br>2. Không nên bổ sung |
+| …………… | …………… | 1. Nên bổ sung<br>2. Không nên bổ sung |
+
+Xin trân trọng cảm ơn!
+```

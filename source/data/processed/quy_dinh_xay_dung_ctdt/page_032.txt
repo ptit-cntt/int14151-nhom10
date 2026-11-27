@@ -1,0 +1,32 @@
+```markdown
+# Tiêu chí về chuẩn đầu ra của Hiệp hội Kỹ sư Úc
+
+| Tiêu chí | Mô tả |
+| --- | --- |
+| EA 1 | Có khả năng áp dụng khoa học và các nguyên tắc kỹ thuật cơ bản |
+| EA 2 | Có khả năng giao tiếp hiệu quả không chỉ trong môi trường kỹ sư mà còn trong cộng đồng |
+| EA 3 | Có năng lực kỹ thuật chuyên sâu trong ít nhất một ngành kỹ thuật |
+| EA 4 | Có khả năng xác định, lập công thức và giải quyết vấn đề |
+| EA 5 | Có khả năng sử dụng có hệ thống để thiết kế và triển khai |
+| EA 6 | Có khả năng hoạt động hiệu quả khi làm việc cá nhân cũng như làm việc trong nhóm đa ngành và đa văn hóa, với vai trò của người lãnh đạo, người quản lý hay là một thành viên tích cực của nhóm |
+| EA 7 | Có hiểu biết về trách nhiệm xã hội, văn hóa, toàn cầu và môi trường của kỹ sư chuyên nghiệp và sự cần thiết cho phát triển bền vững |
+| EA 8 | Có hiểu biết về nguyên tắc thiết kế và phát triển bền vững |
+| EA 9 | Có hiểu biết về trách nhiệm nghề nghiệp, đạo đức và có cam kết thực hiện các trách nhiệm đó |
+
+# Tiêu chí về chuẩn đầu ra của Hiệp hội Kỹ sư Úc
+
+| Tiêu chí | Mô tả |
+| --- | --- |
+| WA 1 | Kỹ năng phân tích và giải quyết vấn đề |
+| WA 2 | Kỹ năng thực hiện các thí nghiệm và phân tích dữ liệu |
+| WA 3 | Kỹ năng sử dụng các công cụ hiện đại |
+| WA 4 | Kỹ năng sử dụng các công cụ hiện đại |
+| WA 5 | Sử dụng các công cụ hiện đại |
+| WA 6 | Kỹ thuật và xã hội |
+| WA 7 | Môi trường và tính bền vững |
+| WA 8 | Đạo đức |
+| WA 9 | Làm việc cá nhân và làm việc nhóm |
+| WA 10 | Giao tiếp |
+| WA 11 | Quản lý đề án và tài chính |
+| WA 12 | Học tập suốt đời |
+```

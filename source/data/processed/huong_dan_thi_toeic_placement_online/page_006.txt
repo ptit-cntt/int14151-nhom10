@@ -1,0 +1,35 @@
+### Các thao tác trên màn hình thi
+
+#### Truy cập TOEIC Secure Browser
+
+Để truy cập vào bài thi, thí sinh thực hiện theo hướng dẫn của giám thị, và không tác động vào máy tính cho đến khi giám thị có hướng dẫn:
+
+**Bước 1:** Nhập thông tin cá nhân trên màn hình máy tính theo hướng dẫn của giám thị
+
+| TOEIC® Listening and Reading Candidate Profile |
+| --- |
+| *First Name* |
+| *Last Name* |
+| If you do not have an identifier, enter your test authorization code. |
+| *ID* |
+| *Date of Birth* |
+| Month | Day | Year |
+| *Gender* |
+| Select one |
+| *Native Country* |
+| Select one |
+| *Native Language* |
+| Select one |
+| Continue |
+
+**Bước 2:** Bấm Start test
+
+You are logged-in as: John Smith
+
+ETS Demo Client
+
+| Start |
+| --- |
+| Test |
+| TOEIC Bridge Listening and Reading Test |
+| Start Test |

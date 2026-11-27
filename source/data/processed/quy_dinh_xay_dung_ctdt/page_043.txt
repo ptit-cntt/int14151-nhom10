@@ -1,0 +1,24 @@
+```markdown
+# Phần 1 - Các kỹ năng cứng
+
+| TT | Các kỹ năng cứng | Mức độ cần thiết | Mức độ đạt được |
+| --- | --- | --- | --- |
+| 7 | Thiết bị...; đối với ngành Kinh tế đối ngoại là năng lực thực hiện/triển khai phương án dự án và đánh giá | 1. Không cần thiết - 2. Ít cần thiết - 3. Không biết - 4. Cần thiết - 5. Rất cần thiết | 1. Biết - 2. Tham gia - 3. Hiểu và giải thích - 4. Thực hành thành thạo - 5. Lãnh đạo và sáng tạo |
+| 7.1 |  |  |  |
+| 7.2 |  |  |  |
+| 7.n |  |  |  |
+
+| 8 | Năng lực sáng tạo, phát triển và dẫn dắt sự thay đổi trong nghề nghiệp (Ví dụ: đối với ngành kỹ sư là các năng lực hình thành, thiết kế, thực hiện và vận hành ý tưởng sản phẩm, máy móc, công nghệ, thiết bị...; đối với ngành Kinh tế đối ngoại là năng lực hình thành, thiết kế, thực hiện/triển khai và đánh giá phương án dự án kinh tế/kinh doanh quốc tế) | 1. Không cần thiết - 2. Ít cần thiết - 3. Không biết - 4. Cần thiết - 5. Rất cần thiết | 1. Biết - 2. Tham gia - 3. Hiểu và giải thích - 4. Thực hành thành thạo - 5. Lãnh đạo và sáng tạo |
+| 8.1 |  |  |  |
+| 8.2 |  |  |  |
+| 8.n |  |  |  |
+
+# Phần 2 - Đánh giá kỹ năng cứng
+
+16. Ngoài các kỹ năng cứng đã được liệt kê trong câu 15, theo quý Ông/bà, sinh viên tốt nghiệp ngành ... cần có thêm các kỹ năng cứng nào? Xin ghi rõ các kỹ năng cứng đó:
+
+# Phần 3 - Đánh giá các kỹ năng mềm cần có của các cử nhân ngành
+
+17. Quý Ông/Bà đánh giá như thế nào về mức độ cần thiết của các kỹ năng mềm sau đây đối với sinh viên tốt nghiệp ngành ...? (Khoanh tròn vào mức độ lựa chọn)
+- Theo quý Ông/Bà, sinh viên tốt nghiệp ngành ... đang làm việc ở doanh nghiệp/tổ chức của quý Ông/Bà nếu có đã đạt được các kỹ năng mềm ở mức độ nào? (Khoanh tròn vào mức độ lựa chọn)
+```

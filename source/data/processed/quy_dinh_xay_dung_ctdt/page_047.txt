@@ -1,0 +1,56 @@
+PHỤ LỤC 5. PHIẾU KHẢO SÁT CHUẨN ĐẦU RA
+CÔNG NGHỆ THÔNG TIN
+(Kèm theo Quyết định số 558/Q Đ-HV ngày 25 tháng 3 năm 2022 của Giám đốc Học viện)
+
+Phần: THÔNG TIN CÁ NHÂN
+Họ tên: ................................................. Nam/Nữ: ................................................. Điện thoại liên lạc: ................................................. Email: ................................................. Nơi công tác: ................................................. Vị trí công tác hiện tại: ................................................. Số lượng kỹ sư Công nghệ thông tin hiện nay trong doanh nghiệp: ................................................. Với mỗi yếu tố dưới đây hãy đánh giá (bằng cách đánh dấu x vào ô tương ứng):
+
+A. TẦM QUAN TRỌNG của yếu tố đó đối với ông/bà theo 4 mức
+Mức a: Không quan trọng
+Mức b: Ít quan trọng
+Mức c: Khá quan trọng
+Mức d: Rất quan trọng
+
+B. MỨC ĐỘ VỀ KỸ NĂNG VÀ HIỂU BIẾT của sinh viên tốt nghiệp HIỆN ĐẠT ĐƯỢC theo 6 mức
+Mức 0: Không biết hoặc không có
+Mức 1: Biết hoặc đã thấy
+Mức 2: Có thể cùng tham gia thực hiện
+Mức 3: Có thể hiểu và giải thích
+Mức 4: Đã thực hành hoặc triển khai
+Mức 5: Có thể hướng dẫn người khác
+
+C. MỨC ĐỘ VỀ KỸ NĂNG VÀ HIỂU BIẾT của sinh viên tốt nghiệp NÊN ĐẠT ĐƯỢC theo 6 mức
+Mức 0: Không biết hoặc không có
+Mức I: Biết hoặc đã thấy
+Mức II: Có thể cùng tham gia thực hiện
+Mức III: Có thể hiểu và giải thích
+Mức IV: Đã thực hành hoặc triển khai
+Mức V: Có thể hướng dẫn người khác
+Và ông/bà vui lòng đóng góp thêm đối với từng nhóm kỹ năng (về sự cần thiết, tên gọi thực tế, mức độ phổ biến, quan điểm cá nhân...) với mỗi tiêu chí (nếu cần)
+
+| A | B | C |
+| --- | --- | --- |
+| Tầm quan trọng | Mức độ sv đạt được HIỆN NAY | Mức độ sv NÊN ĐẠT ĐƯỢC |
+| a: Không quan trọng | 0: Không biết hoặc không có | a: Không quan trọng | 0: Không biết hoặc không có |
+| b: Ít quan trọng | 1 hoặc I: Biết hoặc đã thấy | b: Ít quan trọng | 1 hoặc I: Biết hoặc đã thấy |
+| c: Khá quan trọng | 2 hoặc II: Có thể tham gia thực hiện | c: Khá quan trọng | 2 hoặc II: Có thể tham gia thực hiện |
+| d: Rất quan trọng | 3 hoặc III: Có thể hiểu và giải thích | d: Rất quan trọng | 3 hoặc III: Có thể hiểu và giải thích |
+| 4 hoặc IV: Đã thực hành hoặc triển khai | 4 hoặc IV: Đã thực hành hoặc triển khai | 4 hoặc IV: Đã thực hành hoặc triển khai |
+| 5 hoặc V: Có thể hướng dẫn người khác | 5 hoặc V: Có thể hướng dẫn người khác | 5 hoặc V: Có thể hướng dẫn người khác |
+
+Phần 1: KIẾN THỨC VÀ LẬP LUẬN KỸ THUẬT
+1.1 KIẾN THỨC KHOA HỌC CƠ BẢN
+1.1.1 Toán giải tích (đạo hàm, vi phân, tích phân, ...)
+1.1.2 Toán đại số
+1.1.3 Xác suất thống kê
+1.1.4 Vật lý: cơ, nhiệt, quang ...
+1.1.5 Tin học cơ bản
+Ý KIẾN #:
+
+1.2 KIẾN THỨC KỸ THUẬT CƠ SỞ
+1.2.1 Kỹ thuật số
+1.2.2 Toán rời rạc 1
+1.2.3 Toán rời rạc 2
+1.2.4 Ngôn ngữ lập trình C++
+
+Trang 1/

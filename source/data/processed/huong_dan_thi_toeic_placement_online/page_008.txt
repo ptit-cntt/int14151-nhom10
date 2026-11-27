@@ -1,0 +1,11 @@
+Một số nút chức năng thí sinh cần biết trong bài thi như:
+
+| Nút | Chức năng |
+| --- | --- |
+| Volume | Điều chỉnh âm lượng tai nghe |
+| Mark for review | Đánh dấu lại những câu muốn xem lại (tại phần Đọc) |
+| Next | Chuyển sang câu hỏi tiếp theo |
+| Back | Quay trở lại câu hỏi trước |
+| Review | Xem bảng tình trạng các câu hỏi của phần Đọc |
+| Finish test | Kết thúc bài thi |
+| Exit | Thoát khỏi phần mềm khi đã hoàn thành bài thi. |

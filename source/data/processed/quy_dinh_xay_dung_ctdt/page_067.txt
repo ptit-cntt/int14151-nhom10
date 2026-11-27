@@ -1,0 +1,42 @@
+PHỤ LỤC 10. MẪU ĐỀ CƯƠNG CHI TIẾT HỌC PHẦN
+(Kèm theo Quyết định số 303 QĐ-HV ngày 13 tháng 3 năm 2022 của Giám đốc Học viện)
+
+KHOA ................................................. ĐỀ CƯƠNG CHI TIẾT HỌC PHẦN
+BỘ MÔN: ................................................. [MÃ HỌC PHẦN: ............]
+
+1. Thông tin về giảng viên
+(Những Giảng viên có thể tham gia giảng dạy được học phần hoặc Bộ môn có kế hoạch phân công Giảng viên chuẩn bị giảng dạy môn học)
+
+1.1 Giảng viên 1:
+- Họ và tên:
+- Chức danh, học hàm, học vị:
+- Địa chỉ liên hệ:
+- Điện thoại: , Email:
+- Các hướng nghiên cứu chính:
+
+1.2 Giảng viên 2:
+- Họ và tên:
+- Chức danh, học hàm, học vị:
+- Địa chỉ liên hệ:
+- Điện thoại: , Email:
+- Các hướng nghiên cứu chính:
+
+1.3 Giảng viên hỗ trợ (trợ giảng):
+- Họ và tên:
+- Chức danh, học hàm, học vị:
+- Địa chỉ liên hệ:
+- Điện thoại: , Email:
+
+2. Thông tin chung về môn học
+- Tên môn học:
+- Tên tiếng Anh:
+- Mã môn học:
+- Số tín chỉ (TC):
+- Loại môn học:
+- Môn học bắt buộc
+- Môn học đại cương
+- Môn học chuyên ngành
+- Môn học tự chọn
+- Môn học Cơ sở
+
+- Các môn học tiên quyết:

@@ -1,0 +1,12 @@
+```markdown
+Tóm tắt nội dung:
+
+- Số thứ tự n:
+- Tên môn học:
+- Mã môn học:
+- Số tín chỉ:
+- Môn học tiên quyết:
+- Tóm tắt nội dung:
+
+GIÁM ĐỐC
+```

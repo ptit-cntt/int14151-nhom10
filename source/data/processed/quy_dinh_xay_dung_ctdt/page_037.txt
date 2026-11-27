@@ -1,0 +1,26 @@
+```markdown
+# Cấp độ - Nhóm
+| Động từ | Bảo vệ (Defend) | Tranh luận, bảo vệ, biện minh, củng cố, giải thích (Argue, defend, justify, support, explain) |
+
+## c) Các hoạt động kiểm tra đánh giá phù hợp theo thang Bloom
+
+| Cấp độ (từ khóa) | Gợi ý các hoạt động kiểm tra đánh giá |
+|-------------------|--------------------------------------|
+| Nhớ Nhắc lại Nhận diện Xác định | Bài thi trắc nghiệm khách quan gồm các loại câu hỏi như điền từ vào chỗ trống, ghép đôi, gán nhãn, lựa chọn phương án đúng, trong đó yêu cầu người học: |
+| - Nhắc lại hoặc nhận diện được các thuật ngữ, khái niệm hoặc các thông tin thực tế |
+| Hiểu Giải thích Minh họa Phân loại Suy luận So sánh | Các hoạt động như bài thi, giải quyết vấn đề, thảo luận trên lớp, vẽ bản đồ khái niệm, trong đó yêu cầu người học: |
+| - Tóm tắt các bài đọc, phim, bài phát biểu |
+| - So sánh và đối chiếu hai hoặc nhiều lý thuyết, sự kiện hoặc quá trình |
+| - Phân loại các trường hợp, thành tố hoặc sự kiện sử dụng các tiêu chí đã được thiết lập trước |
+| - Viết lại văn bản hoặc bài phát biểu theo một cách khác |
+| - Tìm hoặc xác định được các ví dụ hay minh họa cho một khái niệm hoặc một nguyên lý nào đó. |
+| Vận dụng Áp dụng Thực hiện | Các hoạt động như giải quyết vấn đề, trình bày, bài viết, làm mẫu, mô phỏng trong đó yêu cầu người học: |
+| - Sử dụng các quy trình để giải quyết hoặc hoàn thành những nhiệm vụ quen thuộc hoặc không quen thuộc |
+| - Quyết định được những quy trình nào là phù hợp nhất để giải quyết nhiệm vụ đã đặt ra |
+| Phân tích Phân biệt Tổ chức | Các hoạt động như nghiên cứu trường hợp, bài viết, dự án, tranh luận hoặc bản đồ khái niệm, trong đó yêu cầu người học: |
+| - Phân biệt hoặc lựa chọn được những cấu phần liên quan và không liên quan |
+| - Quyết định được cách thức các cấu phần đó liên hệ với nhau như thế nào |
+| - Xác định được những thành kiến, giá trị hoặc những ý định ngầm ẩn trong tài liệu được trình bày. |
+| Đánh giá Cho ý kiến Bình luận | Các hoạt động như viết nhật ký, giải quyết các vấn đề, bình luận, bình duyệt sản phẩm, hoặc nghiên cứu, trong đó yêu cầu người học: |
+| - Kiểm tra, theo dõi, đánh giá, hoặc bình luận các bài đọc, các phần trình bày, hoặc sản phẩm theo các tiêu chí hoặc tiêu chuẩn đã được thiết lập. |
+```

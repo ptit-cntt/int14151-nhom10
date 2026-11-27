@@ -1,0 +1,24 @@
+```markdown
+| EA | 10 | Có khao khát học tập suốt đời và có năng lực để làm như vậy |
+|----|----|-----------------------------------------------------------|
+| 6. | Khung chuẩn đầu ra chương trình đào tạo |
+| a) | Chuẩn về kiến thức |
+| a.1 | Khối kiến thức chung cho toàn bộ các ngành đào tạo của Học viện (về kiến thức nền tảng chung, kiến thức phương pháp luận, nhân sinh quan, thế giới quan); |
+| a.2 | Khối kiến thức chung theo lĩnh vực (về kiến thức chung đặc trưng của lĩnh vực đào tạo, kiến thức liên ngành); |
+| a.3 | Khối kiến thức chung của khối ngành (về kiến thức chung đặc trưng của khối ngành đào tạo); |
+| a.4 | Khối kiến thức cung của nhóm ngành (về kiến thức khoa học cốt lõi đặc trưng của nhóm ngành); |
+| a.5 | Khối kiến thức liên quan trực tiếp và mang tính chất đặc thù của ngành học như kiến thức chuyên ngành và bổ trợ. |
+| b) | Chuẩn về kỹ năng |
+| b.1 | Kỹ năng nghề nghiệp |
+| b.1.1 | Kỹ năng lập luận nghề nghiệp, phát triển và giải quyết vấn đề; |
+| b.1.2 | Kỹ năng lập luận tư duy và giải quyết vấn đề (phát hiện, hình thành, tổng quát hóa, đánh giá, phân tích, giải quyết vấn đề và đưa ra giải pháp kiến nghị); |
+| b.1.3 | Khả năng nghiên cứu và khám phá kiến thức (khả năng cập nhật kiến thức, tổng hợp tài liệu, phân tích và phản biện kiến thức hiện tại, nghiên cứu để phát triển hay bổ sung kiến thức); |
+| b.1.4 | Kỹ năng tư duy một cách hệ thống; |
+| b.1.5 | Kỹ năng vận dụng kiến thức vào thực tiễn (khả năng vận dụng linh hoạt và phù hợp kiến thức, kỹ năng được đào tạo với thực tiễn nghề nghiệp; khả năng làm chủ khoa học kỹ thuật và công cụ lao động của nghề nghiệp; khả năng phát hiện và giải quyết hợp lý vấn đề trong nghề nghiệp); |
+| b.2 | Kỹ năng mềm |
+| b.2.1 | Kỹ năng làm việc theo nhóm (hình thành nhóm, tổ chức hoạt động nhóm, phát triển nhóm, lãnh đạo nhóm, làm việc với các nhóm khác nhau); |
+| b.2.2 | Kỹ năng giao tiếp (lập luận sắp xếp ý tưởng, giao tiếp bằng văn bản, giao tiếp đa phương tiện, thuyết trình, giao tiếp với các cá nhân và tổ chức, ...); |
+| b.2.3 | Kỹ năng quản lý và lãnh đạo (điều khiển, phân công và đánh giá hoạt động của cá nhân và tập thể, phát triển và duy trì quan hệ, đàm phán, thuyết phục và quyết định, ...); |
+| b.2.4 | Kỹ năng sử dụng ngoại ngữ (tiếng Anh); |
+| b.2.5 | Kỹ năng về công nghệ thông tin; |
+```
