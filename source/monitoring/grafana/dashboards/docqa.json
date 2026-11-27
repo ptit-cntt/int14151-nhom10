@@ -29,7 +29,8 @@
       },
       "fieldConfig": {
         "defaults": {
-          "unit": "short"
+          "unit": "short",
+          "decimals": 0
         },
         "overrides": []
       },
@@ -37,7 +38,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(increase(docqa_questions_total[24h]))",
+          "expr": "round(sum(increase(docqa_questions_total[24h])))",
           "legendFormat": "",
           "datasource": {
             "type": "prometheus",
@@ -70,7 +71,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(rate(docqa_questions_total{status=\"error\"}[5m])) / clamp_min(sum(rate(docqa_questions_total[5m])),1e-9)",
+          "expr": "(sum(rate(docqa_questions_total{status=\"error\"}[5m])) or vector(0)) / clamp_min(sum(rate(docqa_questions_total[5m])),1e-9)",
           "legendFormat": "",
           "datasource": {
             "type": "prometheus",
@@ -288,7 +289,7 @@
     },
     {
       "id": 9,
-      "type": "barchart",
+      "type": "bargauge",
       "title": "Feedback theo loại",
       "datasource": {
         "type": "prometheus",
@@ -302,20 +303,36 @@
       },
       "fieldConfig": {
         "defaults": {
-          "unit": "short"
+          "unit": "short",
+          "decimals": 0
         },
         "overrides": []
       },
-      "options": {},
+      "options": {
+        "orientation": "horizontal",
+        "displayMode": "basic",
+        "showUnfilled": true,
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "valueMode": "color",
+        "namePlacement": "left"
+      },
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(increase(docqa_feedback_total[1h])) by (rating)",
+          "expr": "round(sum(increase(docqa_feedback_total[$__range])) by (rating))",
           "legendFormat": "{{rating}}",
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "instant": true,
+          "range": false
         }
       ]
     },
