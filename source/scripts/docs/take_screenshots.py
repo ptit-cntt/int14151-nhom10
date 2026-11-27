@@ -86,7 +86,7 @@ def shoot_app(browser, base_url: str) -> None:
 def shoot_grafana(browser, grafana_url: str) -> None:
     # Basic auth ở tầng context: không phụ thuộc giao diện form đăng nhập
     context = browser.new_context(
-        viewport={"width": 1600, "height": 1000},
+        viewport={"width": 1600, "height": 1180},
         device_scale_factor=1.5,
         # Giao diện Grafana không trả 401 challenge nên phải gửi sẵn header Basic auth
         extra_http_headers={
@@ -95,7 +95,7 @@ def shoot_grafana(browser, grafana_url: str) -> None:
     )
     page = context.new_page()
     page.goto(
-        f"{grafana_url}/d/docqa-overview?orgId=1&from=now-1h&to=now&kiosk", wait_until="networkidle"
+        f"{grafana_url}/d/docqa-overview?orgId=1&from=now-30m&to=now&kiosk", wait_until="networkidle"
     )
     page.wait_for_timeout(5_000)  # chờ các panel truy vấn Prometheus xong
     page.screenshot(path=SCREENSHOTS_DIR / "grafana.png")
