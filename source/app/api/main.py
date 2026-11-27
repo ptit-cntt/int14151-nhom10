@@ -49,6 +49,7 @@ def build_pipeline(settings: Settings) -> RagPipeline:
         persist_dir=settings.chroma_dir,
         embedding_key=embedding_key,
         top_k=rag["top_k"],
+        contextual_header=rag.get("contextual_header", False),
     )
     pipeline.llm_key = llm_key  # type: ignore[attr-defined]
     return pipeline

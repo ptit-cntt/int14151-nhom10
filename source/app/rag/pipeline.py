@@ -14,17 +14,20 @@ from langchain_core.documents import Document
 from langchain_core.embeddings import Embeddings
 from langchain_core.language_models.chat_models import BaseChatModel
 
+from app.config import header_titles
 from app.rag.chunking import split_documents
 from app.rag.prompts import PromptVersion
 
 _THINK_BLOCK = re.compile(r"<think>.*?</think>", re.DOTALL)
 _COLLECTION_PREFIX = "docqa_"
 _ADD_BATCH_SIZE = 64
+_HEADER_SUFFIX = "_ctx"
 
 
-def collection_name_for(embedding_key: str) -> str:
-    """Mỗi embedding 1 collection riêng (vector khác chiều, không trộn được)."""
-    return _COLLECTION_PREFIX + re.sub(r"[^a-zA-Z0-9_-]", "_", embedding_key)
+def collection_name_for(embedding_key: str, contextual_header: bool = False) -> str:
+    """Mỗi embedding (và mỗi kiểu chunk) 1 collection riêng: vector khác chiều/nội dung."""
+    name = _COLLECTION_PREFIX + re.sub(r"[^a-zA-Z0-9_-]", "_", embedding_key)
+    return name + _HEADER_SUFFIX if contextual_header else name
 
 
 def strip_reasoning(text: str) -> str:
@@ -72,14 +75,16 @@ class RagPipeline:
         persist_dir: Path,
         embedding_key: str,
         top_k: int = 4,
+        contextual_header: bool = False,
     ) -> None:
         self.embeddings = embeddings
         self.llm = llm
         self.prompt = prompt
         self.top_k = top_k
         self.embedding_key = embedding_key
+        self.contextual_header = contextual_header
         self.vectorstore = Chroma(
-            collection_name=collection_name_for(embedding_key),
+            collection_name=collection_name_for(embedding_key, contextual_header),
             embedding_function=embeddings,
             persist_directory=str(persist_dir),
             collection_metadata={"hnsw:space": "cosine"},
@@ -87,7 +92,9 @@ class RagPipeline:
 
     # ---------- Ingest ----------
     def ingest(self, documents: list[Document], chunk_size: int, chunk_overlap: int) -> int:
-        chunks = split_documents(documents, chunk_size, chunk_overlap)
+        chunks = split_documents(
+            documents, chunk_size, chunk_overlap, header_titles(self.contextual_header)
+        )
         unique = {chunk.metadata["chunk_id"]: chunk for chunk in chunks}
         ids, items = list(unique.keys()), list(unique.values())
         for start in range(0, len(items), _ADD_BATCH_SIZE):

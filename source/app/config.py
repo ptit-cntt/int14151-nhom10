@@ -54,6 +54,20 @@ def get_settings() -> Settings:
 
 
 @lru_cache
+def load_document_titles() -> dict[str, str]:
+    path = get_settings().params_file.parent / "document_titles.yaml"
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as handle:
+        return yaml.safe_load(handle) or {}
+
+
+def header_titles(contextual_header: bool) -> dict[str, str] | None:
+    """Tham số titles cho split_documents: None = tắt contextual chunk header."""
+    return load_document_titles() if contextual_header else None
+
+
+@lru_cache
 def load_params(params_file: Path | None = None) -> dict[str, Any]:
     path = params_file or get_settings().params_file
     with open(path, encoding="utf-8") as handle:

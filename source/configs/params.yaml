@@ -5,7 +5,9 @@
 rag:
   chunk_size: 1000
   chunk_overlap: 150
-  top_k: 4
+  top_k: 5
+  # Thêm "<tên văn bản> - <Điều>" vào đầu chunk (thí nghiệm: MRR bge-m3 0.533 -> 0.688)
+  contextual_header: true
   embedding: bge-m3
   llm: qwen3-8b
   prompt_name: rag_qa

@@ -25,7 +25,7 @@ from eval_common import (
     save_table,
     setup_logging,
 )
-from ingest import ingest
+from ingest import ingest, stats_key_for
 from langchain_chroma import Chroma
 
 from app.config import get_settings, load_params
@@ -65,11 +65,65 @@ def evaluate_retrieval(store, samples: list[dict], ks: list[int]) -> dict[str, f
     return result
 
 
+def benchmark_vector_dbs(store, embeddings, samples: list[dict]) -> list[dict]:
+    """So sánh tốc độ tìm kiếm ChromaDB (HNSW) với FAISS (IndexFlatIP, exact).
+
+    Dùng chung vector câu hỏi đã tính sẵn để chỉ đo phần vector DB, không lẫn thời gian
+    embedding. Overlap@5 = tỉ lệ chunk top-5 trùng nhau giữa hai DB.
+    """
+    import faiss
+    import numpy as np
+
+    stored = store._collection.get(include=["embeddings"])
+    ids = stored["ids"]
+    matrix = np.asarray(stored["embeddings"], dtype="float32")
+    faiss.normalize_L2(matrix)  # cosine = inner product trên vector chuẩn hóa
+    started = time.perf_counter()
+    index = faiss.IndexFlatIP(matrix.shape[1])
+    index.add(matrix)
+    faiss_build_ms = (time.perf_counter() - started) * 1000
+    queries = np.asarray(
+        embeddings.embed_documents([s["question"] for s in samples]), dtype="float32"
+    )
+    faiss.normalize_L2(queries)
+    chroma_ms, faiss_ms, overlaps = [], [], []
+    for vector in queries:
+        started = time.perf_counter()
+        chroma_ids = store._collection.query(query_embeddings=[vector.tolist()], n_results=MAX_K)
+        chroma_ms.append((time.perf_counter() - started) * 1000)
+        started = time.perf_counter()
+        _, positions = index.search(vector.reshape(1, -1), MAX_K)
+        faiss_ms.append((time.perf_counter() - started) * 1000)
+        faiss_ids = {ids[p] for p in positions[0]}
+        overlaps.append(len(faiss_ids & set(chroma_ids["ids"][0])) / MAX_K)
+    return [
+        {
+            "vector_db": "ChromaDB (HNSW, persistent)",
+            "search_p50_ms": round(percentile(chroma_ms, 50), 3),
+            "search_p95_ms": round(percentile(chroma_ms, 95), 3),
+            "build_ms": "",
+            "overlap@5": "",
+        },
+        {
+            "vector_db": "FAISS (IndexFlatIP, in-memory)",
+            "search_p50_ms": round(percentile(faiss_ms, 50), 3),
+            "search_p95_ms": round(percentile(faiss_ms, 95), 3),
+            "build_ms": round(faiss_build_ms, 1),
+            "overlap@5": round(sum(overlaps) / len(overlaps), 4),
+        },
+    ]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--embeddings", nargs="*")
     parser.add_argument("--reindex", action="store_true")
     parser.add_argument("--limit", type=int)
+    parser.add_argument(
+        "--with-header",
+        action="store_true",
+        help="chạy thêm biến thể contextual chunk header cho mỗi embedding",
+    )
     args = parser.parse_args()
     setup_logging()
     params = load_params()
@@ -77,13 +131,20 @@ def main() -> None:
     ks = params["evaluation"]["retrieval_k"]
     samples = [row for row in load_testset(args.limit) if row["type"] == "in_scope"]
     settings = get_settings()
+    variants = [
+        (key, header) for key in keys for header in ([False, True] if args.with_header else [False])
+    ]
     rows = []
-    for key in keys:
-        logger.info("=== Embedding %s ===", key)
-        index_stats = ingest(key, reset=args.reindex, if_empty=not args.reindex)
+    stores = {}
+    for key, header in variants:
+        label = stats_key_for(key, header)
+        logger.info("=== Embedding %s ===", label)
+        index_stats = ingest(
+            key, reset=args.reindex, if_empty=not args.reindex, contextual_header=header
+        )
         embeddings = get_embeddings(key)
         store = Chroma(
-            collection_name=collection_name_for(key),
+            collection_name=collection_name_for(key, header),
             embedding_function=embeddings,
             persist_directory=str(settings.chroma_dir),
             collection_metadata={"hnsw:space": "cosine"},
@@ -91,7 +152,7 @@ def main() -> None:
         dimension = len(embeddings.embed_query("kiểm tra số chiều"))
         metrics = evaluate_retrieval(store, samples, ks)
         row = {
-            "embedding": key,
+            "embedding": label,
             "model": params["embeddings"][key]["model"],
             "dim": dimension,
             "chunks": store._collection.count(),
@@ -99,16 +160,23 @@ def main() -> None:
             **{name: round(value, 4) for name, value in metrics.items()},
         }
         rows.append(row)
+        stores[label] = (store, embeddings)
         logger.info("%s", row)
-        with mlflow_run("docqa-embedding-comparison", key) as mlflow:
+        with mlflow_run("docqa-embedding-comparison", label) as mlflow:
             if mlflow:
-                mlflow.log_params({"embedding": key, "model": row["model"], "dim": dimension})
+                mlflow.log_params(
+                    {"embedding": key, "model": row["model"], "dim": dimension, "header": header}
+                )
                 mlflow.log_metrics({k.replace("@", "_at_"): v for k, v in metrics.items()})
     rows.sort(key=lambda item: (item["mrr"], item["hit@5"]), reverse=True)
     path = save_table(
         rows, "embedding_comparison", f"So sánh Embedding ({len(samples)} câu hỏi in-scope)"
     )
-    logger.info("Kết quả: %s - tốt nhất: %s", path, rows[0]["embedding"])
+    best = rows[0]["embedding"]
+    logger.info("Kết quả: %s - tốt nhất: %s", path, best)
+    db_rows = benchmark_vector_dbs(*stores[best], samples)
+    save_table(db_rows, "vector_db_comparison", f"So sánh vector DB (embedding {best})")
+    logger.info("Vector DB: %s", db_rows)
 
 
 if __name__ == "__main__":

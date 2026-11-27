@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import hashlib
 import re
+from collections.abc import Mapping
+from pathlib import Path
 
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -38,10 +40,23 @@ def _resolve_article(text: str, inherited: str | None) -> tuple[str | None, str 
     return article or _format_article(matches[0]), _format_article(matches[-1])
 
 
+def document_title(source: str, titles: Mapping[str, str]) -> str:
+    """Tiêu đề văn bản; file chưa khai báo thì dùng tên file (bỏ đuôi, '_' -> ' ')."""
+    return titles.get(source) or Path(source).stem.replace("_", " ")
+
+
 def split_documents(
-    documents: list[Document], chunk_size: int, chunk_overlap: int
+    documents: list[Document],
+    chunk_size: int,
+    chunk_overlap: int,
+    titles: Mapping[str, str] | None = None,
 ) -> list[Document]:
-    """Chunk danh sách trang; article được kế thừa giữa các trang liên tiếp cùng file."""
+    """Chunk danh sách trang; article được kế thừa giữa các trang liên tiếp cùng file.
+
+    titles khác None -> bật contextual chunk header: thêm dòng "<tên văn bản> - <Điều>"
+    vào đầu chunk. Chunk giữa văn bản thường không lặp lại tên văn bản, nên câu hỏi
+    nêu rõ loại văn bản dễ khớp nhầm trang bìa; header giúp mọi chunk mang ngữ cảnh đó.
+    """
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=chunk_size,
         chunk_overlap=chunk_overlap,
@@ -62,5 +77,10 @@ def split_documents(
                 f"{source}|{piece.metadata.get('page')}|{piece.page_content}".encode()
             ).hexdigest()[:16]
             piece.metadata["chunk_id"] = f"{source}:{digest}"
+            if titles is not None:
+                header = document_title(source, titles)
+                if article:
+                    header += f" - {article}"
+                piece.page_content = f"{header}\n{piece.page_content}"
             chunks.append(piece)
     return chunks

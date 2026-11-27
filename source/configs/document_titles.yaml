@@ -1,0 +1,14 @@
+# Tên văn bản dùng làm contextual chunk header (rag.contextual_header: true).
+# File không có trong danh sách (vd: tài liệu upload) dùng tên file làm tiêu đề.
+qd838_quy_che_dao_tao_dai_hoc_tin_chi.pdf: Quy định đào tạo đại học chính quy theo hệ thống tín chỉ (QĐ 838)
+quy_dinh_dao_tao_tu_xa.pdf: Quy định đào tạo từ xa trình độ đại học
+quy_dinh_dao_tao_vua_lam_vua_hoc.pdf: Quy định đào tạo vừa làm vừa học trình độ đại học
+quy_dinh_dao_tao_tieng_anh_dai_tra.pdf: Quy định đào tạo và kiểm tra chuẩn đầu ra tiếng Anh - chương trình đại trà
+quy_dinh_dao_tao_tieng_anh_clc.pdf: Quy định đào tạo và kiểm tra chuẩn đầu ra tiếng Anh - chương trình chất lượng cao
+quy_dinh_quan_ly_van_bang_chung_chi_2026.pdf: Quy định quản lý văn bằng, chứng chỉ (2026)
+quy_dinh_cong_tac_hoc_lieu.pdf: Quy định về công tác học liệu
+quy_dinh_xay_dung_ctdt.pdf: Quy định xây dựng, cải tiến và phát triển chương trình đào tạo
+quy_che_tuyen_sinh_dhcq_2025.pdf: Quy chế tuyển sinh đại học chính quy năm 2025
+quy_che_tuyen_sinh_dhcq_2026.pdf: Quy chế tuyển sinh đại học chính quy năm 2026
+quy_dinh_thi_sinh_toeic_placement_online.pdf: Quy định đối với thí sinh dự thi TOEIC Placement Online
+huong_dan_thi_toeic_placement_online.pdf: Hướng dẫn dự thi TOEIC Placement Online
