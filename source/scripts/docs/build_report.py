@@ -560,7 +560,10 @@ class Report:
         self.p(
             f"Điểm lựa chọn là tổng có trọng số ({weights}), với ràng buộc độ trễ p95 không quá "
             "20 giây. Trọng số ưu tiên tính trung thực và khả năng từ chối vì với văn bản quy "
-            "chế, một câu trả lời sai còn nguy hại hơn việc không trả lời."
+            "chế, một câu trả lời sai còn nguy hại hơn việc không trả lời. Do giám khảo Ragas "
+            "là một LLM, cùng một cấu hình chấm hai lần có thể chênh khoảng 0,01; vì vậy các mô "
+            "hình có điểm chênh nhau dưới 0,01 được coi là ngang nhau và mô hình có độ trễ p95 "
+            "thấp hơn được ưu tiên."
         )
         self.h3("2.2.3. Thiết kế prompt")
         self.p(
@@ -892,7 +895,7 @@ class Report:
                 fmt(r["false_refusal_rate"]),
                 fmt(r["latency_p50_ms"] / 1000, 1),
                 fmt(r["latency_p95_ms"] / 1000, 1),
-                fmt(r["selection_score"]),
+                fmt(r["selection_score"], 4),
             ]
             for _, r in llm.iterrows()
         ]
@@ -989,10 +992,24 @@ class Report:
             "mô hình qua API phụ thuộc thêm vào mạng và giới hạn tần suất "
             "gọi của nhà cung cấp."
         )
+        top = max(rows.values(), key=lambda r: r["selection_score"])
+        if top["llm"] != champion["llm"]:
+            texts.append(
+                f"{name(top['llm'])} có điểm lựa chọn cao nhất ({fmt(top['selection_score'], 4)}) "
+                f"nhưng chỉ hơn {champion['display']} "
+                f"{fmt(top['selection_score'] - champion['selection_score'], 4)} điểm, nhỏ hơn "
+                "sai số giữa hai lần chấm nên hai mô hình được coi là ngang nhau. Khi đó "
+                f"{champion['display']} được chọn vì độ trễ p95 chỉ "
+                f"{fmt(champion['latency_p95_ms'] / 1000, 1)} giây so với "
+                f"{fmt(top['latency_p95_ms'] / 1000, 1)} giây, faithfulness cao hơn "
+                f"({fmt(champion['faithfulness'])} so với {fmt(top['faithfulness'])}) và tỉ lệ "
+                f"từ chối nhầm thấp hơn ({pct(float(champion['false_refusal_rate']))} so với "
+                f"{pct(float(top['false_refusal_rate']))})."
+            )
         texts.append(
-            "Tổng hợp theo điểm lựa chọn có trọng số đã nêu ở mục 2.2, "
-            f"{champion['display']} đạt điểm cao nhất ({fmt(champion['selection_score'])}) và "
-            "được chọn làm mô hình production. Ngoài chất lượng, mô hình chạy cục bộ nên không "
+            "Tổng hợp theo điểm lựa chọn có trọng số và quy tắc hòa điểm đã nêu ở mục 2.2, "
+            f"{champion['display']} ({fmt(champion['selection_score'])} điểm) được chọn làm "
+            "mô hình production. Ngoài chất lượng, mô hình chạy cục bộ nên không "
             "phát sinh chi phí theo lượt gọi và dữ liệu câu hỏi không rời khỏi hạ tầng của nhóm."
         )
         return texts

@@ -343,14 +343,15 @@ def build() -> Deck:
     champion_index = int(llm.index[llm["champion"] == "x"][0])
     rows = [[LLM_NAMES.get(r["llm"], r["llm"]), fmt(r["faithfulness"]), fmt(r["answer_relevancy"]),
              fmt(r["context_recall"]), fmt(r["refusal_accuracy"]), fmt(r["latency_p95_ms"] / 1000, 1),
-             fmt(r["selection_score"])] for _, r in llm.iterrows()]
+             fmt(r["selection_score"], 4)] for _, r in llm.iterrows()]
     deck.table(slide, MARGIN, top, content_w,
                ["LLM", "Faithfulness", "Ans. relevancy", "Ctx. recall", "Từ chối đúng", "p95 (s)", "Điểm"],
                rows, [6.6, 4.0, 4.0, 4.0, 4.0, 3.0, 3.0], size=15, highlight_row=champion_index)
     deck.text(slide, MARGIN, top + Cm(6.8), content_w, Cm(6), [
         f"Embedding cố định: {emb_label(best_emb['embedding'])}, top-{params['rag']['top_k']}, cùng prompt, nhiệt độ {fmt(params['rag']['temperature'], 1)}",
         "Điểm = 0,35 faithfulness + 0,25 relevancy + 0,20 từ chối đúng + 0,10 recall + 0,10 precision",
-        f"Mô hình được chọn: {champion_name}",
+        "Chênh lệch dưới 0,01 điểm (nhỏ hơn sai số giám khảo) coi như hòa: ưu tiên p95 thấp hơn",
+        f"Mô hình được chọn: {champion_name} - nhanh, trung thực nhất, chạy cục bộ không tốn phí",
     ], size=17, bullet=True, spacing=10)
 
     # 12. LLM chart

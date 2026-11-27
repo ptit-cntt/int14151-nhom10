@@ -103,9 +103,12 @@ def shoot_grafana(browser, grafana_url: str) -> None:
 
 
 def shoot_mlflow(browser, mlflow_url: str) -> None:
-    page = browser.new_page(viewport={"width": 1600, "height": 900}, device_scale_factor=1.5)
+    page = browser.new_page(viewport={"width": 1600, "height": 1000}, device_scale_factor=1.5)
     page.goto(mlflow_url, wait_until="networkidle")
     page.get_by_text("docqa-llm-comparison").first.click()
+    page.wait_for_timeout(2_000)
+    # Chế độ biểu đồ: thấy ngay chỉ số của từng LLM thay vì bảng run trống cột metric
+    page.goto(f"{page.url.split('?')[0]}?compareRunsMode=CHART", wait_until="networkidle")
     page.wait_for_timeout(3_000)
     # Đóng popup gợi ý loại experiment (nếu có) để không che bảng run
     confirm = page.get_by_role("button", name="Confirm")
