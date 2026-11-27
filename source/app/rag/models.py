@@ -17,6 +17,7 @@ OLLAMA_CONTEXT_TOKENS = 8192
 # Chặn vòng lặp sinh vô hạn (đã gặp ở Llama 3.1/Mistral: >100k ký tự, ~13 phút/câu);
 # câu trả lời hợp lệ dài nhất quan sát được < 2.000 ký tự, tức dưới ~700 token.
 OLLAMA_MAX_OUTPUT_TOKENS = 1024
+DEEPSEEK_BASE_URL = "https://api.deepseek.com"
 
 
 class ModelConfigError(ValueError):
@@ -136,5 +137,17 @@ def get_chat_model(key: str, temperature: float = 0.1) -> BaseChatModel:
             model=config["model"],
             temperature=temperature,
             api_key=_require(settings.openai_api_key, "OPENAI_API_KEY"),
+        )
+    if provider == "deepseek":
+        from langchain_openai import ChatOpenAI
+
+        # API tương thích OpenAI; tắt thinking (mặc định bật) vì judge chỉ cần trả JSON
+        # ngắn, thinking làm chậm và tốn token output
+        return ChatOpenAI(
+            model=config["model"],
+            temperature=temperature,
+            base_url=DEEPSEEK_BASE_URL,
+            api_key=_require(settings.deepseek_api_key, "DEEPSEEK_API_KEY"),
+            extra_body={"thinking": {"type": "disabled"}},
         )
     raise ModelConfigError(f"Provider LLM không hỗ trợ: {provider}")

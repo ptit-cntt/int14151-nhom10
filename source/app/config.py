@@ -26,6 +26,7 @@ class Settings(BaseSettings):
     ollama_base_url: str = "http://localhost:11434"
     openai_api_key: str | None = None
     google_api_key: str | None = None
+    deepseek_api_key: str | None = None
     admin_token: str | None = None
     cors_origins: str = "*"
     # Cho phép override model production mà không sửa params.yaml (vd: A/B test)
