@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 
+import pandas as pd
 from eval_common import (
     REPORTS_DIR,
     load_testset,
@@ -17,7 +18,13 @@ from eval_common import (
     save_table,
     setup_logging,
 )
-from ragas_eval import build_pipeline, generate_answers, score_with_ragas, summarize
+from ragas_eval import (
+    RAGAS_METRIC_NAMES,
+    build_pipeline,
+    generate_answers,
+    score_with_ragas,
+    summarize,
+)
 
 from app.config import load_params
 
@@ -36,11 +43,21 @@ def selection_score(summary: dict[str, float]) -> float:
     return sum(weight * summary[name] for name, weight in SELECTION_WEIGHTS.items())
 
 
+def frame_from_records(records: list[dict]) -> pd.DataFrame:
+    """Dựng lại bảng điểm Ragas từ các bản ghi đã chấm (record["ragas"])."""
+    return pd.DataFrame([r["ragas"] for r in records if r.get("ragas")], columns=RAGAS_METRIC_NAMES)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--llms", nargs="*")
     parser.add_argument("--embedding")
     parser.add_argument("--limit", type=int)
+    parser.add_argument(
+        "--reuse",
+        action="store_true",
+        help="Dùng lại kết quả đã chấm trong reports/runs nếu có (tránh gọi lại API tốn quota)",
+    )
     args = parser.parse_args()
     setup_logging()
     params = load_params()
@@ -50,9 +67,18 @@ def main() -> None:
     rows = []
     for llm_key in args.llms or evaluation["candidate_llms"]:
         logger.info("=== LLM %s (embedding %s) ===", llm_key, embedding_key)
-        pipeline = build_pipeline(llm_key, embedding_key)
-        records = generate_answers(pipeline, samples, tag=f"llm_{llm_key}")
-        frame = score_with_ragas(records, evaluation["judge_llm"], evaluation["judge_embedding"])
+        scored_path = REPORTS_DIR / "runs" / f"llm_{llm_key}_scored.json"
+        is_reused = args.reuse and scored_path.exists()
+        if is_reused:
+            records = json.loads(scored_path.read_text(encoding="utf-8"))
+            frame = frame_from_records(records)
+            logger.info("Dùng lại %s", scored_path.name)
+        else:
+            pipeline = build_pipeline(llm_key, embedding_key)
+            records = generate_answers(pipeline, samples, tag=f"llm_{llm_key}")
+            frame = score_with_ragas(
+                records, evaluation["judge_llm"], evaluation["judge_embedding"]
+            )
         summary = summarize(records, frame)
         summary["selection_score"] = selection_score(summary)
         row = {
@@ -62,9 +88,9 @@ def main() -> None:
         }
         rows.append(row)
         logger.info("%s", row)
-        (REPORTS_DIR / "runs" / f"llm_{llm_key}_scored.json").write_text(
-            json.dumps(records, ensure_ascii=False, indent=1), encoding="utf-8"
-        )
+        if is_reused:
+            continue  # run đã có trên MLflow, không ghi trùng
+        scored_path.write_text(json.dumps(records, ensure_ascii=False, indent=1), encoding="utf-8")
         with mlflow_run("docqa-llm-comparison", llm_key) as mlflow:
             if mlflow:
                 mlflow.log_params({"llm": llm_key, "embedding": embedding_key, "n": len(samples)})
