@@ -30,7 +30,7 @@ from app.config import ROOT_DIR, Settings, get_settings, load_params
 from app.monitoring import metrics
 from app.rag.loaders import SUPPORTED_EXTENSIONS, UnsupportedDocumentError, load_document
 from app.rag.models import get_chat_model, get_embeddings
-from app.rag.pipeline import RagPipeline
+from app.rag.pipeline import RagPipeline, is_refusal
 from app.rag.prompts import load_prompt
 
 logger = logging.getLogger("docqa.api")
@@ -207,8 +207,11 @@ def chat_stream(body: ChatRequest, pipeline: RagPipeline = Depends(get_pipeline)
             "generation": round(total_ms - retrieval_ms, 1),
             "total": round(total_ms, 1),
         }
-        _observe_answer(llm, timings, sources[0].score if sources else None, "".join(parts))
-        yield json.dumps({"type": "done", "timings_ms": timings}) + "\n"
+        answer = "".join(parts)
+        _observe_answer(llm, timings, sources[0].score if sources else None, answer)
+        # Nguồn đã gửi trước khi biết câu trả lời; báo giao diện ẩn đi nếu là câu từ chối
+        done = {"type": "done", "timings_ms": timings, "refused": is_refusal(answer)}
+        yield json.dumps(done) + "\n"
 
     return StreamingResponse(event_stream(), media_type="application/x-ndjson")
 

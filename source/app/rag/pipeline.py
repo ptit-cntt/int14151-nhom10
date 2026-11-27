@@ -24,10 +24,19 @@ _ADD_BATCH_SIZE = 64
 _HEADER_SUFFIX = "_ctx"
 
 
+REFUSAL_MARKERS = ("không tìm thấy thông tin", "không có thông tin")
+
+
 def collection_name_for(embedding_key: str, contextual_header: bool = False) -> str:
     """Mỗi embedding (và mỗi kiểu chunk) 1 collection riêng: vector khác chiều/nội dung."""
     name = _COLLECTION_PREFIX + re.sub(r"[^a-zA-Z0-9_-]", "_", embedding_key)
     return name + _HEADER_SUFFIX if contextual_header else name
+
+
+def is_refusal(answer: str) -> bool:
+    """Câu trả lời là câu từ chối (prompt quy định câu cố định, mô hình có thể diễn đạt khác)."""
+    lowered = answer.lower()
+    return any(marker in lowered for marker in REFUSAL_MARKERS)
 
 
 def strip_reasoning(text: str) -> str:
@@ -155,9 +164,11 @@ class RagPipeline:
         documents = [document for document, _ in hits]
         response = self.llm.invoke(self._build_messages(question, documents))
         finished = time.perf_counter()
+        answer = strip_reasoning(str(response.content))
         return RagAnswer(
-            answer=strip_reasoning(str(response.content)),
-            sources=self._to_sources(hits),
+            answer=answer,
+            # Câu từ chối không dựa trên đoạn nào -> không hiển thị nguồn gây hiểu nhầm
+            sources=[] if is_refusal(answer) else self._to_sources(hits),
             timings_ms={
                 "retrieval": round((retrieved - started) * 1000, 1),
                 "generation": round((finished - retrieved) * 1000, 1),

@@ -2,12 +2,14 @@ import json
 
 import pytest
 from fastapi.testclient import TestClient
+from langchain_core.language_models.fake_chat_models import FakeListChatModel
 
 from app.api.feedback_store import FeedbackStore
 from app.api.main import app
 from app.config import get_settings
 
 ADMIN_HEADERS = {"X-Admin-Token": "secret-token"}
+REFUSAL = "Tôi không tìm thấy thông tin này trong tài liệu hiện có."
 
 
 def _text_file(name: str, text: str) -> dict:
@@ -49,6 +51,25 @@ def test_chat_stream_emits_sources_tokens_done(client):
     events = [json.loads(line) for line in response.text.splitlines() if line]
     assert events[0]["type"] == "sources" and events[-1]["type"] == "done"
     assert any(event["type"] == "token" for event in events)
+
+
+def test_chat_stream_answer_not_refusal_done_not_refused(client):
+    response = client.post("/api/chat/stream", json={"question": "Đăng ký tối thiểu?"})
+    done = json.loads(response.text.splitlines()[-1])
+    assert done["refused"] is False
+
+
+def test_chat_refusal_answer_returns_no_sources(client, pipeline):
+    pipeline.llm = FakeListChatModel(responses=[REFUSAL])
+    body = client.post("/api/chat", json={"question": "Thời tiết Hà Nội?"}).json()
+    assert body["answer"] == REFUSAL and body["sources"] == []
+
+
+def test_chat_stream_refusal_answer_done_marked_refused(client, pipeline):
+    pipeline.llm = FakeListChatModel(responses=[REFUSAL])
+    response = client.post("/api/chat/stream", json={"question": "Thời tiết Hà Nội?"})
+    done = json.loads(response.text.splitlines()[-1])
+    assert done["type"] == "done" and done["refused"] is True
 
 
 def test_upload_without_token_returns_401(client):

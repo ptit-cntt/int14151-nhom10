@@ -133,6 +133,8 @@
             body.textContent = answer;
           } else if (event.type === 'done') {
             meta.timings_ms = event.timings_ms;
+            // Câu từ chối không dựa trên tài liệu nào: bỏ danh sách nguồn để tránh hiểu nhầm
+            if (event.refused) botMessage.querySelector('.msg-sources').replaceChildren();
           } else if (event.type === 'error') {
             throw new Error(event.message);
           }

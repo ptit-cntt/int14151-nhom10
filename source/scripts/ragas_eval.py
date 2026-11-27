@@ -18,10 +18,9 @@ from eval_common import REPORTS_DIR, logger, percentile, write_jsonl
 
 from app.config import get_settings, load_params
 from app.rag.models import get_chat_model, get_embeddings
-from app.rag.pipeline import RagPipeline
+from app.rag.pipeline import RagPipeline, is_refusal
 from app.rag.prompts import load_prompt
 
-REFUSAL_MARKERS = ("không tìm thấy thông tin", "không có thông tin")
 RAGAS_METRIC_NAMES = ["faithfulness", "answer_relevancy", "context_precision", "context_recall"]
 
 
@@ -63,11 +62,6 @@ def generate_answers(pipeline: RagPipeline, samples: list[dict], tag: str) -> li
             logger.info("[%s] %d/%d câu", tag, index, len(samples))
     write_jsonl(REPORTS_DIR / "runs" / f"{tag}.jsonl", records)
     return records
-
-
-def is_refusal(answer: str) -> bool:
-    lowered = answer.lower()
-    return any(marker in lowered for marker in REFUSAL_MARKERS)
 
 
 def score_with_ragas(records: list[dict], judge_llm_key: str, judge_embedding_key: str):
