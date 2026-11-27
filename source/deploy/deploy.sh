@@ -35,6 +35,12 @@ PAGES_DIR="$DEPLOY/cloudflare-pages"
 
 log() { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
 remote() { $SSH_CMD "$@"; }
+require() {
+  local name
+  for name in "$@"; do
+    [[ -n "${!name:-}" ]] || { echo "Thiếu $name trong $ENV_FILE"; exit 1; }
+  done
+}
 env_get() { printf '%s' "${!1:-}"; }
 rand() { LC_ALL=C tr -dc 'A-Za-z0-9' </dev/urandom | head -c "$1"; }
 
