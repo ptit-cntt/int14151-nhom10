@@ -11,6 +11,8 @@ container hóa, CI/CD và giám sát.
 
 - Ứng dụng: https://docqa-nhom10.pages.dev
 - Mã nguồn: https://github.com/ptit-cntt/int14151-nhom10
+- Tài liệu (thư mục `docs/`): Báo cáo cuối khóa (.docx/.pdf), Action Plan, WBS (.xlsx),
+  slide trình bày `DocQA_Slides.pptx`/`.pdf`
 
 | Thành viên | Mã SV | Vai trò |
 |---|---|---|
@@ -129,6 +131,34 @@ python scripts/make_figures.py            # vẽ biểu đồ cho báo cáo
 ```
 
 Kết quả nằm trong `source/reports/` và được log lên MLflow (`MLFLOW_TRACKING_URI`).
+`compare_llms.py --reuse` dựng lại bảng từ kết quả đã chấm trong `reports/runs/`, chỉ chạy
+mô hình chưa có kết quả (tránh gọi lại API trả phí).
+
+### Kết quả (testset 74 câu trong phạm vi + 6 câu ngoài phạm vi)
+
+Truy xuất (top-5, contextual chunk header "tên văn bản - Điều" ở đầu mỗi chunk):
+
+| Embedding | Hit@1 | Hit@5 | MRR | Truy vấn p50 |
+|---|---|---|---|---|
+| **BGE-M3 + header** | **0,595** | **0,838** | **0,688** | 29 ms |
+| OpenAI ada-002 + header | 0,460 | 0,838 | 0,602 | 370 ms |
+| BGE-M3 (chunk gốc) | 0,419 | 0,703 | 0,533 | 30 ms |
+| PhoBERT + header | 0,392 | 0,730 | 0,522 | 34 ms |
+| multilingual-e5-base + header | 0,365 | 0,635 | 0,472 | 45 ms |
+
+Sinh câu trả lời (embedding BGE-M3 + header, prompt v3, giám khảo Ragas GPT-4.1 mini):
+
+| LLM | Faithfulness | Answer rel. | Từ chối đúng | Từ chối nhầm | p95 | Điểm |
+|---|---|---|---|---|---|---|
+| Gemini 2.5 Flash | 0,929 | 0,727 | 100% | 13,5% | 10,2 s | 0,8708 |
+| **Qwen3 8B** | **0,953** | 0,700 | 100% | 6,8% | **2,2 s** | 0,8697 |
+| Llama 3.1 8B | 0,883 | 0,639 | 100% | 16,2% | 3,0 s | 0,8313 |
+| Mistral 7B | 0,846 | 0,779 | 66,7% | 2,7% | 12,0 s | 0,7880 |
+
+Hai mô hình chênh dưới 0,01 điểm (nhỏ hơn sai số giữa hai lần chấm) được coi là hòa và mô
+hình có p95 thấp hơn được chọn -> **Qwen3 8B** (chạy cục bộ, không tốn phí theo lượt gọi).
+Cấu hình production (Qwen3 8B + prompt v4) đạt quality gate: faithfulness 0,936,
+answer relevancy 0,768, context recall 0,860, context precision 0,762.
 
 ### Quy trình thay đổi prompt / mô hình (LLMOps)
 
@@ -136,6 +166,20 @@ Kết quả nằm trong `source/reports/` và được log lên MLflow (`MLFLOW_
 2. `python scripts/run_ragas.py --prompt-ref staging --gate`.
 3. Nếu đạt ngưỡng trong `params.yaml > evaluation.thresholds`: đổi alias `production`,
    mở Pull Request. Workflow `rag-eval.yml` chạy lại Ragas trên runner trước khi merge.
+
+### Dựng tài liệu (báo cáo, Action Plan, WBS, slide)
+
+Yêu cầu ONLYOFFICE Desktop Editors (bộ chuyển đổi `x2t` xuất PDF) và Microsoft Edge (chụp
+màn hình); số liệu lấy trực tiếp từ `reports/`.
+
+```bash
+uv pip install --python .venv -r requirements-docs.txt
+python scripts/docs/take_screenshots.py   # cần stack Docker đang chạy
+python scripts/docs/build_report.py       # docs/Project_Final Report.docx + .pdf (mục lục có số trang)
+python scripts/docs/build_action_plan.py
+python scripts/docs/build_wbs.py
+python scripts/docs/build_slides.py
+```
 
 ## 6. Triển khai
 
