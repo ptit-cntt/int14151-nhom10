@@ -37,10 +37,21 @@ SELECTION_WEIGHTS = {
     "context_precision": 0.10,
 }
 MAX_P95_LATENCY_MS = 20000  # ràng buộc trải nghiệm chat
+# Chênh lệch điểm dưới mức này nhỏ hơn sai số của giám khảo LLM giữa hai lần chấm
+# (cùng cấu hình, faithfulness dao động khoảng 0,01) -> coi như hòa, chọn mô hình nhanh hơn
+SCORE_TIE_TOLERANCE = 0.01
 
 
 def selection_score(summary: dict[str, float]) -> float:
     return sum(weight * summary[name] for name, weight in SELECTION_WEIGHTS.items())
+
+
+def pick_champion(rows: list[dict]) -> dict:
+    """Chọn mô hình điểm cao nhất; các mô hình hòa điểm thì ưu tiên p95 thấp hơn."""
+    eligible = [r for r in rows if r["latency_p95_ms"] <= MAX_P95_LATENCY_MS] or rows
+    top_score = max(r["selection_score"] for r in eligible)
+    tied = [r for r in eligible if top_score - r["selection_score"] < SCORE_TIE_TOLERANCE]
+    return min(tied, key=lambda r: r["latency_p95_ms"])
 
 
 def frame_from_records(records: list[dict]) -> pd.DataFrame:
@@ -95,8 +106,7 @@ def main() -> None:
             if mlflow:
                 mlflow.log_params({"llm": llm_key, "embedding": embedding_key, "n": len(samples)})
                 mlflow.log_metrics(summary)
-    eligible = [r for r in rows if r["latency_p95_ms"] <= MAX_P95_LATENCY_MS] or rows
-    champion = max(eligible, key=lambda r: r["selection_score"])
+    champion = pick_champion(rows)
     for row in rows:
         row["champion"] = "x" if row is champion else ""
     rows.sort(key=lambda r: r["selection_score"], reverse=True)
