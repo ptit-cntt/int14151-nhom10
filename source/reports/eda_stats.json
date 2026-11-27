@@ -1,0 +1,86 @@
+{
+  "documents": 12,
+  "pages": 275,
+  "words": 108953,
+  "chunks": 731,
+  "chunk_chars_mean": 793.7086183310533,
+  "chunk_with_article_ratio": 0.9247606019151847,
+  "testset": {
+    "in_scope": 74,
+    "out_of_scope": 6
+  },
+  "per_document": [
+    {
+      "source": "qđ_thi_sinh_toeic_placement_online",
+      "pages": 1,
+      "words": 492,
+      "chunks": 4
+    },
+    {
+      "source": "qđ_dao_tao_tieng_anh_clc",
+      "pages": 10,
+      "words": 3328,
+      "chunks": 28
+    },
+    {
+      "source": "qđ_dao_tao_vua_lam_vua_hoc",
+      "pages": 10,
+      "words": 4526,
+      "chunks": 26
+    },
+    {
+      "source": "qđ_dao_tao_tieng_anh_dai_tra",
+      "pages": 12,
+      "words": 4611,
+      "chunks": 41
+    },
+    {
+      "source": "huong_dan_thi_toeic_placement_online",
+      "pages": 13,
+      "words": 5459,
+      "chunks": 38
+    },
+    {
+      "source": "qđ_cong_tac_hoc_lieu",
+      "pages": 22,
+      "words": 7576,
+      "chunks": 53
+    },
+    {
+      "source": "qc_tuyen_sinh_dhcq_2025",
+      "pages": 19,
+      "words": 7988,
+      "chunks": 50
+    },
+    {
+      "source": "qc_tuyen_sinh_dhcq_2026",
+      "pages": 22,
+      "words": 9367,
+      "chunks": 59
+    },
+    {
+      "source": "qđ_dao_tao_tu_xa",
+      "pages": 22,
+      "words": 10896,
+      "chunks": 65
+    },
+    {
+      "source": "qđ_quan_ly_van_bang_chung_chi_2026",
+      "pages": 36,
+      "words": 11692,
+      "chunks": 80
+    },
+    {
+      "source": "qd838_qc_dao_tao_dai_hoc_tin_chi",
+      "pages": 38,
+      "words": 18430,
+      "chunks": 118
+    },
+    {
+      "source": "qđ_xay_dung_ctdt",
+      "pages": 70,
+      "words": 24588,
+      "chunks": 169
+    }
+  ]
+}

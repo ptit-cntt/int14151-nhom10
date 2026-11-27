@@ -1,0 +1,29 @@
+{
+  "timestamp": "20261127_183140",
+  "llm": "qwen3-8b",
+  "embedding": "bge-m3",
+  "prompt_version": "v3",
+  "samples": 80,
+  "summary": {
+    "faithfulness": 0.9453346203346202,
+    "answer_relevancy": 0.6963696924373276,
+    "context_precision": 0.747072072027408,
+    "context_recall": 0.8513513513513513,
+    "refusal_accuracy": 1.0,
+    "false_refusal_rate": 0.06756756756756757,
+    "error_rate": 0.0,
+    "latency_p50_ms": 1104.0,
+    "latency_p95_ms": 2240.2,
+    "answer_chars_avg": 281.14864864864865
+  },
+  "thresholds": {
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.7,
+    "context_recall": 0.7,
+    "context_precision": 0.6
+  },
+  "gate_passed": false,
+  "failures": [
+    "answer_relevancy=0.696 < 0.7"
+  ]
+}
