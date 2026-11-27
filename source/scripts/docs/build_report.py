@@ -13,7 +13,6 @@ Usage:
 from __future__ import annotations
 
 import re
-import shutil
 import sys
 from pathlib import Path
 
@@ -55,6 +54,7 @@ from report_data import (  # noqa: E402
 COVER_TEMPLATE = REPO_DIR / "Project_Final Report_Bia.docx"
 OUTPUT = DOCS_DIR / "Project_Final Report.docx"
 TOC_PLACEHOLDER = "0"
+COVER_BLANK_LINES_KEPT = 3  # số dòng trống giữ lại trước "Hà Nội, tháng ..." để bìa vừa 1 trang
 
 
 # ============================================================
@@ -89,7 +89,41 @@ def build_cover() -> docx.document.Document:
     for extra in member_lines[1:]:
         kit.remove_paragraph(extra)
     kit.configure_page(doc.sections[0])
+    clear_headers_footers(doc.sections[0])
+    fit_cover_on_one_page(doc)
     return doc
+
+
+def clear_headers_footers(section) -> None:
+    """Mẫu bìa còn sót header/footer của nhóm khác (tên môn, tên đề tài) -> xóa trắng."""
+    parts = (
+        section.header,
+        section.footer,
+        section.first_page_header,
+        section.first_page_footer,
+        section.even_page_header,
+        section.even_page_footer,
+    )
+    for part in parts:
+        for para in part.paragraphs:
+            for run in para.runs:
+                run.text = ""
+
+
+def fit_cover_on_one_page(doc) -> None:
+    """Mẫu bìa khổ Letter, lề hẹp; sang A4 lề 3 - 2 cm thì dòng "Hà Nội..." tràn sang trang 2.
+
+    Bớt các dòng trống giữa danh sách thành viên và dòng địa điểm - thời gian.
+    """
+    paragraphs = doc.paragraphs
+    date_index = next(i for i, p in enumerate(paragraphs) if p.text.strip() == PLACE_DATE)
+    blanks = []
+    for para in reversed(paragraphs[:date_index]):
+        if para.text.strip():
+            break
+        blanks.append(para)
+    for para in blanks[COVER_BLANK_LINES_KEPT:]:
+        kit.remove_paragraph(para)
 
 
 # ============================================================
@@ -276,6 +310,10 @@ class Report:
     def emb_label(self, key: str) -> str:
         base, _, suffix = key.partition("+")
         return self.EMB_NAMES.get(base, base) + (" + header" if suffix else "")
+
+    def next_table_label(self) -> str:
+        """Nhãn của bảng sắp được thêm, để tham chiếu trong đoạn văn đứng ngay trước bảng."""
+        return f"Bảng {self.num.chapter}.{self.num.tables + 1}"
 
     def champion(self) -> dict:
         row = self.llm[self.llm["champion"] == "x"].iloc[0].to_dict()
@@ -1098,7 +1136,7 @@ class Report:
         self.h3("3.5.3. Các vòng cải tiến")
         self.p(
             "Trong quá trình phát triển, mỗi lỗi quan sát được đều được phân tích nguyên nhân, "
-            "sửa và đo lại. Bảng 3.10 tổng hợp các cải tiến chính."
+            f"sửa và đo lại. {self.next_table_label()} tổng hợp các cải tiến chính."
         )
         self.table(
             "Các cải tiến chính trong quá trình phát triển",
@@ -1373,33 +1411,40 @@ class Report:
 # Tính số trang từ PDF
 # ============================================================
 _SPACE = re.compile(r"\s+")
+PAGE_NUMBER_SLACK = 6  # số ký tự tối đa của số trang footer đứng trước nội dung
 
 
 def _squash(text: str) -> str:
     return _SPACE.sub("", text)
 
 
-def locate_pages(pdf_path: Path, items: list[str], body_marker: str) -> dict[str, str]:
-    """Tìm trang (đánh số thân bài, bắt đầu từ 1) của từng đề mục theo thứ tự xuất hiện."""
+def locate_pages(pdf_path: Path, groups: list[list[str]], body_marker: str) -> dict[str, str]:
+    """Tìm trang (đánh số thân bài, bắt đầu từ 1) của từng mục.
+
+    Mỗi nhóm (đề mục, hình, bảng) xếp theo thứ tự xuất hiện nên dò tuần tự trong nhóm,
+    sang nhóm mới thì dò lại từ đầu thân bài.
+    """
     document = pymupdf.open(pdf_path)
     pages = [_squash(page.get_text()) for page in document]
     marker = _squash(body_marker)
-    # Trang đầu thân bài: trang có heading chương 1 ở dòng đầu (sau mục lục)
     body_start = next(
         index
         for index, text in enumerate(pages)
-        if text.startswith(marker) and "MỤCLỤC" not in text
+        # Số trang ở footer có thể đứng trước nội dung trong text trích xuất (vd "1" + "1. GIỚI
+        # THIỆU" -> "11.GIỚI...") nên chỉ yêu cầu marker nằm ngay sau vài ký tự đầu trang
+        if marker in text[: len(marker) + PAGE_NUMBER_SLACK] and "MỤCLỤC" not in text
     )
     result: dict[str, str] = {}
-    cursor = body_start
-    for item in items:
-        key = _squash(item)
-        for index in range(cursor, len(pages)):
-            if key in pages[index]:
-                result[item] = str(index - body_start + 1)
-                cursor = index
-                break
-    missing = [item for item in items if item not in result]
+    for items in groups:
+        cursor = body_start
+        for item in items:
+            key = _squash(item)
+            for index in range(cursor, len(pages)):
+                if key in pages[index]:
+                    result[item] = str(index - body_start + 1)
+                    cursor = index
+                    break
+    missing = [item for items in groups for item in items if item not in result]
     if missing:
         raise RuntimeError(f"Không định vị được trang cho: {missing[:5]}")
     return result
@@ -1423,15 +1468,17 @@ def main() -> None:
     first = render(None, draft)
     first.doc.save(OUTPUT)
     pdf = to_pdf(OUTPUT)
-    items = (
-        [text for _, text in draft.headings] + draft.num.figure_captions + draft.num.table_captions
-    )
-    pages = locate_pages(pdf, items, "1. GIỚI THIỆU")
+    groups = [
+        [text for _, text in draft.headings],
+        draft.num.figure_captions,
+        draft.num.table_captions,
+    ]
+    items = [item for group in groups for item in group]
+    pages = locate_pages(pdf, groups, "1. GIỚI THIỆU")
     # Lượt 2: điền số trang thật
     final = render(pages, draft)
     final.doc.save(OUTPUT)
     to_pdf(OUTPUT)
-    shutil.copy(OUTPUT.with_suffix(".pdf"), DOCS_DIR / "Project_Final Report.pdf")
     print(f"Đã dựng {OUTPUT} và PDF ({len(items)} mục trong mục lục/danh mục)")
 
 

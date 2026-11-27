@@ -95,7 +95,8 @@ def shoot_grafana(browser, grafana_url: str) -> None:
     )
     page = context.new_page()
     page.goto(
-        f"{grafana_url}/d/docqa-overview?orgId=1&from=now-30m&to=now&kiosk", wait_until="networkidle"
+        f"{grafana_url}/d/docqa-overview?orgId=1&from=now-30m&to=now&kiosk",
+        wait_until="networkidle",
     )
     page.wait_for_timeout(5_000)  # chờ các panel truy vấn Prometheus xong
     page.screenshot(path=SCREENSHOTS_DIR / "grafana.png")

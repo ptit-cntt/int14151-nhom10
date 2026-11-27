@@ -28,6 +28,8 @@ from docx.enum.text import (
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
+from docx.styles import BabelFish
+from PIL import Image
 
 FONT = "Times New Roman"
 BODY_SIZE = 13
@@ -35,6 +37,8 @@ TABLE_SIZE = 12
 LINE_SPACING = 1.3
 FIRST_LINE_INDENT = Cm(1)
 TEXT_WIDTH_CM = 16.0  # 21 - 3 - 2
+KEEP_TABLE_MAX_ROWS = 15  # bảng tới chừng này dòng thì không cho tách trang
+MAX_FIGURE_HEIGHT_CM = 17.0  # chừa chỗ cho chú thích và dòng văn bản trên cùng trang
 FIGURE_STYLE = "Chú thích hình"
 TABLE_STYLE = "Chú thích bảng"
 FRONT_TITLE_STYLE = "Tiêu đề phần mở đầu"
@@ -67,11 +71,25 @@ def set_font(target, size: float | None = None, bold=None, italic=None) -> None:
 
 def _paragraph_style(doc, name: str, base: str = "Normal"):
     styles = doc.styles
-    if name in [s.name for s in styles]:
-        return styles[name]
+    internal = BabelFish.ui2internal(name)
+    for style in styles:
+        if style.name == name:
+            # Mẫu bìa do trình soạn thảo khác Word tạo ghi w:name="Heading 1" thay vì tên chuẩn
+            # "heading 1": python-docx tra không thấy và Word không coi là style đề mục có sẵn
+            style.element.name_val = internal
+            return style
     style = styles.add_style(name, WD_STYLE_TYPE.PARAGRAPH)
     style.base_style = styles[base]
     return style
+
+
+def _set_outline_level(style, level: int) -> None:
+    ppr = style.element.get_or_add_pPr()
+    for existing in ppr.findall(qn("w:outlineLvl")):
+        ppr.remove(existing)
+    outline = OxmlElement("w:outlineLvl")
+    outline.set(qn("w:val"), str(level))
+    ppr.append(outline)
 
 
 def setup_styles(doc: DocumentObject) -> None:
@@ -87,8 +105,10 @@ def setup_styles(doc: DocumentObject) -> None:
         "Heading 2": (13, True, False, Pt(10), Pt(6)),
         "Heading 3": (13, True, True, Pt(6), Pt(6)),
     }
-    for name, (size, bold, italic, before, after) in heading_specs.items():
-        style = doc.styles[name]
+    for level, (name, (size, bold, italic, before, after)) in enumerate(heading_specs.items()):
+        # Mẫu bìa không khai báo sẵn style Heading -> tạo mới, gán outline level cho mục lục
+        style = _paragraph_style(doc, name)
+        _set_outline_level(style, level)
         set_font(style, size, bold=bold, italic=italic)
         style.paragraph_format.space_before = before
         style.paragraph_format.space_after = after
@@ -96,6 +116,8 @@ def setup_styles(doc: DocumentObject) -> None:
         style.paragraph_format.keep_with_next = True
         style.paragraph_format.first_line_indent = Cm(0)
         style.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
+        # Chương (Heading 1) luôn bắt đầu ở trang mới
+        style.paragraph_format.page_break_before = level == 0
 
     for name, italic, bold in ((FIGURE_STYLE, True, False), (TABLE_STYLE, False, True)):
         style = _paragraph_style(doc, name)
@@ -112,11 +134,7 @@ def setup_styles(doc: DocumentObject) -> None:
     front.paragraph_format.space_after = Pt(18)
 
     for level in (1, 2, 3):
-        style = (
-            _paragraph_style(doc, f"TOC {level}")
-            if f"TOC {level}" not in [s.name for s in doc.styles]
-            else doc.styles[f"TOC {level}"]
-        )
+        style = _paragraph_style(doc, f"TOC {level}")
         set_font(style, BODY_SIZE, bold=level == 1)
         style.paragraph_format.left_indent = Cm(0.6 * (level - 1))
         style.paragraph_format.space_after = Pt(3)
@@ -254,8 +272,38 @@ def table(
         for row in grid.rows:
             for col, width in enumerate(widths_cm):
                 row.cells[col].width = Cm(width)
+    _keep_table_together(grid, keep_whole=len(rows) <= KEEP_TABLE_MAX_ROWS)
     doc.add_paragraph().paragraph_format.space_after = Pt(0)
     return grid
+
+
+def _keep_table_together(grid, keep_whole: bool) -> None:
+    """Không cắt ngang một dòng bảng; bảng ngắn thì giữ trọn trên một trang.
+
+    Giữ trọn bảng bằng keep_with_next cho mọi dòng trừ dòng cuối (cách Word quy ước).
+    """
+    last = len(grid.rows) - 1
+    for index, row in enumerate(grid.rows):
+        tr_pr = row._tr.get_or_add_trPr()
+        cant_split = OxmlElement("w:cantSplit")
+        cant_split.set(qn("w:val"), "true")
+        tr_pr.append(cant_split)
+        if keep_whole and index < last:
+            for cell in row.cells:
+                for para in cell.paragraphs:
+                    para.paragraph_format.keep_with_next = True
+
+
+def fit_width_cm(image: Path, width_cm: float) -> float:
+    """Chiều rộng ảnh sao cho không vượt khổ chữ và chiều cao không quá MAX_FIGURE_HEIGHT_CM.
+
+    Ảnh chụp dọc (vd thanh bên giao diện) nếu chỉ co theo chiều rộng sẽ tràn hết trang và đẩy
+    chú thích sang trang sau.
+    """
+    with Image.open(image) as img:
+        aspect = img.height / img.width
+    width = min(width_cm, TEXT_WIDTH_CM)
+    return min(width, MAX_FIGURE_HEIGHT_CM / aspect)
 
 
 def figure(doc, numbering: Numbering, image: Path, caption: str, width_cm: float = 15.5):
@@ -266,7 +314,7 @@ def figure(doc, numbering: Numbering, image: Path, caption: str, width_cm: float
     para.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
     para.paragraph_format.first_line_indent = Cm(0)
     para.paragraph_format.keep_with_next = True
-    para.add_run().add_picture(str(image), width=Cm(min(width_cm, TEXT_WIDTH_CM)))
+    para.add_run().add_picture(str(image), width=Cm(fit_width_cm(image, width_cm)))
     doc.add_paragraph(label, style=FIGURE_STYLE)
     return label
 

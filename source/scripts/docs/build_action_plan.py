@@ -171,7 +171,10 @@ def main() -> None:
     write_cell(details.rows[3].cells[0], OUTCOMES, bulleted=True)
     write_cell(
         details.rows[5].cells[0],
-        [f"{m.name} - {m.role}: {m.tasks}." for m in sorted(MEMBERS, key=lambda m: not m.is_leader)],
+        [
+            f"{m.name} - {m.role}: {m.tasks}."
+            for m in sorted(MEMBERS, key=lambda m: not m.is_leader)
+        ],
         bulleted=True,
     )
     write_cell(schedule.rows[1].cells[0], SCHEDULE, bulleted=True)
