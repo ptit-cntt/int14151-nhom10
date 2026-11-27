@@ -1,3 +1,3 @@
 vector_db,search_p50_ms,search_p95_ms,build_ms,overlap@5
-"ChromaDB (HNSW, persistent)",1.528,1.894,,
-"FAISS (IndexFlatIP, in-memory)",0.229,0.319,0.8,1.0
+"ChromaDB (HNSW, persistent)",1.683,2.286,,
+"FAISS (IndexFlatIP, in-memory)",0.255,0.507,2.2,1.0

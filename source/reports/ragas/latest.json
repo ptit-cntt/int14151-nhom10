@@ -1,20 +1,20 @@
 {
-  "timestamp": "20261127_200922",
+  "timestamp": "20261128_025513",
   "llm": "qwen3-8b",
   "embedding": "bge-m3",
-  "prompt_version": "v4",
+  "prompt_version": "v5",
   "samples": 80,
   "summary": {
-    "faithfulness": 0.936132561132561,
-    "answer_relevancy": 0.7677612472839239,
-    "context_precision": 0.7615990990531616,
-    "context_recall": 0.8596096096096096,
+    "faithfulness": 0.917953667953668,
+    "answer_relevancy": 0.7332161532591172,
+    "context_precision": 0.7644894894440553,
+    "context_recall": 0.8851351351351351,
     "refusal_accuracy": 1.0,
     "false_refusal_rate": 0.06756756756756757,
     "error_rate": 0.0,
-    "latency_p50_ms": 1130.3,
-    "latency_p95_ms": 1887.5,
-    "answer_chars_avg": 256.3918918918919
+    "latency_p50_ms": 1095.9,
+    "latency_p95_ms": 2021.5,
+    "answer_chars_avg": 254.16216216216216
   },
   "thresholds": {
     "faithfulness": 0.75,

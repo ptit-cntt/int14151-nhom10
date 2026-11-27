@@ -1,9 +1,9 @@
 embedding,model,dim,chunks,index_s,hit@1,hit@3,hit@5,mrr,ndcg@5,query_p50_ms,query_p95_ms
-bge-m3+header,bge-m3,1024,731,17.4,0.5946,0.7568,0.8378,0.6878,0.7199,29.3868,32.6966
-openai-ada-002+header,text-embedding-ada-002,1536,731,24.1,0.4595,0.7568,0.8378,0.6023,0.6517,370.4093,424.7951
-bge-m3,bge-m3,1024,731,19.3,0.4189,0.6486,0.7027,0.5331,0.5745,29.8535,54.0468
-phobert+header,bkai-foundation-models/vietnamese-bi-encoder,768,731,90.1,0.3919,0.6486,0.7297,0.5221,0.5719,34.4956,44.466
-openai-ada-002,text-embedding-ada-002,1536,731,27.9,0.3784,0.6216,0.6622,0.4892,0.53,373.8288,421.8272
-multilingual-e5+header,intfloat/multilingual-e5-base,768,731,141.4,0.3649,0.5676,0.6351,0.4721,0.5108,45.1161,58.2572
-multilingual-e5,intfloat/multilingual-e5-base,768,731,134.8,0.3784,0.5135,0.5405,0.4468,0.4664,40.0924,51.5333
-phobert,bkai-foundation-models/vietnamese-bi-encoder,768,731,96.9,0.3378,0.527,0.6216,0.4428,0.4873,39.1407,53.1379
+bge-m3+header,bge-m3,1024,731,17.9,0.6081,0.7568,0.8378,0.6946,0.724,29.3108,39.4141
+openai-ada-002+header,text-embedding-ada-002,1536,731,28.0,0.473,0.7297,0.8378,0.6054,0.657,386.3447,456.4366
+bge-m3,bge-m3,1024,731,20.9,0.4189,0.6486,0.7027,0.5331,0.5745,30.4173,37.0189
+phobert+header,bkai-foundation-models/vietnamese-bi-encoder,768,731,88.7,0.3919,0.6486,0.7297,0.5243,0.5729,33.5769,46.9192
+openai-ada-002,text-embedding-ada-002,1536,731,27.2,0.3784,0.6081,0.6486,0.4854,0.5238,388.4569,449.2631
+multilingual-e5+header,intfloat/multilingual-e5-base,768,731,143.5,0.3514,0.5541,0.6216,0.4586,0.4973,44.0072,67.6248
+multilingual-e5,intfloat/multilingual-e5-base,768,731,131.2,0.3784,0.5135,0.5405,0.4468,0.4664,41.8255,60.8447
+phobert,bkai-foundation-models/vietnamese-bi-encoder,768,731,89.9,0.3378,0.527,0.6216,0.4428,0.4873,35.2327,53.3525

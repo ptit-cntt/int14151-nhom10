@@ -55,6 +55,7 @@ COVER_TEMPLATE = REPO_DIR / "Project_Final Report_Bia.docx"
 OUTPUT = DOCS_DIR / "Project_Final Report.docx"
 TOC_PLACEHOLDER = "0"
 COVER_BLANK_LINES_KEPT = 3  # số dòng trống giữ lại trước "Hà Nội, tháng ..." để bìa vừa 1 trang
+P95_LIMIT_MS = 20_000  # trùng MAX_P95_LATENCY_MS trong scripts/compare_llms.py
 
 
 # ============================================================
@@ -314,6 +315,9 @@ class Report:
     def next_table_label(self) -> str:
         """Nhãn của bảng sắp được thêm, để tham chiếu trong đoạn văn đứng ngay trước bảng."""
         return f"Bảng {self.num.chapter}.{self.num.tables + 1}"
+
+    def llm_score(self, key: str) -> float:
+        return float(self.llm[self.llm["llm"] == key]["selection_score"].iloc[0])
 
     def champion(self) -> dict:
         row = self.llm[self.llm["champion"] == "x"].iloc[0].to_dict()
@@ -1023,12 +1027,23 @@ class Report:
                 f"{pct(float(r['false_refusal_rate']))} câu trong phạm vi, tức là bỏ sót thông "
                 "tin có trong ngữ cảnh - mô hình áp dụng quy tắc từ chối của prompt quá chặt."
             )
+        too_slow = [r for r in rows.values() if r["latency_p95_ms"] > P95_LIMIT_MS]
+        if too_slow:
+            latency_note = "; ".join(
+                f"{name(r['llm'])} có p95 {fmt(r['latency_p95_ms'] / 1000, 1)} giây"
+                for r in too_slow
+            ) + (
+                f", vượt ràng buộc {P95_LIMIT_MS // 1000} giây nên bị loại khỏi lựa chọn dù "
+                "điểm chất lượng thế nào"
+            )
+        else:
+            latency_note = (
+                f"Mọi mô hình đều đáp ứng ràng buộc p95 không quá {P95_LIMIT_MS // 1000} giây"
+            )
         texts.append(
             f"Về tốc độ, {name(fastest['llm'])} có độ trễ trung vị thấp nhất "
-            f"({fmt(fastest['latency_p50_ms'] / 1000, 1)} giây). Các mô hình chạy cục bộ trên "
-            "GPU 12 GB đều đáp ứng ràng buộc p95 không quá 20 giây; "
-            "mô hình qua API phụ thuộc thêm vào mạng và giới hạn tần suất "
-            "gọi của nhà cung cấp."
+            f"({fmt(fastest['latency_p50_ms'] / 1000, 1)} giây). {latency_note}. Mô hình qua API "
+            "phụ thuộc thêm vào mạng và giới hạn tần suất gọi của nhà cung cấp."
         )
         top = max(rows.values(), key=lambda r: r["selection_score"])
         if top["llm"] != champion["llm"]:
@@ -1170,8 +1185,32 @@ class Report:
                     "Quality gate không đạt: answer relevancy 0,696 < 0,70",
                     "Câu trả lời chỉ liệt kê, không nêu lại chủ thể câu hỏi",
                     "Prompt v4: câu mở đầu trả lời thẳng câu hỏi (thử trên staging)",
-                    f"Answer relevancy lên {fmt(self.gate['summary']['answer_relevancy'])}, "
-                    "đạt gate, chuyển production",
+                    "Answer relevancy lên 0,768, đạt gate",
+                ],
+                [
+                    "Llama 3.1 chép câu ví dụ của prompt (53/80 câu), có câu lặp vô hạn",
+                    "Prompt v4 chứa câu ví dụ mang nội dung quy chế; không giới hạn độ dài sinh",
+                    "Prompt v5 dùng mẫu trung tính; giới hạn 1.024 token đầu ra",
+                    f"Selection score Llama 3.1 từ 0,64 lên {fmt(self.llm_score('llama3.1-8b'))}; "
+                    f"v5 đạt gate, chuyển production",
+                ],
+                [
+                    "Chunk đầu trang mang nhãn Điều của trang trước",
+                    "Tiêu đề Chương in hoa đứng trước heading Điều",
+                    "Bỏ qua dòng tiêu đề Chương, Mục, dòng in hoa khi xác định Điều",
+                    "27/731 chunk được gán lại đúng Điều",
+                ],
+                [
+                    "Câu từ chối vẫn hiển thị danh sách nguồn",
+                    "Nguồn được gửi trước khi biết câu trả lời",
+                    "API trả nguồn rỗng; luồng stream gắn cờ từ chối để giao diện ẩn nguồn",
+                    "Câu từ chối không kèm nguồn",
+                ],
+                [
+                    "Quality gate báo đạt khi giám khảo hết hạn mức",
+                    "Chỉ số NaN so sánh với ngưỡng luôn cho kết quả sai",
+                    "Coi NaN là không đạt, dừng đánh giá khi không chấm được câu nào",
+                    "Gate phản ánh đúng trạng thái",
                 ],
                 [
                     "Truy xuất nhầm trang bìa, nhầm văn bản",

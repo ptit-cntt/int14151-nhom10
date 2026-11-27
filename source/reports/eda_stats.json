@@ -3,7 +3,7 @@
   "pages": 275,
   "words": 108953,
   "chunks": 731,
-  "chunk_chars_mean": 793.7086183310533,
+  "chunk_chars_mean": 793.9233926128591,
   "chunk_with_article_ratio": 0.9247606019151847,
   "testset": {
     "in_scope": 74,
