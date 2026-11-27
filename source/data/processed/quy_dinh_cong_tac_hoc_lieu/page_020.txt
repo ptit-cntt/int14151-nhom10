@@ -1,0 +1,28 @@
+```markdown
+# Phụ lục 4. NHẬN XÉT PHẢN BIỆN HỌC LIỆU
+(Kèm theo Quyết định số /QĐ-HV ngày tháng năm 2017 của Giám đốc Học viện)
+
+## CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập-Tự do-Hạnh phúc
+
+### NHẬN XÉT CỦA PHẢN BIỆN
+
+| Tên học liệu: | Loại học liệu: | Chuyên ngành: | Chủ biên: | Đơn vị chủ biên: | Người phản biện: | Đơn vị công tác: | Chức vụ: | Học hàm/học vị: |
+
+## NỘI DUNG
+
+1) Đánh giá chung
+   a) Khối lượng biên soạn: 
+   b) Nội dung theo đề cương môn học: 
+   c) Cấu trúc các chương mục: 
+   d) Chất lượng chuyên môn, nghiệp vụ: 
+   e) Khả năng gợi mở tư duy sáng tạo: 
+
+2) Những điểm tồn tại hoặc chưa nhất trí với chủ biên: 
+
+3) Kiến nghị hướng bổ sung và hoàn thiện: 
+
+4) Kết luận: (Đồng ý/không đồng ý nghiệm thu): 
+   Hà Nội, Ngày tháng năm 20
+   NGƯỜI PHẢN BIỆN
+```

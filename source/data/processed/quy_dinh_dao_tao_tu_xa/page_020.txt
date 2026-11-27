@@ -1,0 +1,27 @@
+```markdown
+# Điều 38. Thủ tục đặt Trạm và thôi đặt Trạm ĐTTX
+
+## 1. Quy trình, thủ tục đặt Trạm ĐTTX
+
+a) Đơn vị nơi đặt Trạm ĐTTX lập Hồ sơ đề nghị phối hợp đào tạo bao gồm: Tóm tắt về các điều kiện đáp ứng để triển khai đặt Trạm ĐTTX gồm đội ngũ cán bộ quản lý, điều kiện cơ sở vật chất về phòng học, hội trường, máy móc thiết bị, đánh giá nhu cầu đào tạo tại địa phương về số lượng và ngành đào tạo và dự kiến kế hoạch triển khai tổ chức phối hợp thực hiện chương trình ĐTTX. Có công văn đề nghị đặt Trạm ĐTTX tại cơ sở phù hợp quy định pháp luật hiện hành;
+
+b) Đơn vị QL ĐTTX tiếp nhận công văn đề nghị về việc liên kết và đặt Trạm ĐTTX của đơn vị địa phương nơi dự kiến thực hiện các thủ tục đặt Trạm;
+
+c) Đơn vị QL ĐTTX báo cáo Giám đốc Học viện việc đặt trạm ĐTTX đã đảm bảo đáp ứng các yêu cầu về điều kiện đặt Trạm ĐTTX theo quy định để thực hiện chương trình ĐTTX cho từng ngành/chuyên ngành đào tạo;
+
+d) Phòng Đào tạo trình Giám đốc Học viện quyết định thành lập Đoàn kiểm tra;
+
+đ) Đoàn kiểm tra tổ chức kiểm tra thực tế các điều kiện tại Trạm ĐTTX, lập biên bản xác nhận điều kiện đảm bảo tại nơi đặt Trạm ĐTTX, tổng hợp hồ sơ đặt trạm ĐTTX để báo cáo Giám đốc Học viện;
+
+e) Xin ý kiến của Hội đồng Khoa học và Đào tạo Học viện về việc đặt Trạm ĐTTX trên cơ sở biên bản xác nhận điều kiện đặt Trạm;
+
+f) Trên cơ sở ý kiến đồng ý của Hội đồng Khoa học và Đào tạo Học viện, Phòng Đào tạo trình Giám đốc Học viện quyết định phê duyệt đặt Trạm ĐTTX.
+
+## 2. Thôi đặt Trạm ĐTTX: Giám đốc Học viện xem xét ra quyết định thôi đặt Trạm ĐTTX trong các trường hợp sau:
+
+a) Không còn sinh viên theo học và không có khả năng tiếp tục tuyển sinh;
+
+b) Không còn đảm bảo các điều kiện về cơ sở vật chất để thực hiện chương trình ĐTTX;
+
+c) Vi phạm các hoạt động liên quan đến ĐTTX theo quy chế của Bộ Giáo dục và Đào tạo và nội dung tại quy định này;
+```

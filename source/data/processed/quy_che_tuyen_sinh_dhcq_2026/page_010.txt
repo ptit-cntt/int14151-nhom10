@@ -1,0 +1,21 @@
+```markdown
+# Điều 11. Thông tin tuyển sinh
+
+1. Học viện xây dựng, công bố, thực hiện đúng cam kết thông tin tuyển sinh về đối tượng, điều kiện dự tuyển, nguồn tuyển, phương thức tuyển sinh, ngưỡng đầu vào, điểm cộng, độ lệch điểm, tiêu chí phụ (nếu có); có trách nhiệm giải trình với thí sinh, cơ quan quản lý nhà nước và xã hội. Thông tin tuyển sinh phải chứa đầy đủ thông tin làm căn cứ để:
+
+a) Cung cấp đủ thông tin để thí sinh lựa chọn trường, chương trình đào tạo, phương thức tuyển sinh phù hợp với năng lực, sở thích và điều kiện cá nhân; chuẩn bị các điều kiện tham gia dự tuyển và thực hiện các bước theo kế hoạch tuyển sinh của Học viện;
+
+b) Cơ quan quản lý nhà nước và xã hội giám sát việc thực hiện quy định của pháp luật và các cam kết đối với người học của Học viện trong công tác tuyển sinh và đào tạo.
+
+2. Nội dung chủ yếu của thông tin tuyển sinh bao gồm:
+
+a) Thông tin giới thiệu về Học viện, các ngành và chương trình đào tạo, gồm cả thông tin về quyết định mở ngành, quyết định ban hành chương trình đào tạo, đội ngũ giảng viên, điều kiện học tập và nghiên cứu, cơ sở vật chất, văn bằng tốt nghiệp, kết quả kiểm định chất lượng (nếu có), tỷ lệ sinh viên tốt nghiệp (trên tổng số nhập học), tỷ lệ sinh viên tốt nghiệp có việc làm phù hợp trình độ chuyên môn (Phụ lục I);
+
+b) Thông tin đầy đủ về chi phí đào tạo, mức thu học phí, mức thu dịch vụ tuyển sinh và khoản thu dịch vụ khác cho lộ trình cả khóa học, từng năm học; chính sách học bổng, miễn giảm học phí, hỗ trợ tài chính, chỗ ở ký túc xá và các chính sách ưu đãi, hỗ trợ khác dành cho người học;
+
+c) Kế hoạch tuyển sinh và phạm vi tuyển sinh các đợt trong năm (trong đó đợt 1 tuyển sinh đại học, tuyển sinh cao đẳng ngành giáo dục Mầm non chính quy phù hợp với kế hoạch chung do Bộ GDĐT ban hành), gồm cả quy định về đối tượng và điều kiện tuyển sinh, phương thức tuyển sinh, tổ hợp xét tuyển và chỉ tiêu tuyển sinh (dự kiến) đối với các chương trình, ngành, nhóm ngành đào tạo; quy tắc quy đổi tương đương ngưỡng đầu vào, điểm trúng tuyển của các phương thức, tổ hợp xét tuyển; phương thức và tiêu chí phân bổ người học theo học chương trình đào tạo của Học viện đối với trường hợp xét tuyển theo nhóm ngành, ngành có nhiều chương trình đào tạo cùng một mức điểm trúng tuyển; quy trình, thủ tục đăng ký dự tuyển và các thông tin cần thiết khác cho thí sinh;
+
+d) Các phương án xử lý rủi ro khi triển khai công tác tuyển sinh và cam kết trách nhiệm của Học viện.
+
+3. Thông tin tuyển sinh, nội dung điều chỉnh, độ lệch điểm, số lượng tuyển sinh chính thức, ngưỡng bảo đảm chất lượng đầu vào tại thông tin tuyển sinh (Phụ lục II) công bố trên Cổng thông tin điện tử của Học viện theo kế hoạch tuyển sinh chung hàng năm của
+```

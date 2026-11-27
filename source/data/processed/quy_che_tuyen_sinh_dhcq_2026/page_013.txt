@@ -1,0 +1,14 @@
+```markdown
+### Điều 16. Thông báo kết quả và xác nhận nhập học
+
+1. Học viện công bố điểm trúng tuyển (và các điều kiện, tiêu chí phụ nếu có) vào các ngành, chương trình đào tạo theo các phương thức tuyển sinh; tổ chức cho thí sinh tra cứu kết quả xét tuyển của cá nhân trên trang thông tin điện tử, cổng thông tin tuyển sinh của Học viện; giải đáp thắc mắc của thí sinh và xã hội (nếu có) về kết quả công bố.
+
+2. Học viện thông báo kết quả trúng tuyển cho từng thí sinh theo điểm và tên phương thức trúng tuyển kèm theo thủ tục nhập học và có quyền từ chối nhập học đối với thí sinh khai báo không trung thực về thông tin cá nhân đăng ký xét tuyển.
+
+3. Thí sinh xác nhận nhập học bằng hình thức trực tuyến trên Hệ thống, trước khi nhập học tại Học viện trong thời hạn quy định.
+
+4. Đối với những thí sinh không xác nhận nhập học trong thời gian quy định:
+   a) Nếu không có lý do chính đáng thì coi như thí sinh từ chối nhập học và Học viện có quyền không tiếp nhận;
+   b) Nếu do ốm đau, tai nạn, có giấy xác nhận của bệnh viện cấp cơ bản trở lên hoặc do thiên tai có xác nhận của UBND phường, xã trở lên, Học viện xem xét quyết định tiếp nhận vào học hoặc bảo lưu kết quả tuyển sinh để thí sinh vào học sau;
+   c) Nếu do sai sót, nhầm lẫn của cán bộ thực hiện công tác tuyển sinh hoặc cá nhân thí sinh gây ra, Học viện phối hợp với các cá nhân, tổ chức liên quan xem xét các minh
+```

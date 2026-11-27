@@ -1,0 +1,31 @@
+```markdown
+**Chương VII**
+
+**THỰC TẬP CUỐI KHÓA, XÉT VÀ CÔNG NHẬN TỐT NGHIỆP**
+
+**Điều 33. Cảnh báo kết quả học tập**
+
+1. Cảnh báo kết quả học tập là hình thức cảnh cáo cho sinh viên về kết quả học tập yếu kém của bản thân, đồng thời là cơ sở để xem xét điều kiện buộc thôi học.
+
+2. Cảnh báo kết quả học tập có 3 mức (mức 1, mức 2 và mức 3), có tính tích lũy và tính giảm nhẹ. Thời điểm tiến hành xem xét cảnh cáo học tập là thời điểm tiến hành xử lý học tập cuối mỗi học kỳ (không xem xét các sinh viên đang được phép nghỉ học tạm thời tại thời điểm xét).
+
+3. Cảnh báo kết quả học tập mức 1 áp dụng đối với các sinh viên phạm một trong các điều kiện sau:
+
+   a) Tổng số tín chỉ không đạt trong học kỳ vượt quá 50% khối lượng đã đăng ký trong học kỳ, hoặc tổng số tín chỉ nợ đọng từ đầu khóa học vượt quá 24;
+
+   b) Điểm trung bình chung học kỳ đạt dưới 0,8 đối với học kỳ đầu của khóa học, dưới 1,0 đối với các học kỳ tiếp theo;
+
+   c) Điểm trung bình chung tích lũy đạt dưới 1,20 đối với sinh viên trình độ năm thứ nhất, dưới 1,40 đối với sinh viên trình độ năm thứ hai, dưới 1,60 đối với sinh viên trình độ năm thứ ba và dưới 1,80 đối với sinh viên các năm tiếp theo.
+
+4. Cảnh báo kết quả học tập mức 2 áp dụng cho các sinh viên đã bị cảnh báo mức 1 nhưng kết quả của lần xử lý tiếp theo không được cải thiện (tiếp tục phạm vào một trong hai điều kiện tại điểm a khoản 3 của Điều này).
+
+5. Cảnh báo kết quả học tập mức 3 áp dụng cho các sinh viên đã bị cảnh báo mức 2 nhưng kết quả của lần xử lý tiếp theo không được cải thiện. Sinh viên bị cảnh báo kết quả học tập mức 3 sẽ bị đưa vào danh sách xem xét buộc thôi học.
+
+6. Sinh viên đã bị cảnh báo kết quả học tập ở mức 1 hoặc mức 2, nếu trong lần xử lý học tập tiếp theo kết quả học tập được cải thiện (không phạm vào các điều kiện tại điểm a khoản 3 của Điều này) thì mức cảnh báo sẽ được hạ xuống một (01) mức.
+
+**Điều 34. Thực tập cuối khóa**
+
+1. Học phần thực tập cuối khóa là học phần tiên quyết trước khi sinh viên đăng ký làm đồ án, khóa luận tốt nghiệp hoặc học, thi các học phần chuyên môn để thay thế; được bố trí vào học kỳ cuối cùng của chương trình đào tạo.
+
+2. Tất cả sinh viên đều phải đăng ký nghiên cứu và viết chuyên đề thực tập cuối khóa.
+```

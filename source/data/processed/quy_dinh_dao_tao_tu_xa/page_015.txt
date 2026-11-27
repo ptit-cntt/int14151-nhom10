@@ -1,0 +1,11 @@
+```markdown
+# Điều 30. Hệ thống đào tạo trực tuyến:
+
+1. Cấu trúc của hệ thống ĐTTT gồm các thành phần chính:
+   a) Hệ thống quản lý học tập LMS (Learning Management System): Trung tâm của hệ thống ĐTTT là LMS. Theo đó, người dạy, người học và người quản trị hệ thống đều truy cập vào hệ thống này với những mục tiêu khác nhau để đảm bảo hệ thống hoạt động ổn định và việc dạy học diễn ra hiệu quả.
+   b) Hệ thống quản lý nội dung học tập (LCMS) là một môi trường đa người dùng, ở đó Đơn vị QL ĐTTX có thể tạo ra, lưu trữ, sử dụng lại, quản lý và phân phối nội dung học tập trong môi trường số từ một kho dữ liệu trung tâm. LCMS quản lý các quá trình tạo ra và phân phối nội dung học tập.
+   c) Giao diện người dùng (chạy trên nền web): được dùng bởi các chủ thể trong hệ thống học tập trực tuyến như người quản trị, giảng viên và sinh viên.
+
+2. Chức năng của hệ thống ĐTTT
+   a) Đăng ký học tập: Sinh viên đăng ký học tập thông qua môi trường web và việc quản lý sinh viên được thông qua môi trường web;
+```

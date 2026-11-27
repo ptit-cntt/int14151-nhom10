@@ -1,0 +1,22 @@
+```markdown
+# Chương II
+## CHƯƠNG TRÌNH ĐÀO TẠO
+
+### Điều 5. Ngành đào tạo
+Ngành đào tạo (hay ngành học) là lĩnh vực chuyên môn rộng được Bộ Giáo dục và Đào tạo quy định. Chuyên ngành đào tạo là lĩnh vực chuyên môn sâu thuộc một ngành đào tạo. Một ngành đào tạo có thể có một hoặc nhiều chuyên ngành. Phần kiến thức chung của các chuyên ngành thuộc một ngành đào tạo phải chiếm ít nhất 2/3 tổng khối lượng kiến thức yêu cầu trong chương trình đào tạo toàn khóa.
+
+### Điều 6. Chương trình đào tạo
+1. Chương trình đào tạo đại học (viết tắt là Chương trình đào tạo, CTĐT) là một hệ thống các hoạt động giáo dục, đào tạo được thiết kế và tổ chức nhằm đạt được mục tiêu đào tạo, hướng tới cấp văn bằng đại học cho người học. Chương trình đào tạo bao gồm mục tiêu, khối lượng kiến thức, cấu trúc, nội dung, phương pháp và hình thức đánh giá môn học, ngành học, trình độ đào tạo, chuẩn đầu ra phù hợp với Khung trình độ quốc gia Việt Nam.
+
+2. Chương trình đào tạo thể hiện rõ trình độ đào tạo, ngành đào tạo và văn bằng tốt nghiệp; đối tượng đào tạo; mục tiêu đào tạo, chuẩn kiến thức, kỹ năng và năng lực cá nhân của người học sau khi tốt nghiệp; yêu cầu kiến thức bắt buộc, tự chọn, kế hoạch học tập chuẩn toàn khóa và mô tả tóm tắt các phần trong chương trình.
+
+3. Chương trình đào tạo phải đảm bảo tính cơ bản, thực tiễn và hiện đại; phù hợp với sứ mạng và mục tiêu phát triển của Học viện; đáp ứng các tiêu chuẩn kiểm định chất lượng trong nước và phù hợp với chuẩn quốc tế, đáp ứng các yêu cầu của thị trường lao động trong nước và quốc tế.
+
+4. Thành phần của một chương trình đào tạo là một nhóm học phần và các hoạt động học tập, nghiên cứu khác có đặc điểm chung về chuyên môn; có vai trò rõ nét trong thực hiện một nhóm mục tiêu và yêu cầu đầu ra của chương trình đào tạo.
+
+5. Chương trình đào tạo được cấu trúc từ các khối kiến thức: Giáo dục đại cương (GDĐC), Giáo dục chuyên nghiệp (GDCN) và khối kiến thức giáo dục kỹ năng, tố chất cá nhân.
+
+a) Khối kiến thức giáo dục đại cương gồm các môn học về toán học, khoa học xã hội, khoa học nhân văn, khoa học tự nhiên, nhằm trang bị cho sinh viên nền học vấn rộng: có thế giới quan khoa học và nhân sinh quan đúng đắn; hiểu biết về tự nhiên, xã hội và con người; có phương pháp tư duy khoa học; có đạo đức, nhận thức trách nhiệm công dân; có năng lực tham gia xây dựng và bảo vệ đất nước.
+
+b) Khối kiến thức giáo dục chuyên nghiệp gồm các kiến thức kỹ thuật cơ sở cốt lõi và kiến thức kỹ thuật cơ sở nâng cao về chuyên ngành, nhằm cung cấp cho sinh viên những kiến thức và kỹ năng nghề nghiệp căn bản, cốt lõi và cần thiết.
+```

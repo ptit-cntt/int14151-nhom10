@@ -1,0 +1,63 @@
+# Cấu hình tham số RAG - nguồn sự thật duy nhất cho API, script đánh giá và CI.
+# Giá trị embedding/llm production được chọn dựa trên kết quả so sánh
+# (reports/model_comparison.md).
+
+rag:
+  chunk_size: 1000
+  chunk_overlap: 150
+  top_k: 4
+  embedding: bge-m3
+  llm: qwen3-8b
+  prompt_name: rag_qa
+  temperature: 0.1
+  max_upload_mb: 20
+
+embeddings:
+  openai-ada-002:
+    provider: openai
+    model: text-embedding-ada-002
+  bge-m3:
+    provider: ollama
+    model: bge-m3
+  phobert:
+    provider: huggingface
+    model: bkai-foundation-models/vietnamese-bi-encoder
+    word_segment: true
+  multilingual-e5:
+    provider: huggingface
+    model: intfloat/multilingual-e5-base
+    query_prefix: "query: "
+    passage_prefix: "passage: "
+
+llms:
+  llama3.1-8b:
+    provider: ollama
+    model: llama3.1:8b
+  mistral-7b:
+    provider: ollama
+    model: mistral:7b
+  qwen3-8b:
+    provider: ollama
+    model: qwen3:8b
+  gemini-flash:
+    provider: google
+    model: gemini-2.5-flash
+  # LLM dùng sinh testset + làm giám khảo Ragas; không nằm trong nhóm được so sánh
+  gpt-judge:
+    provider: openai
+    model: gpt-4.1-mini
+
+evaluation:
+  testset: data/eval/qa_testset.jsonl
+  judge_llm: gpt-judge
+  # Các ứng viên trong thí nghiệm so sánh CLO1
+  candidate_embeddings: [openai-ada-002, bge-m3, phobert, multilingual-e5]
+  candidate_llms: [llama3.1-8b, mistral-7b, qwen3-8b, gemini-flash]
+  judge_embedding: bge-m3
+  retrieval_k: [1, 3, 5]
+  # Quality gate: pipeline bị đánh FAIL nếu chỉ số thấp hơn ngưỡng
+  thresholds:
+    faithfulness: 0.75
+    answer_relevancy: 0.70
+    context_recall: 0.70
+    context_precision: 0.60

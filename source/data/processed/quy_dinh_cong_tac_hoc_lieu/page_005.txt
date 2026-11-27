@@ -1,0 +1,27 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 4. | Hội đồng khoa học và đào tạo của đơn vị xem xét, tư vấn cho Trưởng đơn vị trước khi phê duyệt kế hoạch biên soạn và nội dung đề cương chi tiết. |
+| 5. | Phòng Đào tạo tổng hợp kế hoạch biên soạn giáo trình, bài giảng của các đơn vị và trình Giám đốc Học viện phê duyệt kế hoạch biên soạn giáo trình, bài giảng của Học viện. |
+| 6. | Bộ môn tổ chức triển khai biên soạn theo kế hoạch đã được phê duyệt. |
+| 7. | Giáo trình, bài giảng sau khi được thẩm định ở các cấp theo quy định, phòng Đào tạo rà soát quy trình, hồ sơ và làm thủ tục thanh quyết toán kinh phí biên soạn học liệu và trình Giám đốc Học viện quyết định cho phép lưu hành học liệu. |
+| Điều 8. | Biên soạn lại giáo trình, bài giảng |
+| 1. | Giáo trình, bài giảng được biên soạn lại phải thỏa mãn các điều kiện: |
+| a. | Có nhu cầu phục vụ dạy, học và nghiên cứu khoa học; |
+| b. | Có nội dung thay đổi tối thiểu 30% so với lần biên soạn trước; |
+| c. | Đã đưa vào giảng dạy tại Học viện trong thời gian tối thiểu 3 năm. |
+| 2. | Thủ tục biên soạn lại giống như biên soạn mới. |
+| Điều 9. | Nâng cấp bài giảng thành giáo trình |
+| 1. | Bài giảng nâng cấp thành giáo trình phải thỏa mãn các điều kiện: |
+| a. | Có nhu cầu dạy, học và nghiên cứu khoa học; |
+| b. | Đã đưa vào giảng dạy tại Học viện tối thiểu 3 năm. |
+| 2. | Thủ tục biên soạn lại giống như biên soạn mới. |
+| Phần B. | Các học liệu khác |
+| Điều 10. | Sách Hướng dẫn giảng dạy |
+| Học viện khuyến khích các Bộ môn tiến hành biên soạn sách Hướng dẫn giảng dạy cho mỗi môn học/học phần với nội dung sau: |
+| 1. | Mục tiêu của sách Hướng dẫn giảng dạy: |
+| a. | Nhằm giúp cho các giảng viên tham gia giảng dạy môn học/học phần đảm bảo sự nhất quán và thống nhất về: Mục tiêu, nội dung, thời gian, phân bổ thời gian cho từng phần, chương, mục. Tránh sự tùy tiện trong quá trình truyền đạt kiến thức (như cắt bỏ nội dung, rút gọn nội dung, tập trung vào một số vấn đề mà bản thân quan niệm là quan trọng; hay chỉ cho câu hỏi, bài tập ở một số chương, mục điển hình.v.v.). |
+| b. | Thống nhất yêu cầu đánh giá kết quả học tập (kiểm tra, thi) của sinh viên. |
+| c. | Nhằm giúp cho những giảng viên mới tham gia giảng dạy nắm được các khâu giảng dạy, hướng dẫn thảo luận, tổ chức kiểm tra, tổ chức thi và tiếp thu nhanh nhất về phương pháp giảng môn học/học phần. |
+| d. | Nhằm bổ sung kịp thời những nội dung mới về lý thuyết và thực tiễn (chưa có điều kiện đưa vào giáo trình). |
+```

@@ -1,0 +1,38 @@
+# Secrets
+.env
+**/.env
+!**/.env.example
+source/deploy/.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Data sinh ra khi chạy (vector store, upload, feedback, mlflow)
+source/data/chroma/
+source/data/uploads/
+source/data/*.db
+source/mlruns/
+source/mlflow.db
+source/*.log
+source/.cache/
+
+# Node / Cloudflare
+node_modules/
+.wrangler/
+
+# Office lock files
+~$*
+.~lock.*#
+
+# Build output của Pages (copy từ source/web)
+source/deploy/cloudflare-pages/public/
+
+# Tài liệu đầu vào nội bộ (mẫu, yêu cầu) - không đưa lên repo
+/Requirement.md
+/Project_*.docx
+/Project_*.xlsx
+/Danh s*.docx

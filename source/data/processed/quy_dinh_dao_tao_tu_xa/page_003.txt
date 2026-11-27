@@ -1,0 +1,21 @@
+```markdown
+| Chương | Điều | Khoản | Văn bản |
+|---|---|---|---|
+| 11. | Hệ thống quản lý nội dung học tập (LCMS - Learning Content Management System) là hệ thống phần mềm quản lý kho nội dung học tập qua mạng, cho phép tổ chức lưu trữ và phân phát các nội dung học tập tới sinh viên. Hệ thống quản lý nội dung học tập có sự phối hợp chặt chẽ với hệ thống quản lý học tập (để truyền tải nội dung học tập tới sinh viên) và phần mềm công cụ soạn bài giảng (để tạo ra các nội dung học tập). |
+| 12. | Hội đồng chuyên môn của các ngành/chuyên ngành có chương trình ĐTTX được Giám đốc Học viện thành lập trên cơ sở đề xuất của Phòng Đào tạo với thành phần bao gồm: Giám đốc hoặc Phó Giám đốc Học viện được Giám đốc ủy quyền; Phòng Đào tạo; Khoa quản lý ngành có chương trình ĐTTX đang thực hiện; Đơn vị QL ĐTTX, đại diện Lãnh đạo các đơn vị chức năng và một số cán bộ, giảng viên có liên quan. Hội đồng chuyên môn được thành lập chung cho các ngành có chương trình ĐTTX. |
+| Điều 4. | Phương thức đào tạo từ xa | 1. | Các phương thức ĐTTX bao gồm: |
+|  |  | a) | Phương thức đào tạo truyền thống (hay gọi là thư tín): |
+|  |  | b) | Học liệu chính là tài liệu in, bao gồm: giáo trình, sách tham khảo, tài liệu hướng dẫn học tập, nghiên cứu, sách bài tập, tài liệu hướng dẫn thi, kiểm tra; |
+|  |  | c) | Giảng viên hướng dẫn học và ôn tập kiến thức cho sinh viên trực tiếp tại cơ sở đào tạo hoặc Trạm ĐTTX; |
+|  |  | d) | Việc trao đổi, giải đáp thắc mắc của sinh viên được thực hiện trực tiếp hoặc qua điện thoại, email; |
+|  |  | d) | Việc giám sát, quản lý sinh viên trong quá trình học tập do giảng viên thực hiện. |
+|  |  | 2. | Phương thức đào tạo trực tuyến (hay gọi là E-Learning) (viết tắt là ĐTTT): |
+|  |  | a) | Học liệu chính là tài liệu điện tử được cung cấp qua mạng; |
+|  |  | b) | Giảng viên hướng dẫn học tập và ôn tập kiến thức cho sinh viên được thực hiện chủ yếu thông qua mạng máy tính, mạng internet và mạng viễn thông; |
+|  |  | c) | Trao đổi, giải đáp thắc mắc được thực hiện thông qua diễn đàn thảo luận môn học hoặc các buổi học trực tuyến trên mạng; |
+|  |  | d) | Việc giám sát, quản lý sinh viên trong quá trình học tập được hệ thống quản lý học tập ghi nhận. |
+|  |  | 3. | Phương thức đào tạo kết hợp: |
+|  |  | a) | Chương trình ĐTTX được thực hiện thông qua việc kết hợp các phương thức nêu tại khoản 1 và 2, Điều này: |
+|  |  | b) | Học liệu chính là tài liệu in và tài liệu điện tử; |
+|  |  | b) | Giảng viên hướng dẫn học tập, ôn tập kiến thức cho sinh viên được thực hiện trên hệ thống đào tạo trực tuyến hoặc trực tiếp tại Học viện hoặc Trạm ĐTTX; |
+```

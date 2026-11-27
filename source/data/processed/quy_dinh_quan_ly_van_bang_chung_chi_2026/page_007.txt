@@ -1,0 +1,9 @@
+```markdown
+| Chương III |
+| --- |
+| IN PHÔI, QUẢN LÝ PHÔI VÀ QUẢN LÝ VIỆC CẤP PHÁT VĂN BẰNG, CHỨNG CHỈ |
+| Điều 10. In phôi văn bằng, chứng chỉ |
+| 1. Căn cứ quy định về nội dung chính ghi trên văn bằng, chứng chỉ hiện hành, Phòng Đào tạo trình Giám đốc Học viện mẫu thiết kế văn bằng, chứng chỉ của Học viện. Mẫu phôi văn bằng, chứng chỉ (có ghi đầy đủ thông tin giả định) phải được gửi báo cáo Bộ Giáo dục và Đào tạo, Bộ Khoa học và Công nghệ và Công an Thành phố Hà Nội 10 ngày trước khi phê duyệt và sử dụng. |
+| 2. Mẫu văn bằng, chứng chỉ được công bố công khai trên trang thông tin điện tử của Học viện. |
+| 3. Việc in phôi văn bằng, chứng chỉ phải đảm bảo chặt chẽ, an toàn, bảo mật. |
+```

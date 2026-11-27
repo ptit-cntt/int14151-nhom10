@@ -1,0 +1,25 @@
+```markdown
+c. Tốt: Là học liệu được biên soạn đúng với đề cương đã phê duyệt, không có nội dung vi phạm bản quyền, phù hợp với kiến thức thực tế và trình độ phát triển của công nghệ, hoàn thành đúng thời hạn đã đăng ký;
+
+d. Xuất sắc: Là học liệu có nội dung kiến thức rộng, gợi mở tư duy; có nội dung kiến thức mới, đảm bảo cập nhật và đáp ứng yêu cầu thực tiễn, trình độ phát triển của khoa học công nghệ; không vi phạm bản quyền tác giả và hoàn thành đúng thời hạn đã đăng ký.
+
+2. Hệ số chất lượng:
+a. Không đạt: Phải biên soạn lại;
+b. Đạt: Hcl = 1,0;
+c. Tốt: Hcl = 1,1;
+d. Xuất sắc: Hcl = 1,2.
+
+3. Các học liệu khác đánh giá theo mức Đạt hoặc Không đạt.
+
+### CHƯƠNG 3. LỰA CHỌN VÀ DUYỆT GIÁO TRÌNH
+
+#### Điều 20. Tổ chức lựa chọn, duyệt giáo trình
+Những môn học chưa đủ điều kiện để biên soạn giáo trình và giáo trình đó đã được các trường khác hoặc các tác giả khác biên soạn tốt, phát hành và xuất bản thì Giám đốc Học viện tổ chức lựa chọn, duyệt giáo trình phù hợp với mục tiêu, chương trình đào tạo để làm giáo trình giảng dạy, học tập của Học viện (bao gồm cả các học liệu bằng ngôn ngữ tiếng Anh phục vụ giảng dạy, học tập trong các chương trình đào tạo chất lượng cao, chương trình liên kết đào tạo với nước ngoài).
+
+#### Điều 21. Quy trình lựa chọn, duyệt giáo trình
+1. Tháng 12 hàng năm, phòng Đào tạo lập danh mục các môn học chưa có giáo trình và thông báo kế hoạch lựa chọn giáo trình cho các ngành đào tạo.
+2. Trưởng bộ môn quản lý môn học tổ chức rà soát các môn học chưa đủ điều kiện biên soạn giáo trình và giới thiệu danh sách các giáo trình đề xuất lựa chọn cho Trưởng đơn vị.
+3. Trên cơ sở tư vấn của Hội đồng khoa, Trưởng đơn vị lập danh sách giáo trình cần tổ chức lựa chọn, sắp xếp theo thứ tự ưu tiên và gửi cho phòng Đào tạo để báo cáo Giám đốc Học viện.
+4. Giám đốc Học viện quyết định thành lập Hội đồng lựa chọn giáo trình theo từng ngành đào tạo. Hội đồng có năm (05) thành viên, gồm: Chủ tịch hội đồng, Thư ký hội đồng và các ủy viên. Chủ tịch hội đồng là Phó Giám đốc phụ trách đào tạo, Thư ký hội đồng là Trưởng hoặc Phó trưởng phòng Đào tạo, các Ủy viên là Trưởng khoa và Trưởng bộ môn chuyên môn của ngành đào tạo lựa chọn giáo trình.
+5. Căn cứ ý kiến tư vấn của Hội đồng lựa chọn giáo trình, phòng Đào tạo tổng hợp trình Giám đốc Học viện quyết định phê duyệt danh sách giáo trình được lựa chọn.
+```

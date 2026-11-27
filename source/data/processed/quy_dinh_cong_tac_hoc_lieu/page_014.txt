@@ -1,0 +1,21 @@
+4) Chữ viết tắt:
+- Chữ viết tắt phải được viết đầy đủ lần đầu và viết tắt trong ngoặc đơn bên cạnh.
+- Chỉ viết tắt những từ, cụm từ và thuật ngữ được sử dụng nhiều lần.
+- Tất cả các chữ viết tắt phải được tổng hợp trong bảng danh mục chữ viết tắt và sắp xếp theo thứ tự văn A, B, C ...
+
+5) Bảng biểu, hình vẽ, công thức:
+- Tất cả các bảng biểu, hình vẽ, đồ thị ... đều phải có số thứ tự và tên tương ứng, nằm trong chương, mục mà nội dung được đề cập tới. Số thứ tự và tên bảng biểu được ghi phía trên, số thứ tự và tên hình vẽ được ghi phía dưới. Số thứ tự của bảng biểu, hình vẽ ... phải được gắn với số chương, Ví dụ: Hình 1.2 nghĩa là Hình thứ 2 của Chương 1. Với những bảng biểu, hình vẽ, đồ thị được đề cập tới, hoặc trích dẫn phải ghi rõ số thứ tự và đề trong ngoặc đơn, Ví dụ: (xem Hình 2.3)
+- Các phương trình, công thức ... được đánh số thứ tự gắn với số chương và đề trong ngoặc đơn, căn lề bên phải. Ví dụ: (5.1), (5.2), (5.3), ... Với những nhóm phương trình, nhóm công thức thì số thứ tự được đánh tiếp như sau: (5.1.1), (5.1.2), ...
+- Với các bảng biểu, hình vẽ, đồ thị, số liệu ... được dẫn từ nguồn khác thì phải có chú thích cụ thể, Ví dụ: Nguồn: Số liệu thống kê Bộ Công thương năm 2016.
+
+6) Phụ lục:
+- Bao gồm những: số liệu, mẫu biểu, hình ảnh, đoạn mã ... được sử dụng để minh họa hoặc bổ trợ thêm cho nội dung của học liệu.
+
+7) Tài liệu tham khảo:
+- Các tài liệu tham khảo dùng để viết học liệu đều phải được trích dẫn, ghi rõ nguồn, có đánh số thứ tự và sắp xếp theo văn A, B, C ... trong danh mục tài liệu tham khảo.
+- Đối với tài liệu tham khảo là sách, giáo trình phải ghi đầy đủ các thông tin theo thứ tự và định dạng sau: Tên tác giả, Năm xuất bản, Tên sách, Nơi xuất bản, Nhà xuất bản.
+Ví dụ: Nguyễn Ngọc Cương, 2011. Giáo trình Ngôn ngữ lập trình C/C++. Hà Nội: Nhà xuất bản Thông tin và Truyền thông.
+- Đối với các báo cáo, tham luận phải ghi đầy đủ các thông tin theo thứ tự và định dạng sau: Tên tác giả, Năm, Tên bài báo, Tên hội nghị/hội thảo/diễn đàn, Cơ quan tổ chức, Địa điểm tổ chức, Thời gian tổ chức.
+Ví dụ: Sử Đình Thành, 2011. Phân tích mối quan hệ giữa chỉ tiêu công và tăng trưởng kinh tế ở Việt Nam. Hội thảo khoa học: Ôn định kinh tế vĩ mô và phát triển kinh tế, Đại học Kinh tế Thành phố Hồ Chí Minh, tháng 10 năm 2011.
+- Đối với các bài báo trên các tạp chí khoa học phải ghi đầy đủ các thông tin theo thứ tự và định dạng sau: Tên tác giả, Năm công bố, Tựa đề bài báo, Tên tạp chí, Số xuất bản, Số thứ tự trang của bài báo.
+Ví dụ: Phạm Thị Quỳnh, 2010. Phương pháp xây dựng độ đo tái sử dụng của web services. Tạp chí Tin học và Điều khiển, Số 02, trang 141-152.

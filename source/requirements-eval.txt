@@ -1,0 +1,12 @@
+# Dependencies cho thí nghiệm so sánh mô hình & đánh giá Ragas (có torch)
+-r requirements-dev.txt
+ragas==0.4.4
+mlflow==3.18.0
+sentence-transformers==6.3.0
+langchain-huggingface==1.3.0
+pyvi==0.1.1
+pandas==3.1.1
+matplotlib==3.11.2
+tabulate==0.10.0
+faiss-cpu==1.16.0
+pymupdf==2.2

@@ -1,0 +1,29 @@
+```markdown
+# Điều 15. Quy trình xét tuyển
+
+c) Trường hợp nhiều thí sinh có cùng điểm xét ở cuối danh sách, Học viện có thể sử dụng tiêu chí phụ là thứ tự nguyện vọng (để xét chọn những thí sinh có thứ tự nguyện vọng cao hơn);
+
+d) Việc sử dụng điểm ưu tiên khu vực, đối tượng để xét tuyển đảm bảo thống nhất, đồng bộ với quy định về điểm ưu tiên được quy định theo Quy chế tuyển sinh đại học, tuyển sinh cao đẳng Giáo dục Mầm non hiện hành của Bộ Giáo dục và Đào tạo.
+
+4. Sau mỗi chu kỳ xét tuyển, Học viện tải lên hệ thống danh sách thí sinh dự kiến đủ điều kiện trúng tuyển các ngành, chương trình đào tạo (theo các phương thức tuyển sinh). Hệ thống xử lý nguyện vọng sẽ tự động loại bỏ khỏi danh sách những nguyện vọng thấp của thí sinh đủ điều kiện trúng tuyển nhiều nguyện vọng, trả lại danh sách thí sinh trúng tuyển theo nguyện vọng cao nhất.
+
+5. Căn cứ kết quả xử lý nguyện vọng, Học viện lập lại quy trình xét tuyển ở chu kỳ sau, điều chỉnh điểm trúng tuyển cho phù hợp với chỉ tiêu trong thời hạn quy định. Ở chu kỳ cuối, Học viện quyết định điểm trúng tuyển vào các ngành, chương trình đào tạo (theo các phương thức tuyển sinh) và tải lên hệ thống danh sách (chính thức) thí sinh đủ điều kiện trúng tuyển.
+
+Trên cơ sở kết quả xử lý nguyện vọng cuối cùng, Học viện quyết định danh sách thí sinh trúng tuyển vào các ngành, chương trình đào tạo.
+
+6. Học viện công bố điểm trúng tuyển (và các điều kiện, tiêu chí phụ nếu có) vào các ngành, chương trình đào tạo theo các phương thức tuyển sinh; tổ chức cho thí sinh tra cứu kết quả xét tuyển của cá nhân trên trang thông tin điện tử, cổng thông tin tuyển sinh của Học viện.
+
+**Điều 16. Thông báo kết quả và xác nhận nhập học**
+
+1. Học viện gửi giấy báo trúng tuyển cho những thí sinh trúng tuyển, trong đó ghi rõ những thủ tục cần thiết đối với thí sinh khi nhập học và phương thức nhập học của thí sinh (nhập học trực tuyến và nhập học trực tiếp).
+
+2. Thí sinh xác nhận nhập học bằng hình thức trực tuyến trên hệ thống, trước khi nhập học tại Học viện.
+
+3. Đối với những thí sinh không xác nhận nhập học trong thời gian quy định:
+
+a) Nếu không có lý do chính đáng thì coi như thí sinh từ chối nhập học và Học viện có quyền không tiếp nhận;
+
+b) Nếu do ốm đau, tai nạn, có giấy xác nhận của bệnh viện quận, huyện trở lên hoặc do thiên tai có xác nhận của UBND quận, huyện trở lên, Học viện xem xét quyết định tiếp nhận vào học hoặc bảo lưu kết quả tuyển sinh để thí sinh vào học sau;
+
+c) Nếu do sai sót, nhầm lẫn của cán bộ thực hiện công tác tuyển sinh hoặc cá nhân thí sinh gây ra, Học viện phối hợp với các cá nhân, tổ chức liên quan xem xét các minh chứng,
+```

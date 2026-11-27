@@ -1,0 +1,22 @@
+```markdown
+| Điều 16. Cấp lại văn bằng, chứng chỉ |
+| --- |
+| 1. Trường hợp văn bằng, chứng chỉ đã cấp nhưng phát hiện bị viết sai do lỗi của Học viện thì Phòng Đào tạo có trách nhiệm tiếp nhận hồ sơ và trình Giám đốc Học viện cấp lại văn bằng, chứng chỉ. |
+| 2. Thủ tục cấp lại văn bằng, chứng chỉ như sau: |
+| a) Người có yêu cầu cấp lại văn bằng, chứng chỉ cung cấp thông tin yêu cầu chỉnh sửa trên cổng dịch vụ công trực tuyến. Trường hợp không thể thực hiện theo dịch vụ công trực tuyến thì gửi trực tiếp hoặc qua qua dịch vụ bưu chính cho Học viện hồ sơ yêu cầu gồm: Phiếu đề nghị (mẫu Phiếu đề nghị quy định tại Phụ lục VII ban hành kèm theo theo Quy định này); giấy tờ chứng minh văn bằng, chứng chỉ bị viết sai hoặc đường dẫn tới cơ sở dữ liệu trích xuất giấy tờ chứng minh văn bằng, chứng chỉ bị viết sai; |
+| b) Trong thời hạn 03 ngày làm việc kể từ ngày nhận đầy đủ hồ sơ hợp lệ, Phòng Đào tạo xem xét quyết định việc cấp lại văn bằng, chứng chỉ; nếu không cấp lại thì trả lời bằng văn bản và nêu rõ lý do; |
+| c) Văn bằng, chứng chỉ cấp lại được sử dụng theo mẫu văn bằng, chứng chỉ hiện hành (đối với cấp lại dưới dạng văn bằng, chứng chỉ giấy). |
+| 3. Quyết định cấp lại văn bằng, chứng chỉ |
+| Quyết định cấp lại văn bằng, chứng chỉ gồm các nội dung chính sau: |
+| a) Họ, chữ đệm, tên; ngày tháng năm sinh (ghi theo văn bằng, chứng chỉ cấp lại) và số định danh cá nhân của người có văn bằng, chứng chỉ; |
+| b) Lý do cấp lại; |
+| c) Tên, số hiệu, số vào sổ gốc, ngày tháng năm cấp, họ tên người được cấp ghi trên văn bằng, chứng chỉ đã cấp có lỗi phải thu hồi, hủy bỏ; |
+| d) Hiệu lực và trách nhiệm thi hành quyết định; |
+| d) Thông tin hướng dẫn tra cứu về văn bằng, chứng chỉ được cấp lại. |
+| Mẫu Quyết định cấp lại quy định tại Phụ lục VIII ban hành kèm theo theo Quy định này. |
+| 4. Văn bằng, chứng chỉ cấp lại phải in chữ “CẤP LẠI” ngay dưới tên văn bằng, chứng chỉ. Ngày ký trên văn bằng, chứng chỉ là ngày cấp lại văn bằng, chứng chỉ. |
+| 5. Cập nhật cơ sở dữ liệu về văn bằng, chứng chỉ trong trường hợp cấp lại |
+| Khi cấp lại văn bằng, chứng chỉ, Phòng Đào tạo cập nhật phụ lục sổ gốc cấp văn bằng, chứng chỉ theo quy định; cập nhật thông tin về văn bằng, chứng chỉ được cấp lại vào cơ sở dữ liệu về văn bằng, chứng chỉ, đồng thời cập nhật trạng thái bị thu hồi, hủy bỏ của văn bằng, chứng chỉ đã cấp có lỗi. |
+| Điều 17. Chỉnh sửa nội dung văn bằng, chứng chỉ |
+| 1. Các trường hợp chỉnh sửa văn bằng, chứng chỉ |
+```

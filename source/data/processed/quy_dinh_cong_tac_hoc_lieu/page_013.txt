@@ -1,0 +1,30 @@
+```markdown
+# Phụ lục 1. HÌNH THỨC TRÌNH BÀY BIÊN SOẠN HỌC LIỆU
+(Kèm theo Quyết định số 249/QĐ-HV ngày 30 tháng 3 năm 2017 của Giám đốc Học viện)
+
+## 1) Quy định chung:
+- Công cụ soạn thảo: Microsoft Word hoặc các công cụ soạn thảo tương tự.
+- Định dạng văn bản: Khổ giấy A4 (210 x 297cm), đứng; Font chữ: Time New Roman; Giãn dòng: Multiple 1,15; Giãn Paragraph: Before: 3pt, After: 3pt; Căn lề: Top: 2,0 cm, Bottom: 2,0 cm, Inside: 2,5 cm, Outside: 2,0 cm.
+- Số trang được đánh phía bên phải chân trang; không ghi thêm nội dung gì khác ở đầu trang và chân trang.
+- Trang bìa: Ghi rõ ràng, đầy đủ (không dùng chữ viết tắt) các nội dung theo thứ tự: tên Học viện; logo Học viện; tên tác giả; loại học liệu; tên học liệu (chú thích thêm nếu có); thời gian biên soạn (mẫu kèm theo).
+
+## 2) Bố cục trình bày:
+- Trang bìa;
+- Lời giới thiệu (mở đầu);
+- Mục lục;
+- Bảng danh mục chữ viết tắt;
+- Bảng danh mục hình vẽ;
+- Nội dung học liệu;
+- Phụ lục (nếu có);
+- Tài liệu tham khảo.
+
+## 3) Các chương, mục, tiểu mục:
+| NỘI DUNG | TIÊU CHUẨN | CỠ CHỮ | KIỂU CHỮ |
+| --- | --- | --- | --- |
+| Phần | Sử dụng chữ: A, B, C... | 14 | Viết hoa, đứng, đậm |
+| Chương | Sử dụng chữ số: 1, 2, 3... | 14 | Viết hoa, đứng, đậm |
+| Tiêu mục mức 1 | Sử dụng số thập phân: 1.1, 1.2, 2.1, 2.2,... theo thứ tự. | 13 | Viết thường, đứng, đậm |
+| Tiêu mục mức 2 | Sử dụng số thập phân: 1.1.1, 1.1.2,... | 13 | Viết thường, nghiêng, đậm |
+| Tiêu mục mức 3 | Sử dụng số thập phân: 1.1.1.1, 1.1.1.2,... | 13 | Viết thường, nghiêng |
+| Tiêu mục khác | Sử dụng chữ: a), b), c)...hoặc các ký tự đầu dòng... | 13 | Viết thường, đứng |
+```

@@ -1,0 +1,18 @@
+```markdown
+| Chương | Điều | Khoản | Nội dung |
+|---|---|---|---|
+| 5. | Đăng ký địa điểm và giảng viên hướng dẫn thực tập cuối khóa | a) | Sinh viên có thể tự liên hệ địa điểm thực tập hoặc thực hiện theo sự phân công địa điểm thực tập của Khoa chuyên môn; |
+| 5. | Đăng ký địa điểm và giảng viên hướng dẫn thực tập cuối khóa | b) | Trong tuần đầu tiên của học kỳ cuối cùng trong chương trình đào tạo, Khoa/bộ môn tổ chức cho sinh viên đăng ký địa điểm thực tập cuối khóa; |
+| 5. | Đăng ký địa điểm và giảng viên hướng dẫn thực tập cuối khóa | c) | Trưởng Khoa/bộ môn chuyên môn phân công giảng viên hướng dẫn thực tập, địa điểm thực tập cho sinh viên; |
+| 5. | Đăng ký địa điểm và giảng viên hướng dẫn thực tập cuối khóa | d) | Đơn vị quản lý đại học VLVH tổng hợp và trình Lãnh đạo Học viện phê duyệt Danh sách phân công địa điểm và giảng viên hướng dẫn thực tập cuối khóa để thông báo cho sinh viên. |
+| 6. | | | Trưởng Khoa/bộ môn phê duyệt nội dung đề cương thực tập cuối khóa của từng sinh viên hoặc nhóm sinh viên trên cơ sở đảm bảo chất lượng và nội dung của chương trình đào tạo của Học viện đã ban hành. |
+| 7. | | | Quy định chi tiết, quy trình hướng dẫn cụ thể liên quan đến việc tổ chức thực hiện, đánh giá, báo cáo kết quả thực tập cuối khóa được thực hiện theo quy định hiện hành của Học viện. |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | 1. | Sau khi hoàn thành báo cáo thực tập cuối khóa, sinh viên được phép đăng ký thực hiện tích lũy khối kiến thức tốt nghiệp theo một trong các hình thức sau: |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | a) | Làm Đồ án, Khóa luận tốt nghiệp; |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | b) | Học và thi một số học phần chuyên môn: sinh viên không được giao làm đồ án, khóa luận tốt nghiệp phải đăng ký học một số học phần chuyên môn để thay thế với khối lượng tín chỉ tương đương đồ án, khóa luận tốt nghiệp; |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | c) | Sinh viên được giao làm đồ án, khóa luận tốt nghiệp nếu muốn chuyển sang học một số học phần chuyên môn để thay thế phải làm đơn gửi Đơn vị quản lý đại học VLVH để báo cáo Giám đốc Học viện xem xét, quyết định. |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | 2. | Điều kiện để được giao làm đồ án, khóa luận tốt nghiệp: Sinh viên chỉ được giao làm đồ án, khóa luận tốt nghiệp khi đến thời điểm xét giao làm đồ án, khóa luận tốt nghiệp nợ không quá 8 tín chỉ của những học phần không phải là điều kiện tiên quyết của đồ án, khóa luận tốt nghiệp. |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | 3. | Sinh viên có đồ án, khóa luận tốt nghiệp bị điểm F, phải đăng ký làm lại đồ án, khóa luận tốt nghiệp; hoặc phải đăng ký học thêm một số học phần chuyên môn để thay thế. |
+| Điều 10. | Tích lũy khối kiến thức tốt nghiệp | 4. | Quy định chi tiết, quy trình cụ thể về việc giao đồ án, khóa luận; yêu cầu đối với đồ án, khóa luận; tổ chức đánh giá đồ án, khóa luận tốt nghiệp được thực hiện theo quy định hiện hành của Học viện. |
+| Điều 11. | Điều kiện và hồ sơ xét công nhận tốt nghiệp | 1. | Điều kiện xét công nhận tốt nghiệp: Sinh viên hội tụ đầy đủ các điều kiện sau đây được xét công nhận và cấp bằng tốt nghiệp: |
+```

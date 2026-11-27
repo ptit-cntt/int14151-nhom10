@@ -1,0 +1,28 @@
+```markdown
+# Văn bản tiếng Việt
+
+## 1. Tóm tắt
+
+| Hoạt động học tập | Thời lượng học tập | Thời lượng tự học |
+|------------------|-------------------|------------------|
+| Hướng dẫn học tập | 20%               | 55%              |
+| Thảo luận các chuyên đề | 15%               | 10%              |
+| Hướng dẫn ôn tập và giải đáp thắc mắc | 15%               | 10%              |
+
+- Tổng thời gian các hoạt động giảng dạy trong khung phân bổ trên phải đảm bảo đủ 100% thời gian giảng dạy của học phần theo khung chương trình đào tạo;
+- Các hoạt động Hướng dẫn học tập, Thảo luận chuyên đề và Hướng dẫn ôn tập và giải đáp thắc mắc được giảng dạy trực tiếp trên lớp hoặc trên lớp trực tuyến qua cầu truyền hình, sinh viên phải tập trung nghe giảng tại điểm cầu; tỷ lệ các môn học được tổ chức giảng dạy trực tiếp trên lớp các hoạt động trên phải đảm bảo tối thiểu 30% chương trình đào tạo;
+- Tỷ lệ trên sẽ được xem xét, điều chỉnh định kỳ để phù hợp với thực tiễn phát triển công tác ĐTTX tại Học viện;
+- Kế hoạch tổ chức các hoạt động học tập cụ thể của từng kỳ học phải được đưa vào kế hoạch học tập chung học kỳ và được Giám đốc Học viện phê duyệt.
+
+## 2. Đề cương chi tiết
+
+a) Các học phần trong CTĐT đều xây dựng đề cương chi tiết và nội dung kiến thức trong mỗi học phần phải đảm bảo như nội dung trong CTĐT hệ đại học chính quy.
+
+b) Đề cương chi tiết của từng học phần thể hiện rõ số tín chỉ, số tiết; số tiết hướng dẫn học tập; số tiết tự học (học online qua bài giảng E-Learning hoặc qua tài liệu in); số tiết thí nghiệm, thực hành; số tiết làm bài tập kiểm tra định kỳ; số tiết tham gia diễn đàn trao đổi, thảo luận; số tiết ôn tập kiến thức; mục tiêu, yêu cầu của học phần đối với sinh viên; nội dung kiến thức lý thuyết và thực hành; yêu cầu và cách thức đánh giá kết quả học phần và kết quả quá trình học tập của sinh viên; điều kiện tiên quyết (nếu có); yêu cầu về học liệu và điều kiện thí nghiệm, thực hành, thực tập phục vụ học phần.
+
+c) Nội dung đề cương chi tiết phải gắn với các hoạt động học tập của sinh viên với thời gian được quy định cụ thể về khối lượng học tập tương ứng với các hoạt động như tham dự buổi hướng dẫn học tập; tự học; làm bài tập, kiểm tra định kỳ; tham dự seminar và hội thảo trên diễn đàn; tham dự ôn tập kiến thức theo như quy định tại điểm b, khoản 1, Điều này.
+
+## 3. Chương trình ĐTTX và đề cương chi tiết của từng học phần được định kỳ đánh giá, cập nhật nhằm nâng cao chất lượng đào tạo và đáp ứng với yêu cầu thực tiễn. Thời gian cập nhật thực hiện theo CTĐT hệ đại học chính quy cùng ngành đào tạo của Học viện.
+
+## 4. Căn cứ CTĐT của hệ đại học chính quy, Đơn vị QL ĐTTX phối hợp với các Khoa xây dựng CTĐT và đề cương chi tiết các học phần, đảm bảo phù hợp với phương thức ĐTTX đang áp dụng gửi Phòng Đào tạo để tổ chức thẩm định và trình Giám đốc Học viện ban hành.
+```

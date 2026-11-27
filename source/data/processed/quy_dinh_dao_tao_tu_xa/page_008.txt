@@ -1,0 +1,34 @@
+```markdown
+c) Sinh viên phải học bổ sung các học phần còn thiếu so với khóa học tại địa điểm chuyển đến (nếu có).
+
+3. Chuyển trường
+a) Chuyển đi:
+- Sinh viên có nguyện vọng chuyển trường phải làm đơn xin chuyển trường kèm theo bảng điểm đã tích lũy gửi cho Đơn vị QL ĐTTX;
+- Đơn vị QL ĐTTX xem xét và trình Giám đốc Học viện ký phê duyệt đơn xin chuyển trường cho sinh viên đối với trường hợp sinh viên xin chuyển đi;
+- Thời gian tối đa sinh viên được phép học đối với ngành học mới được tính từ thời điểm tuyển sinh của ngành học tại trường nơi sinh viên theo học trước khi chuyển đến.
+
+b) Chuyển đến:
+- Đối với sinh viên xin chuyển đến, đơn xin chuyển trường phải được sự phê duyệt đồng ý của trường nơi sinh viên xin chuyển đi;
+- Đơn vị QL ĐTTX xem xét và trình Giám đốc Học viện ký phê duyệt đồng ý tiếp nhận sinh viên xin chuyển đến. Hội đồng chuyên môn xem xét, công nhận các học phần mà sinh viên đã tích lũy và chuyển đổi sang các học phần tương đương ở ngành học mà sinh viên xin chuyển đến theo quy định;
+- Sinh viên chỉ phải học những học phần còn thiếu trong CTĐT.
+
+4. Sinh viên không được phép chuyển ngành đào tạo, chuyển Trạm ĐTTX hoặc chuyển trường trong các trường hợp là sinh viên năm thứ nhất, năm cuối và sinh viên đang chịu mức kỷ luật từ cảnh cáo trở lên.
+
+**CHƯƠNG III**
+
+**ĐÁNH GIÁ KẾT QUẢ HỌC TẬP**
+
+**Điều 14. Tiêu chí đánh giá kết quả học tập**
+
+Kết quả học tập của sinh viên được đánh giá theo học kỳ, năm học, khóa học qua các tiêu chí sau:
+
+1. Số tín chỉ của các học phần mà sinh viên đăng ký học ở mỗi học kỳ (gọi tắt là số tín chỉ đăng ký). Số tín chỉ đăng ký bao gồm cả các học phần học lại và học cải thiện điểm.
+
+2. Số tín chỉ tích lũy là tổng số tín chỉ của những học phần đã được đánh giá loại đạt tính từ đầu khóa học đến thời điểm đánh giá.
+
+3. Điểm trung bình chung học kỳ, năm học là điểm trung bình có trọng số của các học phần mà sinh viên đã đăng ký học trong học kỳ, năm học đó, với trọng số là số tín chỉ tương ứng của từng học phần.
+
+4. Điểm trung bình chung tích lũy (TBCTL) là điểm trung bình chung của các học phần mà người học đã tích lũy được tính từ đầu khóa học đến thời điểm đánh giá.
+
+5. Điểm học phần là tổng điểm của tất cả các điểm đánh giá bộ phận của học phần nhân với trọng số tương ứng và được làm tròn đến một chữ số thập phân.
+```

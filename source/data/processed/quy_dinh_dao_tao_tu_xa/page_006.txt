@@ -1,0 +1,29 @@
+```markdown
+# Chương 1: Đăng ký học tập
+
+## Điều 1: Đăng ký học tập là quy trình bắt buộc đối với sinh viên và mỗi sinh viên có trách nhiệm lựa chọn đăng ký các học phần phù hợp với kế hoạch học tập của bản thân.
+
+## Điều 2: Khối lượng học tập mà mỗi sinh viên phải đăng ký trong một học kỳ tối thiểu là 14 tín chỉ và tối đa là 20 tín chỉ. Riêng học kỳ phụ, sinh viên đăng ký tối đa không quá 8 tín chỉ.
+
+## Điều 3: Trường hợp sinh viên có nguyện vọng đăng ký ít hơn số tín chỉ tối thiểu trong một học kỳ phải được sự đồng ý của Giám đốc Học viện.
+
+## Điều 4: Đợt đăng ký học tập
+
+### a) Mỗi học kỳ chính có hai đợt đăng ký học tập: đợt đăng ký chính và đợt đăng ký điều chỉnh. Trong đợt đăng ký điều chỉnh, sinh viên có thể đăng ký bổ sung hoặc rút bỏ một số học phần, nếu điều kiện tổ chức lớp học cho phép và sinh viên không vi phạm giới hạn khối lượng quy định. Sinh viên không đóng học phí cho những học phần đã được chấp thuận bỏ bớt.
+
+### b) Học kỳ phụ chỉ có một (01) đợt đăng ký học tập.
+
+### c) Thời gian bắt đầu và kết thúc các đợt đăng ký học tập được thông báo cụ thể trong kế hoạch đào tạo năm học, phụ thuộc theo thời gian bắt đầu học kỳ nhưng không ít hơn 03 tuần trước thời điểm bắt đầu học kỳ đối với đợt đăng ký chính và không nhiều hơn 03 tuần sau thời điểm bắt đầu học kỳ đối với đợt đăng ký điều chỉnh.
+
+## Điều 5: Tổ chức đăng ký học tập
+
+Trong học kỳ đầu của khóa học, sinh viên học theo thời khóa biểu do Đơn vị QL ĐTTX sắp xếp. Từ học kỳ thứ hai trở đi, trước khi bắt đầu mỗi học kỳ, sinh viên phải đăng ký học các học phần trong học kỳ đó trên cơ sở kế hoạch, tiến trình học tập chuẩn, thời khóa biểu chung của Đơn vị QL ĐTTX ban hành và tùy theo khả năng, điều kiện học tập của cá nhân.
+
+### a) Đơn vị QL ĐTTX hướng dẫn sinh viên đăng ký học tập theo kế hoạch học tập từng học kỳ. Cụ thể:
+
+- Tổ chức đăng ký học tập trên phần mềm đăng ký học tập theo từng phương thức đào tạo;
+- Việc tổ chức đăng ký học tập phải trước khi bắt đầu học kỳ mới tối thiểu 4 tuần. Mỗi sinh viên sẽ được cấp tài khoản, mật khẩu để đăng ký học tập, quản lý kết quả học tập, tiến độ học tập của cá nhân;
+- Điều kiện đăng ký học phần được quy định cụ thể trong chương trình đào tạo và đề cương chi tiết của từng học phần. Ngoài ra, sinh viên phải hoàn thành nghĩa vụ học phí của học kỳ hiện tại mới được đăng ký học tập cho học kỳ tiếp theo.
+
+### c) Sinh viên hệ ĐTTX được quyền đăng ký và tham gia học tập, thi và kiểm tra các học phần (còn thiếu hoặc chưa đạt) cùng với hệ đào tạo chính quy, hệ vừa làm vừa học tại các địa điểm học tập của Học viện có lịch đào tạo của học phần đó. Sinh viên làm thủ tục theo hướng dẫn của Đơn vị QL ĐTTX.
+```

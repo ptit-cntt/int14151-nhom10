@@ -1,0 +1,32 @@
+```markdown
+Phụ lục I
+
+DANH MỤC CÁC TRƯỜNG THÔNG TIN CHÍNH CẦN CẬP NHẬT
+TRÊN CƠ SỞ DỮ LIỆU VỀ VĂN BẰNG, CHỨNG CHỈ
+(Kèm theo Quyết định số 1337/QĐ-HV ngày 13 tháng 7 năm 2026 của Giám đốc Học viện)
+
+I. Đối với văn bằng
+1. Tên bằng theo từng trình độ đào tạo (bằng tiến sĩ, bằng thạc sĩ, bằng cử nhân, bằng kỹ sư).
+2. Ngành đào tạo/Chương trình đào tạo.
+3. Chuyên ngành đào tạo.
+4. Họ, chữ đệm, tên của người được cấp bằng.
+5. Số định danh cá nhân người được cấp bằng.
+6. Ngày, tháng, năm sinh của người được cấp bằng.
+7. Nơi sinh, Giới tính, Dân tộc, Quốc tịch (nếu là người nước ngoài).
+8. Mã số người học.
+9. Xếp loại/ hạng tốt nghiệp (nếu có), điểm TBCTN.
+10. Trình độ đào tạo theo Khung trình độ quốc gia Việt Nam (đại học, thạc sĩ, tiến sĩ...).
+11. Bậc trình độ (Bậc 6, 7, 8,... theo Khung trình độ quốc gia Việt Nam).
+12. Hình thức đào tạo.
+13. Khóa đào tạo.
+14. Ngày nhập học.
+15. Thời gian đào tạo (tính theo năm).
+16. Tổng số tín chỉ tích lũy.
+17. Ngôn ngữ đào tạo.
+18. Quyết định công nhận và cấp bằng tốt nghiệp.
+19. Năm tốt nghiệp.
+20. Số quyết định thành lập hội đồng đánh giá luận văn hoặc luận án, ngày bảo vệ (đối với bằng thạc sĩ và bằng tiến sĩ).
+21. Địa danh tỉnh, thành phố nơi cơ quan cấp bằng đặt trụ sở chính.
+22. Ngày tháng năm cấp bằng.
+23. Tên cơ quan cấp bằng.
+```

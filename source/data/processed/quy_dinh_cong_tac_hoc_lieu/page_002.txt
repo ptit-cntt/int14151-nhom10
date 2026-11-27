@@ -1,0 +1,20 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 6. | Sách bài tập: là tập hợp các bài tập theo nội dung của giáo trình hoặc bài giảng. Tùy theo từng môn học/học phần sách bài tập bao gồm các bài tập lý thuyết, các bài tập tình huống, các bài tập tính toán, các bài tập trắc nghiệm. |
+| 7. | Sách chuyên khảo: là kết quả nghiên cứu sâu và tương đối toàn diện về một vấn đề của tác giả, được sử dụng để giảng dạy đại học, sau đại học và dùng để tra cứu các vấn đề chuyên môn sâu. |
+| 8. | Sách dịch: là học liệu của nước ngoài được dịch sang tiếng Việt phục vụ giảng dạy và học tập gắn với một môn học/học phần. |
+| Điều 3. | Quy định về trách nhiệm |
+| 1. | Giám đốc Học viện | Giám đốc Học viện là người chịu trách nhiệm quản lý toàn diện công tác xây dựng và phát triển hệ thống học liệu và quyết định các điều kiện thực hiện công việc này. |
+| 2. | Hội đồng Khoa học và Đào tạo | Hội đồng Khoa học và Đào tạo có trách nhiệm: |
+| a. | Tư vấn cho Giám đốc Học viện về phát triển hệ thống học liệu; |
+| b. | Tư vấn cho Giám đốc Học viện về danh mục các học liệu đưa vào thẩm định cấp Học viện; |
+| c. | Là thành viên hoặc tham gia các Hội đồng thẩm định giáo trình. |
+| 3. | Trưởng Khoa, Viện (sau đây gọi tắt là Trưởng đơn vị) | a. Tháng 10 hàng năm, Trưởng đơn vị tổng hợp kế hoạch học liệu của các bộ môn để xây dựng kế hoạch học liệu của đơn vị mình, báo cáo Giám đốc Học viện (qua Phòng Đào tạo); |
+| b. | Trưởng đơn vị đôn đốc, kiểm tra tiến độ thực hiện kế hoạch học liệu của đơn vị mình; |
+| c. | Tổ chức thẩm định học liệu của đơn vị mình theo quy định. |
+| 4. | Hội đồng Khoa | a. Tư vấn cho Trưởng đơn vị về xây dựng và phát triển hệ thống học liệu của đơn vị; |
+| b. | Tư vấn cho Trưởng đơn vị về danh mục các giáo trình đưa vào thẩm định cấp đơn vị và cấp Học viện; |
+| c. | Là thành viên hoặc tham gia các Hội đồng thẩm định học liệu cấp đơn vị. |
+| 5. | Trưởng Bộ môn | a. Trưởng Bộ môn chịu trách nhiệm lập và thực hiện kế hoạch biên soạn học liệu trong phạm vi mình quản lý; chịu trách nhiệm về nội dung chuyên môn, học thuật của học liệu; |
+```

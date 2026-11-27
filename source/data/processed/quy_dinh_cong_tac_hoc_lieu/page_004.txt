@@ -1,0 +1,22 @@
+```markdown
+| Chương 2. Các Quy Định Cụ Thể Về Biên Soạn Học Liệu |
+| --- |
+| Điều 5. Ngôn Ngữ Dùng Để Biên Soạn Học Liệu |
+| 1. Ngôn ngữ dùng để biên soạn học liệu là tiếng Việt. |
+| 2. Học liệu trong chương trình đào tạo chất lượng cao, chương trình liên kết đào tạo với nước ngoài có thể xem xét trình Giám đốc Học viện cho phép được biên soạn bằng ngôn ngữ tiếng Anh. |
+| Phần A. Biên Soạn Giáo Trình, Bài Giảng |
+| Điều 6. Quy Định Về Nội Dung và Hình Thức Trình Bày của Giáo Trình, Bài Giảng |
+| 1. Nội dung giáo trình, bài giảng phải phù hợp với mục tiêu, chương trình đào tạo, thời lượng của môn học/học phần; đảm bảo chuẩn kiến thức, kỹ năng và chuẩn đầu ra đã ban hành. |
+| 2. Kiến thức trong giáo trình, bài giảng được trình bày khoa học, logic, đảm bảo cân đối giữa lý luận và thực hành, phù hợp với thực tiễn và cập nhật những tri thức mới nhất của khoa học và công nghệ. |
+| 3. Những nội dung được trích dẫn trong tài liệu tham khảo để biên soạn giáo trình, bài giảng phải có nguồn gốc và chú thích rõ ràng, đáp ứng đầy đủ các yêu cầu về quyền tác giả theo quy định hiện hành. |
+| 4. Cuối mỗi chương giáo trình, bài giảng phải có danh mục tài liệu tham khảo; câu hỏi hướng dẫn ôn tập; định hướng thảo luận và bài tập thực hành. |
+| 5. Đảm bảo tính liên thông giữa các trình độ đào tạo đại học và sau đại học. |
+| 6. Giáo trình, bài giảng của học phần cơ bản và cơ sở cần đảm bảo tính ổn định của nội dung (kiến thức có tính chất nền tảng, ít thay đổi). Giáo trình, bài giảng chuyên ngành phải có nội dung vừa đảm bảo tính nền tảng, vừa đảm bảo tính cập nhật kiến thức, công nghệ, kỹ thuật tiên tiến. |
+| 7. Giáo trình, bài giảng phải có cấu trúc phù hợp; có trang giới thiệu, hệ thống các chữ viết tắt, phụ lục, danh mục tài liệu tham khảo, mục lục và một số quy định khác. |
+| 8. Hình thức trình bày giáo trình, bài giảng phải thống nhất theo quy định như Phụ lục 1 kèm theo Quy định này. |
+| 9. Số trang chuẩn tối thiểu: từ 3 - 6 trang chuẩn/tiết học. |
+| Điều 7. Quy Trình Biên Soạn Mới Giáo Trình, Bài Giảng |
+| 1. Hàng năm, căn cứ chương trình đào tạo, giáo trình, bài giảng hiện có, Bộ môn xác định nhu cầu biên soạn giáo trình, bài giảng báo cáo Trưởng đơn vị để tổng hợp kế hoạch trình Giám đốc Học viện (qua Phòng Đào tạo) như Phụ lục 2 kèm theo Quy định này. |
+| 2. Bộ môn phân công biên soạn, hiệu chỉnh đề cương chi tiết của giáo trình. |
+| 3. Bộ môn trao đổi, thảo luận đề cương và hoàn chỉnh. |
+```

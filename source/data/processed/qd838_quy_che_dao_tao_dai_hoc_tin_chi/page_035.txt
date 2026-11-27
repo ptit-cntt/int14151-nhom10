@@ -1,0 +1,37 @@
+```markdown
+Sinh viên chỉ được giao làm đồ án, khóa luận tốt nghiệp khi đến thời điểm xét giao làm đồ án, khóa luận tốt nghiệp nợ không quá 8 tín chỉ của những học phần không phải là điều kiện tiên quyết của đồ án, khóa luận tốt nghiệp.
+
+3. Sinh viên có đồ án, khóa luận tốt nghiệp bị điểm F, phải đăng ký làm lại đồ án, khóa luận tốt nghiệp; hoặc phải đăng ký học thêm một số học phần chuyên môn để thay thế.
+
+4. Phòng Giáo vụ chịu trách nhiệm xây dựng Quy định chi tiết, Quy trình cụ thể về việc giao đồ án, khóa luận; yêu cầu đối với đồ án, khóa luận; tổ chức đánh giá đồ án, khóa luận tốt nghiệp để trình Giám đốc Học viện ban hành.
+
+**Điều 36. Điều kiện xét công nhận tốt nghiệp**
+
+Sinh viên hội tụ đầy đủ các điều kiện sau đây được xét công nhận và cấp bằng tốt nghiệp:
+
+1. Đã tích lũy đủ học phần, số tín chỉ và hoàn thành các nội dung bắt buộc khác theo yêu cầu quy định của chương trình đào tạo;
+
+2. Điểm trung bình chung tích lũy toàn khóa học từ 2,0 trở lên;
+
+3. Trong thời gian học tập tối đa hoàn thành chương trình theo quy định;
+
+4. Không bị truy cứu trách nhiệm hình sự hoặc không bị kỷ luật từ mức đình chỉ học tập trở lên tính đến thời điểm xét tốt nghiệp;
+
+5. Đạt chuẩn đầu ra trình độ tiếng Anh theo yêu cầu của chương trình đào tạo;
+
+6. Đạt chuẩn kỹ năng sử dụng CNTT cơ bản theo Thông tư số 03/2014/TT-BTTTT hoặc đạt chứng chỉ quốc tế về tin học như IC3, MOS, ICDL (International Computer Driving Licence), ACA (Adobe Certified Associate), MTA (Microsoft Technology Associate), Apple Swift, CFA (Cyber Forensics Associate), EHA (Ethical Hacking Associate);
+
+7. Có chứng chỉ Giáo dục thể chất và Giáo dục quốc phòng;
+
+8. Đã hoàn thành các môn học Kỹ năng mềm;
+
+9. Đã hoàn thành việc đóng học phí theo quy định của Học viện;
+
+10. Sinh viên vẫn còn trong thời hạn đào tạo theo quy định và có nhu cầu xin hoãn xét công nhận tốt nghiệp để cải thiện điểm phải có Đơn gửi Phòng Giáo vụ đề nghị hoãn xét công nhận tốt nghiệp.
+
+**Điều 37. Công nhận tốt nghiệp**
+
+1. Hàng năm, Học viện xét công nhận tốt nghiệp cho sinh viên đủ điều kiện tốt nghiệp 03 đợt: Đợt 1 vào tháng 2, Đợt 2 vào tháng 8 và Đợt 3 vào tháng 10.
+
+2. Vào tuần đầu của tháng trong các Đợt xét tốt nghiệp trên, phòng Giáo vụ lập danh sách sinh viên đủ điều kiện để xét tốt nghiệp và lập hồ sơ đề nghị xét công nhận tốt nghiệp cho Hội đồng xét công nhận tốt nghiệp.
+```

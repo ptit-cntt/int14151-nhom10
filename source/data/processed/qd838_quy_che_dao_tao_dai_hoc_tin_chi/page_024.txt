@@ -1,0 +1,13 @@
+```markdown
+| Điều 22. Cố vấn học tập |
+| --- |
+| 1. Cố vấn học tập (CVHT) là chức danh do Học viện quy định. |
+| 2. Mỗi lớp khóa học có một (01) CVHT do Giám đốc Học viện ký quyết định phân công theo đề nghị của phòng Chính trị và Công tác sinh viên. Một CVHT có thể phụ trách một (01) hoặc nhiều lớp khóa học cùng một khóa học hoặc nhiều khóa học khác nhau. |
+| 3. Tiêu chuẩn của CVHT |
+| a) CVHT là các giảng viên hoặc cán bộ quản lý đào tạo đã tốt nghiệp đại học chính quy trở lên và tham dự các lớp đào tạo, bồi dưỡng về chức danh CVHT; |
+| b) CVHT có sự hiểu biết về chương trình giáo dục đại học toàn khóa; chương trình của ngành, chuyên ngành; các môn học (môn học bắt buộc, tự chọn bắt buộc, tự chọn tùy ý, môn học tiên quyết...) theo quy định của chương trình giáo dục toàn khóa; |
+| c) CVHT phải nắm vững các văn bản pháp luật của Nhà nước; các quy chế, quy định của Bộ GD&ĐT, của Học viện; |
+| d) CVHT phải có ý thức trách nhiệm, nhiệt tình đối với nhiệm vụ được giao. |
+| 4. Trách nhiệm của CVHT |
+| a) Hướng dẫn cho sinh viên tìm hiểu về cơ cấu tổ chức, truyền thống và sự khác biệt của Học viện; |
+```

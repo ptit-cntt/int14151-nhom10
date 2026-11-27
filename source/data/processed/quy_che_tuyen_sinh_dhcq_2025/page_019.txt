@@ -1,0 +1,14 @@
+11. Thông tin về tuyển sinh của 2 năm gần nhất
+
+| TT | Mã xét tuyển | Tên chương trình, ngành, nhóm ngành xét tuyển | Tên ngành, nhóm ngành | Phương thức tuyển sinh | Điểm trúng tuyển/Thang điểm xét | Số nhập học | Chỉ tiêu | Ghi chú |
+|----|-------------|---------------------------------------------|------------------------|----------------------|--------------------------------|-------------|---------|--------|
+| 1. |            |                                             |                        |                      |                                |             |          |         |
+| 2. |            |                                             |                        |                      |                                |             |          |         |
+| 3. |            |                                             |                        |                      |                                |             |          |         |
+| ...|             |                                             |                        |                      |                                |             |          |         |
+
+Cán bộ tuyển sinh
+(ghi rõ họ tên, số điện thoại liên hệ, địa chỉ Email)
+Thủ trưởng đơn vị
+
+,..., ngày,..., tháng,..., năm,...

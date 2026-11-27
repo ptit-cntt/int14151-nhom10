@@ -1,0 +1,41 @@
+```markdown
+# Chương 1
+
+## Điều 1
+
+Người được cấp văn bằng, chứng chỉ có quyền yêu cầu chỉnh sửa nội dung ghi trên văn bằng, chứng chỉ trong các trường hợp sau:
+
+a) Được cơ quan có thẩm quyền quyết định thay đổi hoặc cải chính hộ tịch;
+
+b) Được xác định lại dân tộc, xác định lại giới tính;
+
+c) Được bổ sung hộ tịch, điều chỉnh hộ tịch;
+
+d) Được đăng ký khai sinh quá hạn, đăng ký lại việc sinh;
+
+d) Trường hợp thông tin ghi trên văn bằng, chứng chỉ sai do người học cung cấp và không có lỗi của Học viện.
+
+## Điều 2
+
+Hồ sơ đề nghị chỉnh sửa nội dung văn bằng, chứng chỉ:
+
+a) Phiếu đề nghị chỉnh sửa nội dung văn bằng, chứng chỉ (theo quy định tại Phụ lục VII ban hành kèm theo Quy định này);
+
+b) Văn bằng, chứng chỉ đề nghị chỉnh sửa;
+
+c) Trích lục hoặc quyết định thay đổi hoặc cải chính hộ tịch, xác định lại dân tộc, xác định lại giới tính đối với trường hợp chỉnh sửa văn bằng, chứng chỉ do thay đổi hoặc cải chính hộ tịch, xác định lại dân tộc, xác định lại giới tính;
+
+d) Giấy khai sinh đối với trường hợp chỉnh sửa nội dung văn bằng, chứng chỉ do bổ sung hộ tịch, điều chỉnh hộ tịch, đăng ký lại việc sinh, đăng ký khai sinh quá hạn;
+
+đ) Các tài liệu trong hồ sơ đề nghị chỉnh sửa nội dung văn bằng, chứng chỉ quy định tại các điểm b, c, d, khoản này là bản sao từ sổ gốc hoặc bản sao được chứng thực từ bản chính hoặc đường dẫn trích xuất thông tin từ cơ sở dữ liệu của cơ quan có thẩm quyền. Trường hợp các tài liệu này là bản sao không có chứng thực thì người đề nghị chỉnh sửa văn bằng, chứng chỉ phải xuất trình bản chính để người tiếp nhận hồ sơ đối chiếu; người tiếp nhận hồ sơ phải ký xác nhận, ghi rõ họ tên vào bản sao và chịu trách nhiệm về tính chính xác của bản sao so với bản chính.
+
+## Điều 3
+
+Trình tự sửa nội dung văn bằng, chứng chỉ được quy định như sau:
+
+a) Người đề nghị chỉnh sửa nội dung văn bằng, chứng chỉ cung cấp thông tin trên cổng dịch vụ công trực tuyến hoặc gửi qua đường bưu chính 01 (một) hồ sơ theo quy định tại khoản 2 Điều này cho Học viện hoặc nộp trực tiếp tại Văn phòng giao dịch một cửa (Ô làm việc của phòng Đào tạo);
+
+b) Trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Phòng Đào tạo có trách nhiệm xem xét quyết định việc chỉnh sửa; nếu không chỉnh sửa thì phải trả lời bằng văn bản và nêu rõ lý do;
+
+c) Việc chỉnh sửa nội dung văn bằng, chứng chỉ được thực hiện bằng quyết định chỉnh sửa; không chỉnh sửa trực tiếp trong văn bằng, chứng chỉ. Quyết định chỉnh sửa phải được lưu trong hồ sơ cấp văn bằng, chứng chỉ;
+```

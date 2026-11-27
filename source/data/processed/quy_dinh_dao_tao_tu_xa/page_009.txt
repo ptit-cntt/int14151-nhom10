@@ -1,0 +1,32 @@
+7. Học phần tích lũy: Học phần có điểm từ D (điểm chữ) trở lên và không có bất kỳ điểm thành phần nào bị điểm liệt (0 điểm) được coi là học phần tích lũy, số tín chỉ của học phần này được tính là số tín chỉ tích lũy.
+
+**Điều 16. Thang điểm đánh giá**
+
+1. Kết quả học tập được đánh giá dựa theo hai loại thang điểm sau
+a) Thang điểm 10 là thang điểm tiện ích, được sử dụng cho các điểm thành phần của một học phần. Các bảng ghi điểm thành phần (điểm kiểm tra giữa kỳ, điểm thi kết thúc học phần, điểm bài thi nghiệm/thực hành, ...) sử dụng thang điểm 10 (từ 0 đến 10).
+
+b) Thang điểm 4 là thang điểm chính thức, trong đó điểm chữ (A, B, C, D, F) được sử dụng cho Điểm học phần và được quy đổi từ thang điểm 10, theo Bảng 1 dưới đây.
+
+| TT | Thang điểm 10 (Điểm thành phần) | Điểm quy đổi sang điểm chữ | Thang điểm 4 | Xếp loại |
+|----|--------------------------------|----------------------------|--------------|----------|
+| a) Loại đạt: | | | | |
+| 1. | 9,0 - 10,0 | A+ | 4,0 | Giỏi |
+| 2. | 8,5 - 8,9 | A | 3,7 | | |
+| 3. | 8,0 - 8,4 | B+ | 3,5 | Khá |
+| 4. | 7,0 - 7,9 | B | 3,0 | | |
+| 5. | 6,5 - 6,9 | C+ | 2,5 | Trung bình |
+| 6. | 5,5 - 6,4 | C | 2,0 | | |
+| 7. | 5,0 - 5,4 | D+ | 1,5 | Trung bình yếu |
+| 8. | 4,0 - 4,9 | D | 1,0 | | |
+| b) Loại không đạt: | | | | |
+| 1. | Dưới 4,0 | F | 0,0 | Kém |
+
+**Bảng 1. Bảng quy đổi điểm và đánh giá**
+
+2. Điểm chưa đủ dữ liệu để đánh giá (I)
+a) Sinh viên vắng thi kết thúc học phần, nếu có lý do chính đáng được xem xét giải quyết cho nhận điểm I (điểm chưa đủ dữ liệu để đánh giá);
+b) Trong thời gian 05 ngày trước kỳ thi kết thúc học phần, sinh viên phải nộp đơn trình bày rõ lý do vắng thi (trừ những trường hợp đột xuất, bất khả kháng) cùng các giấy tờ xác nhận cần thiết cho Trung tâm Khảo thí và Đảm bảo Chất lượng Giáo dục (KT&ĐBCLGD) để được xem xét, giải quyết;
+c) Trung tâm KT&ĐBCLGD phối hợp với Đơn vị QL ĐTTX xem xét quyết định sinh viên có được điểm I hay không và thông báo kết quả cho sinh viên chậm nhất là 02 ngày trước ca thi. Nếu không được chấp thuận, sinh viên bị điểm không (0) đối với học phần đó;
+d) Nếu nhận điểm I, trong thời gian 2 học kỳ tiếp theo, sinh viên phải đăng ký thi lại học phần đó. Sau khi thi, điểm I sẽ được đổi thành điểm mà sinh viên đạt được. Qua hai kỳ tiếp theo, nếu sinh viên không đăng ký thi lại thì điểm I sẽ bị đổi thành điểm không (0).
+
+15

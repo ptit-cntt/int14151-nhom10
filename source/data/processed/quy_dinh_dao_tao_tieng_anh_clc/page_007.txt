@@ -1,0 +1,31 @@
+```markdown
+PHỤ LỤC 1: BẢNG QUY ĐỊNH CHI TIẾT TRÌNH ĐỘ, NĂNG LỰC TIẾNG ANH CHƯƠNG TRÌNH CHẤT LƯỢNG CAO
+(Kèm theo Quyết định số 10/QĐ-HV ngày 29 tháng 10 năm 2021 của Giám đốc Học viện)
+
+| Trình độ | Bậc (KNLNNV N) | Khung tham chiếu Châu Âu (CEFR) | Bài thi Aptis General của British Council (điểm */200) | Bài thi Jetset của Pearson | Các bài thi TA Cơ bản của Cambridge (điểm */230) | Các bài thi tiếng Anh học thuật |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | IELTS (điểm*) | TOEFL IBT (điểm*/120) | TOEFL ITP (điểm*/677) |
+| Cao cấp | 6 | C2 | Aptis C |  | CPE (200-230) CAE (200-210) | BEC Higher (200-230) | 8,0-9,0 | 110-120 | 650-677 |
+|  | 5 | C1 | Aptis C | Jetset Level 6 | CPE (180-199) CAE (180-199) FCE (180-190) | BEC Higher (180-199) | 7,5 | 102-109 | 627-649 |
+|  |  |  |  |  |  |  | 7,0 | 94-101 | 590-626 |
+| Trung cấp | 4C | B2 | Aptis B2 | Jetset Level 5 | CAE (160-179) FCE (160-179) PET (160-170) | BEC Vantage (160-179) | 6,5 | 79-93 | 561-589 |
+|  | 4B |  |  |  |  |  | 6,0 | 60-78 | 543-560 |
+|  | 4A |  |  |  |  |  | 5,5 | 46-59 | 500-542 |
+|  | 3B | B1 | Aptis B1 | Jetset Level 4 | FCE (152-159) PET (152-159) | BEC Preliminary (153-159) | 5,0 | 35-45 | 485-499 |
+|  | 3A |  |  |  | FCE (140-152) PET (140-152) | BEC Preliminary (140-152) | 4,5 | 31-34 | 450-484 |
+| Sơ cấp | 2B | A2 |  |  | PET (120-139) KET (100-120) | BEC Preliminary (120-139) | 4,0 | 30 | 360-449 |
+|  | 2A |  |  |  |  |  | 3,5 |  | 337-359 |
+|  | 1 | A1 |  |  |  |  | 3,0 |  |  |
+
+KET: Key English Test
+PET: B1 Preliminary
+FCE: B2 First for Schools
+CAE: C1 Advanced
+CPE: C2 Proficiency
+Aptis: A test system conducted by British Council
+JETSET: Junior English Tests and Senior English Tests
+BEC Vantage: B2 Business Vantage (Business English Certificate)
+BEC Higher: C1 Business Higher (Business English Certificate)
+IELTS: International English Language Testing Service
+TOEFL: Test of English as a Foreign Language
+```

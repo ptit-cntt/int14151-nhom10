@@ -1,0 +1,6 @@
+```markdown
+| Chương V | Kiểm tra, thanh tra, xử lý vi phạm |
+| --- | --- |
+| Điều 23. Kiểm tra, thanh tra | 1. Văn phòng chịu trách nhiệm kiểm tra, thanh tra việc in, quản lý, cấp phát, sử dụng văn bằng, chứng chỉ trong Học viện. <br> 2. Phòng Đào tạo chịu trách nhiệm kiểm tra, thanh tra việc lập hồ sơ đề nghị cấp văn bằng, chứng chỉ. <br> 3. Đơn vị chịu trách nhiệm quản lý, cấp phát và đề nghị cấp phát văn bằng, chứng chỉ có trách nhiệm phối hợp, tạo điều kiện thuận lợi cho công tác kiểm tra, thanh tra. |
+| Điều 24. Xử lý vi phạm | 1. Đơn vị hoặc cá nhân thực hiện nhiệm vụ cấp văn bằng, chứng chỉ hoặc cấp bản sao từ sổ gốc do thiếu tinh thần trách nhiệm hoặc cố ý làm trái quy định và các văn bản quy phạm pháp luật khác thì tùy theo mức độ vi phạm có thể bị xử lý kỷ luật hoặc thôi việc; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật và của Học viện. <br> 2. Đơn vị hoặc cá nhân thực hiện nhiệm vụ lập hồ sơ đề nghị cấp phát văn bằng tốt nghiệp thiếu tinh thần trách nhiệm hoặc cố ý làm trái quy định và các văn bản quy phạm pháp luật khác thì tùy theo mức độ vi phạm có thể bị xử lý kỷ luật hoặc thôi việc; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật và của Học viện. |
+```

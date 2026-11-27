@@ -1,0 +1,47 @@
+```markdown
+# Chương 1: Quy định về học phần
+
+## Điều 1: Quy định chung về học phần
+
+### Khoản 1: Học phần tự chọn
+
+- Học phần tự chọn tùy ý là học phần mà sinh viên có thể tự do đăng ký học theo nguyện vọng cá nhân.
+
+### Khoản 2: Học phần tiên quyết
+
+- Học phần A là học phần tiên quyết của học phần B, khi sinh viên muốn đăng ký học học phần B thì phải đăng ký và hoàn thành với kết quả "Loại đạt" học phần A.
+
+### Khoản 3: Học phần học trước
+
+- Học phần A là học phần học trước của học phần B thì sinh viên phải đăng ký và học xong (có thể chưa đạt) học phần A thì mới được đăng ký học học phần B.
+
+### Khoản 4: Học phần song hành
+
+- Học phần A là học phần song hành của học phần B thì sinh viên có thể theo học trước hoặc đồng thời với học phần B.
+
+### Khoản 5: Học phần tương đương và học phần thay thế
+
+- Học phần tương đương là một hay một nhóm học phần thuộc chương trình đào tạo của một ngành, chuyên ngành khác đang đào tạo, được phép tích lũy để thay cho một hay một nhóm học phần trong chương trình đào tạo của ngành, chuyên ngành. Học phần tương đương phải có nội dung giống tối thiểu 80% và có số tín chỉ tương đương hoặc lớn hơn so với học phần cần xem xét.
+
+- Học phần thay thế được sử dụng thay thế cho một học phần có trong chương trình đào tạo nhưng nay không còn tổ chức giảng dạy nữa hoặc là một học phần tự chọn khác mà sinh viên đã thi không đạt kết quả (bị điểm F).
+
+- Các học phần hay nhóm học phần tương đương hoặc thay thế do Trường Khoa đề xuất (thông qua phòng Đào tạo) và được Giám đốc Học viện phê duyệt.
+
+### Khoản 6: Học phần đặc biệt
+
+- Các học phần đặc biệt thuộc các môn học không tính tín chỉ tích lũy nhưng sinh viên phải học và được cấp chứng chỉ đủ điều kiện tốt nghiệp, bao gồm giáo dục quốc phòng, giáo dục thể chất, kỹ năng mềm.
+
+## Điều 2: Tín chỉ (TC)
+
+### Khoản 1: Định nghĩa tín chỉ
+
+- Tín chỉ (TC) là đơn vị tính khối lượng học tập của sinh viên. Một tín chỉ được quy định bằng 15 tiết (giờ tín chỉ) lý thuyết và 30 giờ tự học, chuẩn bị cá nhân có hướng dẫn; hoặc bằng 30 – 45 tiết (giờ tín chỉ) thực hành, thí nghiệm hoặc thảo luận và 15 giờ tự học, chuẩn bị cá nhân có hướng dẫn; hoặc bằng 45 giờ thực tập tại cơ sở; hoặc bằng 45 – 60 giờ làm tiểu luận, bài tập lớn hoặc đồ án, khóa luận tốt nghiệp.
+
+### Khoản 2: Thời lượng học tập
+
+- Một giờ tín chỉ được tính bằng 50 phút học tập.
+
+### Khoản 3: Phân bổ thời lượng học tập
+
+- Phân bổ thời lượng học tập (lên lớp lý thuyết, bài tập/thảo luận, thí nghiệm/thực hành, tự học bắt buộc) cho mỗi học phần được xác định theo đặc điểm của từng học phần và được thể hiện cụ thể trong đề cương chi tiết học phần.
+```

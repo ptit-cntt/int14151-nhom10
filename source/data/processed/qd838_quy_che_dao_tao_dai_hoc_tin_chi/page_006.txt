@@ -1,0 +1,31 @@
+```markdown
+# Điều 2. Đào tạo tín chỉ
+
+Đào tạo tín chỉ là phương thức đào tạo linh hoạt, trong đó sinh viên được chủ động lựa chọn từng học phần (theo các ràng buộc được quy định trước) nhằm tích lũy từng phần và tiến tới hoàn tất toàn bộ chương trình đào tạo để được cấp bằng tốt nghiệp.
+
+# Điều 3. Trên cơ sở lượng hóa quy trình đào tạo thông qua khái niệm tín chỉ
+
+Trên cơ sở lượng hóa quy trình đào tạo thông qua khái niệm tín chỉ, học chế tín chỉ, tạo điều kiện tối đa để cá nhân hóa quy trình đào tạo, cho phép sinh viên tự sắp xếp lịch học, tích lũy các học phần, kể cả thời gian hoàn thành chương trình học, thời gian tốt nghiệp, ra trường; tạo điều kiện thuận lợi để sinh viên phát huy tính tích cực, chủ động thích ứng với quy trình đào tạo này nhằm đạt kết quả tốt nhất trong học tập và rèn luyện.
+
+# Điều 4. Học phần và tín chỉ
+
+## Khoản 1. Môn học, học phần (sau đây gọi chung là học phần)
+
+1. Môn học, học phần (sau đây gọi chung là học phần) là một tập hợp các hoạt động giảng dạy và học tập được thiết kế nhằm thực hiện một số mục tiêu học tập cụ thể, trang bị cho người học những kiến thức, kỹ năng thuộc phạm vi chuyên môn hẹp trong chương trình đào tạo. Một học phần thông thường được tổ chức giảng dạy, học tập trong một học kỳ.
+
+## Khoản 2. Học phần (HP) có khối lượng kiến thức tương đối trọn vẹn, thuận tiện cho người học tích lũy trong quá trình học tập
+
+2. Học phần (HP) có khối lượng kiến thức tương đối trọn vẹn, thuận tiện cho người học tích lũy trong quá trình học tập. Mỗi học phần có khối lượng từ 1 đến 4 tín chỉ, được bố trí giảng dạy trọn vẹn trong một học kỳ. Kiến thức trong mỗi học phần phải gắn với một mức trình độ quy định, được kết cấu riêng như một phần (hay toàn phần) của môn học hoặc được kết cấu dưới dạng tổ hợp từ nhiều môn học. Mỗi học phần có một mã số riêng theo quy định và được sử dụng thống nhất trong toàn Học viện. Các học phần đặc biệt do Giám đốc Học viện xem xét quyết định theo đề nghị của Khoa, Bộ môn và phòng Đào tạo.
+
+## Khoản 3. Một học phần có thể bao gồm nhiều thành phần: lý thuyết (LT); thảo luận, bài tập (BT); thực hành/thí nghiệm (TN); tự học bắt buộc có hướng dẫn; ... Thực tập cơ sở (TTCS); thực tập tốt nghiệp (TTTN); đồ án môn học (ĐAMH), đồ án hoặc khóa luận tốt nghiệp (ĐA/KLTN).
+
+## Khoản 4. Tích lũy học phần là việc sinh viên đăng ký học và hoàn thành học phần với kết quả "Loại đạt" như quy định tại khoản 7 Điều 24 của Quy chế này hoặc sinh viên được bảo lưu kết quả học tập, công nhận học phần để chuyển điểm, miễn học theo quy định.
+
+## Khoản 5. Các loại học phần
+
+a) Học phần bắt buộc là học phần chứa đựng những nội dung kiến thức chính yếu của chương trình đào tạo đối với từng ngành, chuyên ngành mà tất cả sinh viên thuộc ngành hay chuyên ngành bắt buộc đều phải tích lũy;
+
+b) Học phần tự chọn là học phần chứa đựng những nội dung kiến thức cần thiết được sinh viên tự chọn trên cơ sở: (1) tự chọn theo hướng dẫn của Học viện nhằm đa dạng hóa hướng chuyên môn; hoặc (2) tự chọn tùy ý (trong phạm vi thông báo giảng dạy học kỳ của Học viện) nhằm tích lũy đủ số học phần quy định của mỗi chương trình đào tạo. Có hai loại học phần tự chọn:
+
+- Học phần tự chọn bắt buộc là học phần chứa đựng những nội dung chính yếu của chương trình đào tạo đối với ngành, chuyên ngành đào tạo mà sinh viên bắt buộc phải chọn
+```

@@ -1,0 +1,51 @@
+```markdown
+Chương I. Quyền và trách nhiệm của người có văn bằng, chứng chỉ
+
+Điều 17. Căn cứ quyết định chỉnh sửa văn bằng, chứng chỉ
+
+d) Căn cứ quyết định chỉnh sửa, Phòng Đào tạo có trách nhiệm cập nhật phụ lục số gốc cấp văn bằng, chứng chỉ theo quy định; cập nhật thông tin về văn bằng, chứng chỉ được chỉnh sửa vào cơ sở dữ liệu văn bằng, chứng chỉ đồng thời cập nhật trạng thái được chỉnh sửa của văn bằng, chứng chỉ.
+
+4. Quyết định chỉnh sửa văn bằng, chứng chỉ gồm có nội dung chính sau:
+
+a) Họ, chữ đệm, tên; ngày tháng năm của người có văn bằng, chứng chỉ (ghi theo văn bằng, chứng chỉ đã cấp); số định danh cá nhân của người có văn bằng, chứng chỉ;
+
+b) Tên, số hiệu, ngày tháng năm cấp của văn bằng, chứng chỉ;
+
+c) Nội dung chỉnh sửa;
+
+d) Lý do chỉnh sửa;
+
+đ) Hiệu lực và trách nhiệm thi hành quyết định.
+
+e) Thông tin hướng dẫn tra cứu về văn bằng, chứng chỉ đã được chỉnh sửa.
+
+Mẫu Quyết định chỉnh sửa văn bằng, chứng chỉ được quy định tại Phụ lục IX kèm theo Quy định này.
+
+Điều 18. Thu hồi, hủy bỏ văn bằng, chứng chỉ
+
+1. Văn bằng, chứng chỉ bị thu hồi, hủy bỏ trong các trường hợp sau đây:
+
+a) Có hành vi gian lận trong tuyển sinh, học tập, thi cử, bảo vệ đồ án, khóa luận tốt nghiệp, luận văn, luận án hoặc gian lận trong việc làm hồ sơ để được cấp văn bằng, chứng chỉ;
+
+b) Cấp cho người không đủ điều kiện;
+
+c) Do người không có thẩm quyền cấp;
+
+d) Bị tẩy xóa, sửa chữa;
+
+đ) Để cho người khác sử dụng;
+
+e) Do lỗi của cơ quan có thẩm quyền cấp văn bằng, chứng chỉ.
+
+2. Phòng Đào tạo có trách nhiệm trình Giám đốc Học viện quyết định thu hồi, hủy bỏ văn bằng, chứng chỉ. Căn cứ quyết định thu hồi, Phòng Đào tạo cập nhật phụ lục số gốc cấp văn bằng, chứng chỉ theo quy định và cập nhật tình trạng thu hồi, hủy bỏ trên cơ sở dữ liệu về văn bằng, chứng chỉ.
+
+Quyết định thu hồi, huỷ bỏ văn bằng, chứng chỉ gồm các nội dung sau:
+
+a) Họ, chữ đệm, tên; ngày tháng năm của người có văn bằng, chứng chỉ (ghi theo văn bằng, chứng chỉ đã cấp); số định danh cá nhân của người có văn bằng, chứng chỉ;
+
+b) Tên, số hiệu, ngày tháng năm cấp của văn bằng, chứng chỉ;
+
+c) Lý do thu hồi, huỷ bỏ;
+
+d) Hiệu lực và trách nhiệm thi hành quyết định;
+```

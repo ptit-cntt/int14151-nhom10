@@ -1,0 +1,37 @@
+```markdown
+chế này. Khi học chương trình thứ hai, sinh viên được công nhận kết quả của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.
+
+5. Sinh viên chỉ được xét công nhận tốt nghiệp chương trình thứ hai, nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất và đã đăng ký muộn nhất 02 năm trước thời điểm xét tốt nghiệp chương trình thứ hai.
+
+6. Quy trình, thời gian đăng ký học chương trình thứ hai và đăng ký học phần
+
+a) Thời gian đăng ký học chương trình thứ hai: Tháng 4 và tháng 11 hàng năm, sau khi có kết quả học tập của học kỳ 1 hoặc kết quả học tập của năm học liền kề trước đó;
+
+b) Sinh viên đăng ký học chương trình thứ hai tại phòng Giáo vụ theo các bước:
+
+- Nộp đơn đăng ký học chương trình thứ hai cho phòng Giáo vụ và lệ phí đăng ký cho phòng Tài chính kế toán trước ngày 30 tháng 4 và tháng 11 hàng năm; đơn đăng ký học phải có ý kiến và xác nhận của Cố vấn học tập;
+
+- Phòng Giáo vụ tổng hợp, rà soát điều kiện theo quy định và trình Giám đốc Học viện ra quyết định, thông báo đến các Khoa, Bộ môn, các đơn vị liên quan và sinh viên.
+
+Điều 18. Đánh giá lớp học phần
+
+1. Đánh giá lớp học phần là một trong những biện pháp quan trọng trong công tác đảm bảo chất lượng giáo dục. Việc đánh giá lớp học phần được tiến hành thông qua thu thập thông tin từ nhiều nguồn khác nhau về nội dung học phần, tổ chức lớp học phần, các hoạt động dạy và học của mỗi lớp học. Từ đó đưa ra đánh giá kết luận để có những điều chỉnh phù hợp nhằm nâng cao chất lượng đào tạo. Các nguồn thông tin có thể bao gồm:
+
+- Ý kiến phản hồi từ cán bộ phụ trách lớp học phần và các cán bộ khác;
+
+- Ý kiến phản hồi từ phía sinh viên của lớp học phần;
+
+- Thông tin kiểm tra giảng dạy từ Tổ công tác dự giờ;
+
+- Thống kê điểm đánh giá học phần của lớp học phần.
+
+2. Trung tâm Khảo thí & Đảm bảo chất lượng giáo dục (KT&ĐBCLGD) phối hợp với các đơn vị tổ chức việc đánh giá lớp học phần thường xuyên cuối mỗi học kỳ, năm học. Các kết quả đánh giá lớp học phần phải được báo cáo trực tiếp với Giám đốc Học viện. Giám đốc Học viện quyết định hình thức sử dụng các kết quả đánh giá lớp học phần và chỉ đạo thực hiện biện pháp điều chỉnh cần thiết.
+
+Chương IV
+
+GIẢNG VIÊN, CÓ VẤN HỌC TẬP VÀ SINH VIÊN
+
+Điều 19. Trách nhiệm và quyền hạn của giảng viên
+
+1. Giảng viên là viên chức chuyên môn, người lao động đảm nhiệm giảng dạy và đào tạo của Học viện hoặc là cán bộ kiêm nhiệm hoặc là cộng tác viên có đủ các điều kiện để tham gia giảng dạy theo hợp đồng thịnh giảng với Học viện. Ngoài việc phải thực hiện nghiêm túc, đầy đủ các quy chế, quy định đối với giảng viên còn có các nhiệm vụ sau:
+```

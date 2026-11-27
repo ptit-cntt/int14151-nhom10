@@ -1,0 +1,26 @@
+```markdown
+# Chương 6: HƯỚNG DẪN ÔN TẬP MÔN HỌC, GIẢI ĐÁP THẮC MẮC VÀ THỰC HÀNH (NẾU CÓ)
+
+## Điều 6.1: Hướng dẫn ôn tập môn học, giải đáp thắc mắc theo các hình thức:
+- Sinh viên tham gia ôn tập, trao đổi các thắc mắc với giảng viên trực tiếp (sinh viên tập trung học tập tại Học viện hoặc Trạm ĐTTX và giảng viên giảng dạy trên lớp hoặc trực tuyến qua cầu truyền hình theo Thời khóa biểu).
+
+## Điều 6.2: Sinh viên tham gia thực hành môn học (nếu có) với thời gian quy định trong đề cương chi tiết môn học.
+
+# Chương 7: KIỂM SOÁT SINH VIÊN THAM GIA HỌC TẬP
+
+## Điều 7.1: Sinh viên phải tham gia các buổi hướng dẫn ôn tập và hoàn thành bài thực hành (nếu có) trực tiếp theo quy định.
+
+## Điều 7.2: Việc tham gia của sinh viên được giảng viên xác nhận qua lớp học trực tiếp hoặc quản trị hệ thống tổng hợp số liệu về thời gian tham gia của sinh viên với tổng số lần truy cập vào hệ thống và tổng thời lượng tham gia ôn tập của sinh viên đối với lớp học trực tuyến.
+
+# Chương 8: THI KẾT THÚC HỌC PHẦN
+
+## Điều 8.1: Việc thi kết thúc học phần được tổ chức tập trung tại Học viện hoặc Trạm ĐTTX và sinh viên phải có mặt dự thi theo địa điểm thi đã đăng ký.
+
+# Chương 9: HỖ TRỢ ĐIỀU KIỆN HỌC TẬP CHO SINH VIÊN
+
+## Điều 9.1: Do đặc thù phương thức ĐTTT, sinh viên phân tán và các hoạt động đào tạo chủ yếu học từ xa và qua mạng internet, sinh viên được Đơn vị QL ĐTTX hỗ trợ thường xuyên trong quá trình học tập về: Phương pháp học trực tuyến, hướng dẫn và cung cấp các thông tin, thủ tục liên quan đến khóa học thông qua đội ngũ quản trị hệ thống; kỹ thuật đăng nhập hệ thống và chuẩn bị thiết bị học tập thông qua đội ngũ hỗ trợ kỹ thuật; phương pháp học tập môn học, nhắc nhở sinh viên hoàn thành nhiệm vụ học tập môn học thông qua đội ngũ quản lý lớp học.
+
+## Điều 9.2: Phương tiện thực hiện việc hỗ trợ học tập qua mail, điện thoại giải đáp trong 1 đến 3 ngày làm việc.
+
+## Điều 9.3: Trong quá trình đào tạo, Đơn vị QL ĐTTX có trách nhiệm:
+```

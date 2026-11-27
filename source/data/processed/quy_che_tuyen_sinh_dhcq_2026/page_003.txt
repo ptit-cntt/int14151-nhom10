@@ -1,0 +1,14 @@
+```markdown
+| Chương | Điều | Khoản |
+| --- | --- | --- |
+| 6. | Mã xét tuyển là một mã quy ước định danh của một chương trình (hoặc một ngành hoặc một nhóm ngành hoặc lĩnh vực hoặc cơ sở đào tạo) sử dụng thống nhất trong một cơ sở đào tạo, phân hiệu hoặc một đơn vị đào tạo thuộc, trực thuộc cơ sở đào tạo. Mã xét tuyển do Học viện quy ước và tối đa không quá 10 ký tự bao gồm ký tự số và ký tự chữ. |
+| 7. | Kỳ thi tuyển sinh là kỳ thi được tổ chức gắn với quy trình xét tuyển, lấy kết quả thi làm căn cứ duy nhất hoặc kết hợp với các tiêu chí khác để xét tuyển. |
+| 8. | Kỳ thi độc lập là kỳ thi được thiết kế và tổ chức độc lập với quy trình xét tuyển, lấy kết quả thi làm căn cứ xét tuyển độc lập hoặc xét tuyển kết hợp hoặc sử dụng làm điều kiện để xét tuyển. |
+| 9. | Kỳ thi bổ trợ là kỳ thi được tổ chức bổ sung cho phương thức tuyển sinh (thi năng khiếu, thi tài năng, phỏng vấn) để lấy kết quả làm một căn cứ hoặc một tiêu chí phục vụ xét tuyển; có thể tổ chức theo hình thức thi trực tiếp hoặc trực tuyến. |
+| 10. | Thi trực tiếp là hình thức tổ chức thi có người coi thi trực tiếp tại địa điểm thi; thí sinh làm bài trên giấy hoặc trên máy tính, thiết bị nối mạng hoặc trả lời phỏng vấn trước hội đồng. |
+| 11. | Thi trực tuyến là hình thức tổ chức thi có người coi thi trực tuyến và giám sát bằng công nghệ; thí sinh làm bài trên máy tính, thiết bị nối mạng hoặc trả lời phỏng vấn qua mạng. |
+| 12. | Phương thức tuyển sinh là việc sử dụng độc lập hoặc kết hợp của các kết quả sau đây: kết quả học tập cấp THPT, điểm thi tốt nghiệp THPT, kết quả kỳ thi độc lập, kết quả kỳ thi bổ trợ, chứng chỉ quốc tế, chứng chỉ ngoại ngữ dùng để thay thế điểm môn ngoại ngữ, để xét tuyển thí sinh vào một chương trình đào tạo. |
+| 13. | Quy đổi tương đương là việc quy đổi ngưỡng bảo đảm chất lượng đầu vào, điểm trúng tuyển giữa các phương thức tuyển sinh, tổ hợp xét tuyển của một mã xét tuyển theo một quy tắc do Học viện quy định, bảo đảm tương đương về mức độ đáp ứng yêu cầu đầu vào của chương trình đào tạo tương ứng (sau đây gọi là độ lệch điểm). |
+| 14. | Tiêu chí đánh giá là việc sử dụng kết quả thi, kiểm tra để đánh giá năng lực của thí sinh nhằm phân loại thí sinh theo mức độ đáp ứng yêu cầu đầu vào của chương trình đào tạo. |
+| 15. | Tiêu chí xét tuyển là những tiêu chí được dùng để xác định điều kiện trúng tuyển của thí sinh dựa trên kết quả học tập, kết quả thi hoặc cả kết quả học tập và kết quả thi và các tiêu chí đánh giá khác; được quy thành điểm số để xét tuyển (điểm xét tuyển) trong đó đã bao gồm điểm ưu tiên, điểm cộng (nếu có). |
+```

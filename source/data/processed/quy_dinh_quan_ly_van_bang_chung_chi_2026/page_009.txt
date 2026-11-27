@@ -1,0 +1,35 @@
+```markdown
+## Điều 13. Thời gian cấp văn bằng, chứng chỉ
+
+b) 05 ngày làm việc kể từ ngày có quyết định công nhận tốt nghiệp và cấp bằng hoặc cấp chứng chỉ đối với việc cấp văn bằng, chứng chỉ;
+
+c) 15 ngày kể từ ngày kết thúc khóa đào tạo, bồi dưỡng nâng cao trình độ học vấn, nghề nghiệp hoặc dự thi lấy chứng chỉ (đối với chứng chỉ giấy).
+
+2. Trong thời gian chờ cấp văn bằng, người học đã đủ điều kiện cấp bằng tốt nghiệp được Học viện cấp giấy chứng nhận tốt nghiệp tạm thời nếu có nhu cầu.
+
+### Điều 14. Ký, đóng dấu văn bằng, chứng chỉ
+
+1. Việc ký, đóng dấu lên văn bằng, chứng chỉ thực hiện theo quy định pháp luật về công tác văn thư. Việc ký số đối với văn bằng, chứng chỉ số thực hiện theo quy định pháp luật về giao dịch điện tử.
+
+2. Trường hợp Phó Giám đốc ký văn bằng, chứng chỉ, bản sao từ sổ gốc cấp văn bằng, chứng chỉ và các văn bản liên quan thì thực hiện như Phó Giám đốc ký thay Giám đốc.
+
+3. Tất cả các văn bằng đều phải được đóng dấu nổi của Học viện vào vị trí chính giữa của văn bằng.
+
+### Điều 15. Sổ gốc cấp văn bằng, chứng chỉ
+
+1. Sổ gốc cấp văn bằng, chứng chỉ ghi đầy đủ, rõ ràng, chính xác các thông tin sau:
+
+a) Các thông tin chung về khóa học, kỳ thi: số, ngày tháng năm quyết định công nhận tốt nghiệp; năm tốt nghiệp; hình thức học hoặc đào tạo (nếu có); quyết định thành lập hội đồng đánh giá luận văn hoặc luận án, ngày bảo vệ đối với bằng thạc sĩ và bằng tiến sĩ; ngành đào tạo, chương trình đào tạo, chuyên ngành đào tạo;
+
+b) Các thông tin nhận diện văn bằng, chứng chỉ: số hiệu, số vào sổ gốc, ngày cấp. Số vào sổ gốc cấp văn bằng, chứng chỉ được lập liên tục theo thứ tự số tự nhiên từ nhỏ đến lớn theo từng năm từ ngày 01/01 đến hết ngày 31/12; đảm bảo phân biệt được số vào sổ gốc cấp của từng loại văn bằng, chứng chỉ, cơ quan cấp, năm cấp và số thứ tự văn bằng, chứng chỉ đã cấp trong năm. Mỗi số vào sổ gốc cấp văn bằng, chứng chỉ được ghi duy nhất trên một văn bằng, chứng chỉ.
+
+c) Các thông tin của người được cấp văn bằng, chứng chỉ: số định danh cá nhân, họ và tên, ngày tháng năm sinh, nơi sinh, giới tính, dân tộc; quốc tịch (nếu là người nước ngoài); chữ ký, ghi rõ họ tên của người nhận văn bằng;
+
+d) Xếp loại tốt nghiệp hoặc xếp hạng tốt nghiệp hoặc kết quả điểm của bài thi (nếu có);
+
+d) Cột ghi chú để ghi thông tin về việc cấp lại, chỉnh sửa hoặc bị thu hồi, hủy bỏ (nếu có);
+
+e) Chữ ký duyệt, ghi rõ họ tên người duyệt và đóng dấu của cơ quan cấp văn bằng, chứng chỉ.
+
+2. Trường hợp văn bằng, chứng chỉ được chỉnh sửa nội dung hoặc được cấp lại hoặc bị thu hồi, hủy bỏ thì phải lập hoặc cập nhật phụ lục sổ gốc đồng thời ghi chú tình trạng đã
+```

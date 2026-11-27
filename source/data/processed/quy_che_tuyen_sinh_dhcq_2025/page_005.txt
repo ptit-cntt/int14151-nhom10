@@ -1,0 +1,15 @@
+```markdown
+| Điều 19. | Mã trường trong tuyển sinh là một mã quy ước thống nhất toàn quốc dùng để định danh một cơ sở đào tạo, một phân hiệu hoặc một đơn vị đào tạo thuộc, trực thuộc cơ sở đào tạo có chỉ tiêu tuyển sinh riêng. Mã trường của Cơ sở đào tạo phía Bắc (Cơ sở đào tạo Hà Nội) là BVH và của Cơ sở đào tạo phía Nam là BVS. |
+| Điều 20. | Mã xét tuyển là một mã quy ước thống nhất trong một cơ sở đào tạo, phân hiệu hoặc một đơn vị đào tạo thuộc, trực thuộc cơ sở đào tạo dùng để định danh một chương trình, ngành, nhóm ngành đào tạo có chỉ tiêu tuyển sinh riêng thuộc một mã trường. |
+| Điều 21. | Quy đổi tương đương là việc quy đổi ngưỡng đầu vào, điểm trúng tuyển giữa các phương thức tuyển sinh, tổ hợp xét tuyển của một mã xét tuyển theo một quy tắc do cơ sở đào tạo quy định, bảo đảm tương đương về mức độ đáp ứng yêu cầu đầu vào của chương trình, ngành, nhóm ngành đào tạo tương ứng. |
+| Điều 3. | Yêu cầu chung trong tuyển sinh |
+| 1. | Học viện thực hiện quyền tự chủ và trách nhiệm giải trình về công tác tuyển sinh, bảo đảm đúng quy định của pháp luật và chịu trách nhiệm trước pháp luật. |
+| 2. | Học viện thực hiện tất cả biện pháp cần thiết nhằm tạo điều kiện thuận lợi và cơ hội bình đẳng cho mọi thí sinh; tuyển chọn được những thí sinh có nguyện vọng và năng lực phù hợp nhất với yêu cầu của chương trình và ngành đào tạo. |
+| 3. | Học viện phối hợp chặt chẽ với các cơ sở đào tạo khác dưới sự hỗ trợ, giám sát của Bộ GD&ĐT nhằm bảo đảm tính thống nhất, đồng bộ và liên thông trong hệ thống; giúp nâng cao chất lượng, hiệu quả tuyển sinh của Học viện và của toàn hệ thống, đồng thời tác động tích cực tới việc dạy và học ở giáo dục phổ thông. |
+| Điều 4. | Nguyên tắc cơ bản trong tuyển sinh |
+| 1. | Công bằng đối với thí sinh |
+| a) | Về cung cấp thông tin: Mỗi thí sinh quan tâm được cung cấp thông tin đầy đủ, rõ ràng, tin cậy, nhất quán và kịp thời để có quyết định phù hợp và chuẩn bị tốt nhất cho việc tham gia tuyển sinh; |
+| b) | Về cơ hội dự tuyển: Không thí sinh nào bị mất cơ hội dự tuyển do những quy định không liên quan tới trình độ, năng lực (trừ những quy định của Bộ Công an và Bộ Quốc phòng mang tính đặc thù trong lĩnh vực quốc phòng, an ninh); hoặc do quy trình tuyển sinh gây phiền hà, tổn kém; |
+| c) | Về đánh giá năng lực: Thí sinh phải được đánh giá khách quan, công bằng và tin cậy về khả năng học tập và triển vọng thành công, đáp ứng yêu cầu của chương trình và ngành đào tạo; |
+| d) | Về cơ hội trúng tuyển: Thí sinh phải được tạo cơ hội trúng tuyển cao nhất và quyền xác định nguyện vọng ưu tiên trong số những chương trình, ngành đào tạo đủ điều kiện trúng tuyển; |
+```

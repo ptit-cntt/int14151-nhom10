@@ -1,0 +1,26 @@
+1. Đào tạo VLVH trình độ đại học được tổ chức và quản lý theo tín chỉ.
+2. Người học VLVH có thể học và thi để tích lũy một số tín chỉ cùng với hệ đào tạo chính quy.
+3. Thời gian của khóa học:
+   a) Thời gian của khóa học đại học VLVH là 09 kỳ chính đối với các ngành Kinh tế và quản lý và 10 kỳ chính đối với các ngành Kỹ thuật;
+   b) Thời gian tối đa được phép học không được vượt quá hai lần so với thời gian thiết kế của chương trình đào tạo VLVH;
+   c) Các đối tượng được hưởng chính sách ưu tiên theo quy định tại Quy chế tuyển sinh đại học VLVH không bị hạn chế về thời gian tối đa để hoàn thành chương trình theo quy định của Bộ GD&ĐT.
+4. Khóa học
+   a) Khóa học là thời gian chuẩn thiết kế để sinh viên hoàn thành tích lũy đủ chương trình giáo dục của một ngành nhất định;
+   b) Tùy theo khả năng học tập, người học được rút ngắn hoặc kéo dài thời gian học tập so với thời gian đào tạo chuẩn.
+5. Năm đào tạo:
+Sau mỗi học kỳ, căn cứ vào số tín chỉ tích lũy, sinh viên được xếp hạng năm đào tạo như sau:
+
+| TT | Năm đào tạo của sinh viên | Số tín chỉ tích lũy |
+|----|--------------------------|---------------------|
+|    | Đại học 4.5 năm          | Đại học 05 năm       |
+| 1  | Năm thứ nhất             | Dưới 30 tín chỉ     | Dưới 30 tín chỉ       |
+| 2  | Năm thứ hai              | Từ 30 tín chỉ đến 64 tín chỉ | Từ 30 tín chỉ đến 64 tín chỉ |
+| 3  | Năm thứ ba              | Từ 65 tín chỉ đến 98 tín chỉ | Từ 65 tín chỉ đến 98 tín chỉ |
+| 4  | Năm thứ tư              | Từ 99 tín chỉ       | Từ 99 tín chỉ đến 128 tín chỉ |
+| 5  | Năm thứ năm             |                  | Từ 129 tín chỉ       |
+
+6. Thời gian giảng dạy và học tập:
+a) Mỗi năm học Học viện tổ chức các đợt học tập trung, cụ thể như sau:
+   - Học cả ngày từ thứ 2 đến thứ 6 (trong giờ hành chính). Mỗi năm có 2 kỳ tập trung, thời gian của mỗi kỳ từ 2,0 đến 2,5 tháng;
+   - Học ban ngày một buổi từ thứ 2 đến thứ 6 (trong giờ hành chính); Mỗi năm được chia thành 02 học kỳ. Thời gian học liên tục mỗi kỳ 3,0 đến 3,5 tháng;
+   - Học cả ngày thứ 7 và chủ nhật (ngoài giờ hành chính); Thời gian học liên tục trừ ngày Lễ, Tết;

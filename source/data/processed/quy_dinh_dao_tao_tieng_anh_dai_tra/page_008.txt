@@ -1,0 +1,29 @@
+```markdown
+PHỤ LỤC 1: BẢNG QUY ĐỊNH CHI TIẾT TRÌNH ĐỘ, NĂNG LỰC TIẾNG ANH
+(Kèm theo Quyết định số 734/QĐ-HV ngày 05 tháng 10 năm 2020 của Giám đốc Học viện)
+
+| Trình độ | Bậc KNLN NVVN | Khung tham chiếu châu Âu (CEFR) | Bài thi Aptis General của British Council (điểm *200) | Bài thi Jetset của Pearson (điểm *230) | Các bài thi TA Cơ bản của Cambridge (điểm *230) | Các bài thi TA hướng nghiệp | Các bài thi TA Học thuật | BULATS (điểm* /100) | TOEIC (điểm*990) | IELTS (điểm*9) | TOEFL ITP (điểm*1677) | TOEFL IBT (điểm*120) |
+|----------|----------------|--------------------------------|---------------------------------------------------------|-------------------------------------------|---------------------------------------------------|---------------------------|-------------------------|-----------------------|----------------------|---------------------|----------------------|----------------------|
+| 1        | A1             | A1                              | Aptis A1                                               | Jetset Level 1                           | KET (100-119)                                    | 10-19                    | 120-220                | 3.0                   | 450-484             | 3.5                  | 337-419             | 3.0                   |
+| 2A       | A2             | A2                              | Aptis A2                                               | Jetset Level 2                           | PET (100-119)                                    | 20-39                    | 225-310                | 3.5                   | 420-499             | 3.0                  | 337-419             | 3.0                   |
+| 2B       | A2             | A2                              | Aptis A2                                               | Jetset Level 2                           | PET (120-139)                                    | 20-39                    | 225-310                | 3.5                   | 420-499             | 3.0                  | 337-419             | 3.0                   |
+| 3A       | B1             | B1                              | Aptis B1                                               | Jetset Level 3                           | FCE (120-139)                                    | 31-35                    | 315-445                | 4.0                   | 450-520             | 4.5                  | 40-49                | 4.0                   |
+| 3B       | B1             | B1                              | Aptis B1                                               | Jetset Level 3                           | FCE (140-152)                                    | 31-35                    | 315-445                | 4.0                   | 450-520             | 4.5                  | 40-49                | 4.0                   |
+| 4A       | B2             | B2                              | Aptis B2                                               | Jetset Level 4                           | PET (120-139)                                    | 20-39                    | 225-310                | 3.5                   | 420-499             | 3.0                  | 337-419             | 3.0                   |
+| 4B       | B2             | B2                              | Aptis B2                                               | Jetset Level 4                           | PET (140-152)                                    | 20-39                    | 225-310                | 3.5                   | 420-499             | 3.0                  | 337-419             | 3.0                   |
+| 4C       | B2             | B2                              | Aptis B2                                               | Jetset Level 4                           | FCE (152-159)                                    | 31-35                    | 315-445                | 4.0                   | 450-520             | 4.5                  | 40-49                | 4.0                   |
+| 5        | C1             | C1                              | Aptis C                                                | Jetset Level 5                           | BEC Preliminary (120-139)                        | 20-39                    | 225-310                | 3.5                   | 420-499             | 3.0                  | 337-419             | 3.0                   |
+| 6        | C2             | C2                              | Aptis C                                                | Jetset Level 6                           | BEC Preliminary (152-159)                        | 20-39                    | 225-310                | 3.5                   | 420-499             | 3.0                  | 337-419             | 3.0                   |
+
+* Điểm tối thiểu cần đạt được. Điểm TOEIC phải có đủ hai cột điểm, tương ứng với 4 kỹ năng.
+KET: Key English Test
+PET: B1 Preliminary
+FCE: B2 First for Schools
+CAE: C1 Advanced
+CPE: C2 Proficiency
+BULATS: Business Language Testing Service
+IELTS: International English Language Testing Service
+TOEFL: Test of English as a Foreign Language
+TOEFL ITP: Test of English for International Communication
+TOEFL IBT: Test of English for International Communication
+```

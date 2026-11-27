@@ -1,0 +1,35 @@
+```markdown
+# Yêu cầu đối với chuẩn đầu ra trình độ thạc sĩ:
+
+- Tự định hướng, đưa ra kết luận chuyên môn và có thể bảo vệ được quan điểm cá nhân;
+- Lập kế hoạch, điều phối, quản lý các nguồn lực, đánh giá và cải thiện hiệu quả các hoạt động.
+
+## 5. Yêu cầu đối với chuẩn đầu ra trình độ thạc sĩ:
+
+- Người học có kiến thức thực tế, kiến thức lý thuyết sâu, rộng ở mức độ làm chủ kiến thức trong phạm vi của ngành đào tạo; có kỹ năng phản biện, phân tích, tổng hợp và đánh giá dữ liệu, thông tin một cách khoa học và tiên tiến; kỹ năng nghiên cứu phát triển, đổi mới và sử dụng các công nghệ phù hợp trong lĩnh vực học thuật và nghề nghiệp; kỹ năng truyền bá, phổ biến tri thức trong lĩnh vực chuyên môn, có khả năng tự định hướng, thích nghi với môi trường nghề nghiệp thay đổi; có khả năng hướng dẫn người khác thực hiện nhiệm vụ và khả năng quản lý, đánh giá, cải tiến để nâng cao hiệu quả hoạt động nghề nghiệp.
+
+### a) Yêu cầu về kiến thức:
+
+- Kiến thức thực tế và lý thuyết sâu, rộng, tiên tiến, nắm vững các nguyên lý và học thuyết cơ bản trong lĩnh vực nghiên cứu thuộc chuyên ngành đào tạo;
+- Kiến thức liên ngành có liên quan;
+- Kiến thức chung về quản trị và quản lý.
+
+### b) Yêu cầu về kỹ năng:
+
+- Kỹ năng phân tích, tổng hợp, đánh giá dữ liệu và thông tin đưa ra giải pháp xử lý các vấn đề một cách khoa học;
+- Có kỹ năng truyền đạt tri thức dựa trên nghiên cứu, thảo luận các vấn đề chuyên môn và khoa học với người cùng ngành và với những người khác;
+- Kỹ năng tổ chức, quản trị và quản lý các hoạt động nghề nghiệp tiên tiến;
+- Kỹ năng nghiên cứu phát triển và sử dụng các công nghệ một cách sáng tạo trong lĩnh vực học thuật và nghề nghiệp;
+- Có trình độ ngoại ngữ tương đương bậc 4/6 Khung năng lực ngoại ngữ Việt Nam.
+
+### c) Yêu cầu về mức tự chủ và trách nhiệm:
+
+- Nghiên cứu, đưa ra những sáng kiến quan trọng;
+- Thích nghi, tự định hướng và hướng dẫn người khác;
+- Đưa ra những kết luận mang tính chuyên gia trong lĩnh vực chuyên môn;
+- Quản lý, đánh giá và cải tiến các hoạt động chuyên môn.
+
+## 6. Yêu cầu đối với chuẩn đầu ra trình độ tiến sĩ:
+
+- Người học có kiến thức thực tế và lý thuyết tiên tiến, chuyên sâu của chuyên ngành đào tạo; có kỹ năng tổng hợp, phân tích thông tin, phát hiện và giải quyết vấn đề một cách sáng tạo; có kỹ năng tư duy, nghiên cứu độc lập, độc đáo, sáng tạo tri thức mới; có kỹ năng truyền bá, phổ biến tri thức, thiết lập mạng lưới hợp tác quốc gia và quốc tế trong quản lý, điều hành hoạt động chuyên môn; thể hiện năng lực sáng tạo, có khả năng tự định hướng và dẫn dắt chuyên môn, khả năng đưa ra các kết luận, khuyến cáo khoa học mang tính chuyên gia.
+```

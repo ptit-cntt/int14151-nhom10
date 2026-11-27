@@ -1,0 +1,17 @@
+```markdown
+| Chương/Điều/Khoản | Văn bản tiếng Việt |
+|-------------------|---------------------|
+| Điều 7.          | Chính sách ưu tiên trong tuyển sinh |
+|                   | Học viện thực hiện theo quy định tại Quy chế tuyển sinh đại học, tuyển sinh cao đẳng ngành Giáo dục mầm non hiện hành của Bộ Giáo dục và Đào tạo. |
+| Điều 8.          | Đối tượng xét tuyển thẳng và ưu tiên xét tuyển |
+|                   | Học viện thực hiện theo quy định tại Quy chế tuyển sinh đại học, tuyển sinh cao đẳng ngành Giáo dục mầm non hiện hành của Bộ Giáo dục và Đào tạo. |
+| Điều 9.          | Ngưỡng đầu vào các ngành đào tạo |
+|                   | Căn cứ yêu cầu đảm bảo chất lượng, Học viện xác định và công bố ngưỡng đầu vào cho các ngành, nhóm ngành và phương thức tuyển sinh trong thông tin tuyển sinh hoặc trước thời gian kết thúc đăng ký dự tuyển ít nhất 10 ngày. Cụ thể: |
+|                   | 1. Đối với các phương thức xét tuyển không sử dụng kết quả thi tốt nghiệp trung học phổ thông (THPT), ngưỡng đầu vào là điều kiện dự tuyển hoặc điều kiện nộp hồ sơ dự tuyển của thí sinh. |
+|                   | 2. Đối với phương thức thi tuyển hoặc xét tuyển dựa vào kết quả thi tốt nghiệp THPT, Học viện công bố ngưỡng đầu vào theo quy định và kế hoạch tuyển sinh chung của Bộ Giáo dục và Đào tạo. |
+| Điều 10.         | Bảo lưu kết quả trúng tuyển |
+|                   | 1. Thí sinh đã có giấy báo trúng tuyển được bảo lưu kết quả trúng tuyển trong những trường hợp sau: |
+|                   | a) Đi nghĩa vụ quân sự hoặc đi thanh niên xung phong tập trung ngay trong năm trúng tuyển theo quyết định hoặc lệnh của cơ quan có thẩm quyền; |
+|                   | b) Bị bệnh nặng hoặc bị tai nạn nghiêm trọng không thể nhập học đúng hạn, có hồ sơ y tế và xác nhận của cơ quan y tế có thẩm quyền. |
+|                   | 2. Thí sinh thuộc diện quy định tại khoản 1 phải gửi đơn xin bảo lưu kèm theo giấy tờ minh chứng tới Học viện. Thời gian tối đa được bảo lưu kết quả là 03 năm, riêng đối với |
+```

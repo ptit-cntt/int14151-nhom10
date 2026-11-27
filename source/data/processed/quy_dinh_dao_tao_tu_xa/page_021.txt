@@ -1,0 +1,19 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 3. | 3. Các Khoa, Viện, Bộ môn | Trên cơ sở quản lý chuyên môn theo ngành/chuyên ngành đào tạo hệ đại học chính quy được Học viện giao, có trách nhiệm: |
+| | | a) Tổ chức xây dựng và thẩm định chương trình ĐTTX; |
+| | | b) Quản lý chuyên môn và phân công giảng viên tham gia thực hiện chương trình ĐTTX; |
+| | | c) Tham gia xây dựng học liệu; xây dựng và thẩm định ngân hàng đề thi; biên soạn đề thi và chấm thi học phần, thi tốt nghiệp đối với hệ ĐHTX. |
+| | | d) Tham gia các hoạt động chuyên môn khác liên quan đến thực hiện chương trình ĐTTX. |
+| | 4. | Phòng Chính trị và Công tác Sinh viên: có trách nhiệm phối hợp với Đơn vị QL ĐTTX trong việc thực hiện công tác khen thưởng, kỷ luật sinh viên và các hoạt động khác liên quan đến chế độ, chính sách, thủ tục cho sinh viên (nếu có). |
+| | 5. | Phòng Quản lý khoa học công nghệ và hợp tác quốc tế |
+| | | a) Quản lý thống nhất học liệu đào tạo; cung cấp cho sinh viên các tài liệu tham khảo, học liệu bổ trợ dưới dạng tài liệu in ấn hoặc tài liệu điện tử thông qua hệ thống thư viện điện tử Học viện. |
+| | | b) Quản lý tiêu chuẩn của người học là công dân nước ngoài và các hoạt động liên quan đến thực hiện chương trình ĐTTX có công dân nước ngoài học tại Học viện theo quy định hiện hành của Nhà nước; quản lý công tác nghiên cứu khoa học của sinh viên (nếu có). |
+| | 6. | Bộ phận Thanh tra - Pháp chế của Học viện: có trách nhiệm tổ chức kiểm tra, thanh tra mọi hoạt động liên quan đến tổ chức thực hiện chương trình ĐTTX đảm bảo đúng Quy định này và các quy chế hiện hành của Bộ GD&ĐT. |
+| | 7. | Phòng Giáo vụ tổ chức: có trách nhiệm thành lập lớp khóa học cho sinh viên theo từng ngành đào tạo sau khi sinh viên nhập học và đã nộp đầy đủ hồ sơ theo quy định. |
+| | 8. | Trung tâm Khảo thí và Đảm bảo chất lượng giáo dục: có trách nhiệm tổ chức xây dựng và quản lý ngân hàng đề thi; tổ chức các kỳ thi (thi kết thúc học phần, tốt nghiệp); chủ trì triển khai thực hiện công tác đảm bảo chất lượng đối với ĐTTX. |
+| | 9. | Phòng Tài chính Kế toán: có trách nhiệm chỉ đạo, quản lý về công tác tài chính liên quan đến thực hiện chương trình ĐTTX. |
+| | 10. | Trung tâm Dịch vụ: có trách nhiệm đảm bảo cơ sở vật chất, trang thiết bị trong quá trình triển khai ĐTTX. |
+| Điều 40. | Quy định chuyển tiếp |  |
+```

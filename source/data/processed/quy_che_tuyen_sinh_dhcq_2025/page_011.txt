@@ -1,0 +1,24 @@
+```markdown
+# Điều 14. Đăng ký xét tuyển trên hệ thống theo kế hoạch chung
+
+1. Bộ GD&ĐT hỗ trợ tổ chức đăng ký xét tuyển đợt 1 đào tạo chính quy cho tất cả phương thức tuyển sinh. Thời gian đăng ký bắt đầu sau kỳ thi tốt nghiệp THPT và kết thúc sau khi có kết quả thi và xét tốt nghiệp THPT.
+
+2. Thí sinh dự tuyển đợt 1 đào tạo chính quy thực hiện đăng ký xét tuyển trên hệ thống (qua Cổng thông tin tuyển sinh của Bộ GD&ĐT hoặc qua Cổng dịch vụ công quốc gia) theo kế hoạch chung và hướng dẫn của Bộ GD&ĐT.
+
+3. Thí sinh được đăng ký nguyện vọng vào nhiều ngành, nhiều trường khác nhau không hạn chế số lượng, nhưng phải sắp xếp các nguyện vọng theo thứ tự ưu tiên từ cao xuống thấp. Trong trường hợp nhiều nguyện vọng đủ điều kiện trúng tuyển, thí sinh chỉ được công nhận trúng tuyển và gọi nhập học theo nguyện vọng cao nhất.
+
+4. Thí sinh thể hiện nguyện vọng của mình qua những lựa chọn trên hệ thống hỗ trợ tuyển sinh (theo hướng dẫn của Bộ GD&ĐT) như sau:
+   a) Thứ tự ưu tiên của nguyện vọng (số 1 thể hiện nguyện vọng cao nhất);
+   b) Lựa chọn về cơ sở đào tạo, đơn vị tuyển sinh (mã trường);
+   c) Lựa chọn chương trình, ngành hoặc nhóm ngành đào tạo (mã xét tuyển);
+
+# Điều 15. Xét tuyển và xử lý nguyện vọng theo kế hoạch chung
+
+1. Học viện tự chủ tổ chức xét tuyển theo các phương thức và tiêu chí xét tuyển riêng, hoặc tự nguyện phối hợp theo nhóm để tổ chức xét tuyển theo các phương thức và tiêu chí xét tuyển chung. Bộ GD&ĐT hướng dẫn lịch trình xét tuyển và hỗ trợ việc xử lý nguyện vọng trên hệ thống.
+
+2. Sau khi kết thúc thời gian đăng ký nguyện vọng trên hệ thống hỗ trợ tuyển sinh chung, Học viện tải thông tin, dữ liệu từ hệ thống bao gồm: dữ liệu đăng ký nguyện vọng, kết quả học tập cấp THPT, kết quả kì thi tốt nghiệp THPT, điểm xét tốt nghiệp THPT, kết quả thi của các cơ sở đào tạo tổ chức thi trong năm tuyển sinh, dữ liệu về ưu tiên theo khu vực và đối tượng của những thí sinh dự tuyển để phục vụ xét tuyển.
+
+3. Nguyên tắc xét tuyển
+   a) Điểm trúng tuyển được xác định để số lượng tuyển được theo từng ngành, chương trình đào tạo phù hợp với số lượng chỉ tiêu đã công bố, nhưng không thấp hơn ngưỡng đầu vào;
+   b) Đối với một chương trình, ngành, nhóm ngành đào tạo, tất cả thí sinh được xét chọn bình đẳng dựa trên điểm xét và điểm trúng tuyển quy đổi tương đương theo từng phương thức xét tuyển, tổ hợp xét tuyển, không phụ thuộc thứ tự ưu tiên của nguyện vọng đăng ký trừ trường hợp quy định tại điểm c khoản này;
+```

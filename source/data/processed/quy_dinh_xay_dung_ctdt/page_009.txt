@@ -1,0 +1,34 @@
+```markdown
+## b) Trình độ đào tạo: đại học, thạc sĩ, tiến sĩ;
+
+## c) Mục tiêu;
+
+## d) Chuẩn đầu ra: Kiến thức (Lý thuyết và thực tế), Kỹ năng (Nhận thức, Thực hành nghề nghiệp, Giao tiếp và ứng xử, Ngoại ngữ), Mức tự chủ và trách nhiệm;
+
+## e) Vị trí việc làm của người học sau khi tốt nghiệp;
+
+## g) Khả năng học tập, nâng cao trình độ sau khi tốt nghiệp;
+
+## h) Các chương trình, tài liệu, chuẩn quốc tế đã tham khảo.
+
+### 4. Yêu cầu đối với chuẩn đầu ra trình độ đại học: người học có kiến thức thực tế vững chắc, kiến thức lý thuyết toàn diện về ngành đào tạo, kiến thức cơ bản về khoa học xã hội, chính trị và pháp luật; có kỹ năng nhận thức liên quan đến phản biện, phân tích, tổng hợp; kỹ năng thực hành nghề nghiệp; kỹ năng giao tiếp, ứng xử cần thiết để thực hiện các nhiệm vụ phức tạp; làm việc độc lập hoặc theo nhóm trong điều kiện làm việc thay đổi, chịu trách nhiệm cá nhân và trách nhiệm với nhóm trong việc hướng dẫn, truyền bá, phổ biến kiến thức, thuộc ngành đào tạo, giám sát người khác thực hiện nhiệm vụ.
+
+#### a) Yêu cầu về kiến thức:
+- Kiến thức thực tế vững chắc, kiến thức lý thuyết sâu, rộng trong phạm vi của ngành đào tạo;
+- Kiến thức cơ bản về khoa học xã hội, khoa học chính trị và pháp luật;
+- Kiến thức về công nghệ thông tin đáp ứng yêu cầu công việc;
+- Kiến thức về lập kế hoạch, tổ chức và giám sát các quá trình trong một lĩnh vực hoạt động cụ thể;
+- Kiến thức cơ bản về quản lý, điều hành hoạt động chuyên môn.
+
+#### b) Yêu cầu về kỹ năng:
+- Kỹ năng cần thiết để có thể giải quyết các vấn đề phức tạp;
+- Kỹ năng dẫn dắt, khởi nghiệp, tạo việc làm cho mình và cho người khác;
+- Kỹ năng phản biện, phê phán và sử dụng các giải pháp thay thế trong điều kiện môi trường không xác định hoặc thay đổi;
+- Kỹ năng đánh giá chất lượng công việc sau khi hoàn thành và kết quả thực hiện của các thành viên trong nhóm;
+- Kỹ năng truyền đạt vấn đề và giải pháp tới người khác tại nơi làm việc; chuyển tải, phổ biến kiến thức, kỹ năng trong việc thực hiện những nhiệm vụ cụ thể hoặc phức tạp;
+- Có năng lực ngoại ngữ tối thiểu bậc 3/6 Khung năng lực ngoại ngữ của Việt Nam.
+
+#### c) Yêu cầu về mức tự chủ và trách nhiệm:
+- Làm việc độc lập hoặc làm việc theo nhóm trong điều kiện làm việc thay đổi, chịu trách nhiệm cá nhân và trách nhiệm đối với nhóm;
+- Hướng dẫn, giám sát những người khác thực hiện nhiệm vụ xác định;
+```

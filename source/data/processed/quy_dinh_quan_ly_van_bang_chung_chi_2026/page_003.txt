@@ -1,0 +1,23 @@
+```markdown
+| Điều 3. Nguyên tắc quản lý, cấp văn bằng, chứng chỉ |
+| --- |
+| 1. Văn bằng, chứng chỉ phải có số hiệu để quản lý và có ký hiệu nhận dạng để phục vụ việc bảo mật và chống làm giả. Số hiệu ghi trên văn bằng, chứng chỉ được lập gồm nhóm chữ cái, mã số của Học viện và nhóm chữ số liên tục theo thứ tự số tự nhiên từ nhỏ đến lớn. Số hiệu bảo đảm phân biệt được từng loại văn bằng, chứng chỉ; năm cấp và cơ quan cấp. Mỗi số hiệu chỉ được ghi duy nhất trên một văn bằng, chứng chỉ. |
+| 2. Văn bằng, chứng chỉ được cấp một lần, trừ trường hợp cấp lại do lỗi của Học viện quy định tại Quy chế này. |
+| 3. Bảo đảm công khai, minh bạch trong cấp văn bằng, chứng chỉ. |
+| 4. Văn bằng, chứng chỉ được quản lý thống nhất, bảo đảm quyền và trách nhiệm của Học viện và của người học. Nghiêm cấm mọi hành vi gian lận trong cấp phát và sử dụng văn bằng, chứng chỉ. |
+| 5. Việc cấp, cấp lại, cấp bản sao, chỉnh sửa, thu hồi, hủy bỏ văn bằng, chứng chỉ phải được cập nhật ngay vào cơ sở dữ liệu về văn bằng, chứng chỉ và phải lập hồ sơ để quản lý. Hồ sơ quản lý văn bằng, chứng chỉ gồm: |
+| a) Các quy định, quy chế văn bằng, chứng chỉ của cơ quan cấp văn bằng, chứng chỉ; |
+| b) Quyết định công nhận tốt nghiệp hoặc quyết định cấp văn bằng, chứng chỉ; |
+| c) Sổ gốc và phụ lục sổ gốc cấp văn bằng, chứng chỉ; |
+| d) Số cấp bản sao văn bằng, chứng chỉ từ sổ gốc; |
+| d) Các mẫu văn bằng, chứng chỉ; mẫu bản sao văn bằng, chứng chỉ từ sổ gốc; |
+| e) Các quyết định cấp lại, chỉnh sửa, thu hồi, hủy bỏ văn bằng, chứng chỉ; |
+| g) Các biên bản bàn giao, thu hồi, hủy bỏ các tài liệu; |
+| h) Các văn bản, tài liệu khác trong quản lý việc in, bàn giao, bảo quản, cấp văn bằng, chứng chỉ. |
+| Điều 4. Quyền và nghĩa vụ của người được cấp văn bằng, chứng chỉ |
+| 1. Người được cấp văn bằng, chứng chỉ có quyền sau đây: |
+| a) Được Học viện cấp văn bằng, chứng chỉ đúng thời hạn quy định; ghi chính xác, đầy đủ các thông tin trên văn bằng, chứng chỉ; cấp lại văn bằng, chứng chỉ hoặc chỉnh sửa văn bằng, chứng chỉ theo quy định tại Quy định này; |
+| b) Được Học viện cấp bản sao văn bằng, chứng chỉ từ sổ gốc khi có nhu cầu; |
+| c) Tra cứu văn bằng, chứng chỉ đã được cấp trên cơ sở dữ liệu về văn bằng, chứng chỉ. |
+| 2. Người được cấp văn bằng, chứng chỉ có các nghĩa vụ sau đây: |
+```

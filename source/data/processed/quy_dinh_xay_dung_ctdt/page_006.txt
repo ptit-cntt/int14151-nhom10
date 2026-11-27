@@ -1,0 +1,16 @@
+```markdown
+| Chương | Điều | Văn bản |
+|---|---|---|
+| 6. | Chương trình đào tạo định hướng nghiên cứu có mục tiêu và nội dung theo hướng chuyên sâu về nguyên lý, lý thuyết cơ bản trong các lĩnh vực khoa học, phát triển các công nghệ nguồn làm nền tảng để phát triển các lĩnh vực khoa học ứng dụng và công nghệ. |
+| 7. | Chương trình đào tạo định hướng ứng dụng có mục tiêu và nội dung theo hướng phát triển kết quả nghiên cứu cơ bản, ứng dụng các công nghệ nguồn thành các giải pháp công nghệ, quy trình quản lý, thiết kế các công cụ hoàn chỉnh phục vụ nhu cầu đa dạng của con người. |
+| 8. | Chương trình đào tạo định hướng nghề nghiệp có mục tiêu và nội dung theo hướng trang bị những kiến thức và kỹ năng chuyên sâu, phát triển năng lực làm việc gắn với một nhóm chức danh nghề nghiệp cụ thể. |
+| 9. | Lĩnh vực đào tạo là tập hợp một số nhóm ngành đào tạo có những đặc điểm chung về chuyên môn nghề nghiệp, tương ứng với Danh mục giáo dục, đào tạo cấp II thuộc Danh mục giáo dục, đào tạo của hệ thống giáo dục quốc dân. |
+| 10. | Nhóm ngành đào tạo là tập hợp một số ngành đào tạo có những đặc điểm chung về chuyên môn, tương ứng với Danh mục giáo dục, đào tạo cấp III thuộc Danh mục giáo dục, đào tạo của hệ thống giáo dục quốc dân. |
+| 11. | Ngành đào tạo là tập hợp những kiến thức, kỹ năng chuyên môn liên quan đến một lĩnh vực khoa học hay một lĩnh vực hoạt động nghề nghiệp nhất định, tương ứng với Danh mục giáo dục, đào tạo cấp IV thuộc Danh mục giáo dục, đào tạo của hệ thống giáo dục quốc dân. |
+| 12. | Chuyên ngành đào tạo là tập hợp kiến thức và kỹ năng chuyên môn sâu có tính độc lập trong một ngành, cung cấp cho người học kiến thức chuyên môn sâu trong một ngành. |
+| 13. | Đối sánh chương trình đào tạo là hoạt động đối chiếu và so sánh một chương trình đào tạo với chương trình đào tạo tương ứng được lựa chọn của cơ sở giáo dục đại học trong nước hoặc nước ngoài. |
+| 14. | Các bên liên quan bao gồm người học; giảng viên, nhân viên, đội ngũ lãnh đạo và quản lý; nhà sử dụng lao động, các đơn vị/cá nhân hợp tác với Học viện trong quá trình đào tạo; gia đình người học; nhà đầu tư; cơ quan quản lý trực tiếp, cơ quan quản lý về giáo dục; tổ chức, cá nhân có liên quan khác. |
+| Chương II | Chương trình đào tạo |
+| Điều 3. | Các thành phần của chương trình đào tạo |
+| Chương trình đào tạo (CTĐT) phải đảm bảo các thành phần sau: Mục tiêu chương trình, Chuẩn đầu ra, Bản mô tả chương trình đào tạo, Khung chương trình đào tạo, Ma trận chuẩn đầu ra của chương trình, Bản đối sánh chương trình đào tạo (nếu có), Đề cương chi tiết môn học trong chương trình đào tạo. |
+```

@@ -1,0 +1,24 @@
+```markdown
+2. Hệ thống công nghệ thông tin liên quan đến đào tạo trực tuyến phải đảm bảo các quy định pháp luật có liên quan về ứng dụng công nghệ thông tin trong cơ quan nhà nước và các quy định về an toàn, an ninh thông tin.
+
+3. Cổng thông tin đào tạo qua mạng phải tuân thủ Nghị định số 72/2013/NĐ-CP ngày 15 tháng 7 năm 2013 của Chính phủ quy định về việc quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng.
+
+4. Nội dung đào tạo qua mạng:
+a) Giám đốc Học viện quyết định các học phần trong chương trình ĐTTX của Học viện được đào tạo qua mạng và thực hiện theo chương trình đào tạo đã ban hành.
+b) Nội dung các học phần đào tạo qua mạng có khối lượng, nội dung và cấu trúc kiến thức tương đương với các học phần thuộc chương trình đào tạo đại học chính quy cùng ngành học.
+
+5. Chuẩn đóng gói e-Learning: Các học liệu điện tử, bài giảng điện tử e-Learning, hệ thống LMS, LCMS được áp dụng các chuẩn đóng gói phổ biến trên thế giới như: SCORM (Sharable Content Object Reference Model), AICC (Aviation Industry Computer-Based Training Committee).
+
+Điều 29. Điều kiện ứng dụng CNTT trong quản lý, tổ chức ĐTTT
+Để tổ chức ĐTTT, Học viện phải đảm bảo các yêu cầu sau đây:
+
+1. Cổng thông tin ĐTTT: Cổng thông tin điện tử đào tạo qua mạng phải tích hợp các hệ thống, chức năng sau đây:
+a) Hệ thống quản lý học tập (LMS)
+- Cho phép sinh viên truy cập vào các nội dung học tập qua mạng theo tài khoản được cấp và có thể tự học tập, tự đánh giá, nắm bắt được tiến trình, kết quả học tập của bản thân;
+- Cho phép Đơn vị QL ĐTTX quản lý điểm, tiến trình học tập của sinh viên và các hoạt động của giảng viên, cố vấn học tập trên môi trường mạng;
+- Cung cấp diễn đàn trao đổi và các công cụ hỗ trợ khác để sinh viên có thể trao đổi với giảng viên và Đơn vị QL ĐTTX các vấn đề liên quan đến học tập qua mạng.
+b) Kho học liệu số gồm sách, giáo trình, tài liệu tham khảo, bài kiểm tra đánh giá, bản trình chiếu, bảng dữ liệu được số hóa, các tệp âm thanh, hình ảnh, video, bài giảng điện tử, phần mềm dạy học, thí nghiệm ảo,... phục vụ nhu cầu học tập, nghiên cứu của sinh viên.
+c) Diễn đàn trao đổi và các công cụ hỗ trợ khác để trao đổi về học tập, giải đáp thắc mắc của sinh viên có sự tham gia của giảng viên, cố vấn học tập.
+d) Cung cấp thông tin liên quan đến đào tạo qua mạng gồm: các văn bản, quy chế, quy định liên quan đến đào tạo qua mạng; chương trình đào tạo, chương trình môn học, kế hoạch đào tạo qua mạng; Thời khóa biểu và hướng dẫn cách học tập, kiểm tra, đánh giá đối với từng nội dung đào tạo qua mạng; đường dẫn truy cập tới các nội dung học tập liên quan.
+đ) Hệ thống tài khoản đăng nhập và thư điện tử cấp cho sinh viên để trao đổi thông tin liên quan đến toàn bộ quá trình đào tạo qua mạng.
+```

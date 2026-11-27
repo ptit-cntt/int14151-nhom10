@@ -1,0 +1,35 @@
+```markdown
+5. Điểm học phần là tổng điểm của tất cả các điểm đánh giá bộ phận của học phần nhân với trọng số tương ứng và được làm tròn đến một chữ số thập phân
+
+Điều 24. Đánh giá kết quả học phần
+
+1. Kết quả mỗi học phần được đánh giá bằng một điểm tổng hợp đánh giá học phần (gọi tắt là Điểm học phần). Điểm học phần được đánh giá dựa trên các điểm đánh giá thành phần, bao gồm: điểm kiểm tra thường xuyên, định kỳ trên lớp; điểm đánh giá nhận thức và thái độ tham gia thảo luận; điểm đánh giá phần thực hành (nếu có); điểm chuyên cần, điểm kiểm tra giữa kỳ, điểm tiểu luận, bài tập lớn (gọi chung là điểm đánh giá quá trình) và điểm thi kết thúc học phần; trong đó, điểm thi kết thúc học phần có trọng số không dưới 50%.
+
+2. Mỗi học phần, sinh viên được đánh giá qua tối thiểu hai điểm thành phần, đối với các học phần có khối lượng nhỏ hơn 02 tín chỉ có thể chỉ có một điểm đánh giá.
+
+3. Việc lựa chọn các hình thức đánh giá và trọng số mỗi điểm thành phần do giảng viên, Bộ môn đề xuất thông qua phòng Đào tạo để trình Giám đốc Học viện phê duyệt. Các thông tin này phải được quy định cụ thể trong Đề cương chi tiết của học phần và được Giám đốc Học viện phê duyệt; giảng viên công bố cho sinh viên vào tuần đầu tiên khi bắt đầu giảng dạy học phần.
+
+4. Đối với các học phần thực hành: sinh viên phải tham dự đầy đủ các bài thực hành. Điểm học phần thực hành là điểm trung bình cộng của điểm các bài thực hành.
+
+5. Hình thức thi kết thúc học phần: bài thi kết thúc học phần được thực hiện bằng một trong các hình thức như thi viết (tự luận, trắc nghiệm khách quan trên giấy hoặc trên máy tính), vấn đáp, thực hành hoặc kết hợp các hình thức trên, được quy định trong Đề cương chi tiết học phần và được Giám đốc Học viện phê duyệt.
+
+6. Cách tính điểm thành phần và điểm học phần
+
+a) Điểm thành phần được đánh giá theo thang điểm 10 (từ 0 đến 10), làm tròn đến một chữ số thập phân;
+
+b) Điểm học phần là tổng điểm của tất cả các điểm đánh giá bộ phận (điểm thành phần) nhân với trọng số tương ứng, được làm tròn đến một chữ số thập phân;
+
+c) Điểm liệt quy định cho các thành phần của học phần là 0 điểm.
+
+7. Học phần có điểm học phần từ điểm D (điểm chữ) trở lên và không có bất kỳ điểm thành phần nào bị điểm liệt (0 điểm) được coi là học phần tích lũy, số tín chỉ của học phần này được tính là số tín chỉ tích lũy.
+
+8. Hình thức đánh giá trực tuyến
+
+a) Hình thức đánh giá trực tuyến được áp dụng khi đảm bảo trung thực, công bằng và khách quan;
+
+b) Trọng số của điểm đánh giá bằng hình thức trực tuyến không được quá 50%.
+
+Điều 25. Thang điểm đánh giá
+
+1. Kết quả học tập được đánh giá dựa theo hai loại thang điểm sau:
+```

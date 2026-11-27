@@ -1,0 +1,33 @@
+```markdown
+## Điều 25. Điểm I và điểm II
+
+1. Điểm I là điểm mà sinh viên đạt được trong kỳ thi. Điểm II là điểm mà sinh viên đạt được trong kỳ thi tiếp theo. Nếu sinh viên không đăng ký thi lại thì điểm II sẽ bị đổi thành điểm không (0).
+
+2. Điểm III là điểm mà sinh viên đạt được trong kỳ thi tiếp theo. Nếu sinh viên không đăng ký thi lại thì điểm III sẽ bị đổi thành điểm không (0).
+
+3. Điểm bảo lưu (R), điểm tương đương (M)
+
+a) Sinh viên đã thi đạt yêu cầu một học phần ở một trường đại học khác có trình độ và khối lượng kiến thức tương đương, trong thời gian đào tạo không quá 5 năm, nếu muốn xin được bảo lưu học phần đó, phải làm đơn kèm theo Bảng điểm học phần (số tiết học/số tín chỉ và điểm) gửi cho phòng Giáo vụ cùng thời điểm đăng ký học phần đó.
+
+Nếu được chấp thuận miễn học thì học phần đó được tính là đạt yêu cầu và được tính vào các học phần đã tích lũy, điểm học phần đó tính theo hình thức "bảo lưu" với ký hiệu chữ R kèm với kết quả. Phòng Giáo vụ có trách nhiệm thông báo kết quả bảo lưu trong "Phiếu kết quả đăng ký học phần" gửi cho sinh viên vào đầu học kỳ.
+
+b) Trong trường hợp sinh viên đã đạt được kết quả một học phần nào đó ở một trường đại học khác có trình độ và khối lượng kiến thức tương đương mà điểm cụ thể không tương thích với thang điểm của Học viện, sinh viên phải làm đơn kèm theo Bảng điểm chi tiết học phần đó gửi cho phòng Giáo vụ để xem xét.
+
+Phòng Giáo vụ xác định điểm tương đương bằng số và kèm theo ký hiệu M để phân biệt với loại điểm mà sinh viên tích lũy được bằng thi. Nếu muốn nhận điểm cao hơn điểm tương đương (điểm M) nói trên, sinh viên phải đăng ký thi học phần đó.
+
+c) Điểm R và điểm M không được tính vào điểm trung bình chung học kỳ nhưng được tính vào điểm trung bình tích lũy.
+
+d) Số tín chỉ của các điểm R và điểm M không được tính vào số tín chỉ đạt được của học kỳ và không được tính để xét khen thưởng, học bổng; nhưng được tính vào số tín chỉ tích lũy đến thời điểm đó.
+
+Điều 26. Công nhận, bảo lưu kết quả học tập và chuyển đổi tín chỉ
+
+1. Kết quả học tập của người học đã tích lũy từ một chương trình đào tạo khác, một ngành đào tạo hoặc một chương trình đào tạo khác, một khóa học khác hoặc từ một cơ sở đào tạo khác được xem xét công nhận, bảo lưu và chuyển đổi sang tín chỉ chỉ của những học phần trong chương trình đào tạo theo học. Số tín chỉ tích lũy của học phần đó được tính theo số tín chỉ của học phần trong chương trình đào tạo theo học.
+
+2. Học phần được xem xét công nhận, bảo lưu và chuyển đổi tín chỉ khi có khối lượng và kiến thức tương đương với học phần trong chương trình đào tạo theo học.
+
+3. Tổng số tín chỉ được công nhận, bảo lưu và chuyển đổi tín chỉ không quá 50% khối lượng kiến thức toàn khóa của chương trình đào tạo theo học.
+
+4. Thời gian công nhận, bảo lưu các kết quả học tập của các học phần:
+
+a) Các học phần thuộc khối kiến thức giáo dục đại cương: không quá 7 năm đối với chương trình đào tạo đại học và không quá 5 năm đối với chương trình đào tạo cao đẳng tính đến ngày xét;
+```

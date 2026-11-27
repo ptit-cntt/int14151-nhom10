@@ -1,0 +1,33 @@
+```markdown
+b) Sinh viên được cấp tài khoản thư viện điện tử, thẻ thư viện để tra cứu, đọc, mượn và tìm hiểu các tài liệu tham khảo phục vụ cho quá trình học tập.
+
+c) Việc cung cấp học liệu điện tử, môi trường học tập trực tuyến cho sinh viên theo phương thức ĐTTX trực tuyến (theo từng học phần hoặc cả chương trình ĐTTX) do Đơn vị QL ĐTTX phối hợp với các đơn vị phụ trách kỹ thuật, các đối tác, các khoa chuyên môn và đơn vị có liên quan khác (nếu có) thực hiện theo kế hoạch đào tạo đã được Giám đốc Học viện phê duyệt.
+
+**Điều 8. Thời gian và kế hoạch đào tạo**
+
+1. Thời gian đào tạo
+
+Chương trình ĐTTX được tổ chức đào tạo theo khóa học, năm học và học kỳ, với thời gian đào tạo cụ thể:
+
+a) Thời gian tối đa được phép học để hoàn thành chương trình ĐTTX không vượt quá 2 lần thời gian thiết kế của CTĐT đối với hệ đại học chính quy cùng ngành đào tạo;
+
+b) Thời gian tối thiểu được phép học để hoàn thành chương trình ĐTTX tùy thuộc vào trình độ, ngành học mà sinh viên đó đã đạt được trước khi tham gia xét tuyển học tập chương trình ĐTTX tại Học viện;
+
+c) Thời gian đào tạo thực tế của sinh viên có thể rút ngắn tùy theo khả năng của sinh viên và việc miễn giảm, chuyển đổi kết quả học tập của sinh viên đã tích lũy ở các CTĐT cấp văn bằng tương đương khác. Thời gian rút ngắn tối đa do Hội đồng chuyên môn xem xét, quyết định;
+
+d) Đối với sinh viên thuộc diện được hưởng các chính sách ưu tiên theo quy định tại quy chế tuyển sinh đại học hệ chính quy, thời gian tối đa để hoàn thành chương trình ĐTTX được phép kéo dài hơn theo quy định tại điểm a, khoản 1, Điều này;
+
+e) Một năm học có hai học kỳ chính (học kỳ 1, học kỳ 2) và một học kỳ phụ. Mỗi học kỳ chính có 15 tuần thực học và từ 3 đến 4 tuần thi, kiểm tra. Mỗi học kỳ phụ có 5 tuần thực học và 1 tuần thi, kiểm tra;
+
+f) Thời gian giảng dạy và học tập của chương trình ĐTTX được bố trí từ 7h00 đến 20h00 hàng ngày;
+
+g) Tổ chức ĐTTX được thực hiện liên tục theo từng đợt tuyển sinh trên cơ sở năm học, học kỳ đảm bảo theo đúng quy định và theo đúng kế hoạch đào tạo chung đã được phê duyệt.
+
+4. Kế hoạch đào tạo
+
+a) Đầu khóa học, Đơn vị QL ĐTTX lập kế hoạch học tập toàn khóa và kế hoạch học tập trong từng năm học, từng học kỳ.
+
+b) Đầu năm học, Đơn vị QL ĐTTX lập kế hoạch đào tạo năm học với các thông tin theo yêu cầu của Học viện, gửi Phòng Giáo vụ để đưa vào kế hoạch đào tạo chung toàn Học viện trình Giám đốc Học viện phê duyệt.
+
+c) Trước khi bắt đầu học kỳ, Đơn vị QL ĐTTX xây dựng thời khóa biểu của từng học kỳ bao gồm các thông tin: Danh sách các học phần được giảng dạy trong học kỳ và số lớp dự
+```

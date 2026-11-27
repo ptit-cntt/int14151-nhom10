@@ -1,0 +1,54 @@
+name: RAG evaluation (Ragas)
+
+# Đánh giá tự động chất lượng RAG trên testset cố định. Chạy trên self-hosted runner
+# (máy có GPU + Ollama + vector store). Quality gate fail -> workflow đỏ.
+on:
+  schedule:
+    - cron: "0 19 * * *" # 02:00 giờ Việt Nam
+  workflow_dispatch:
+    inputs:
+      llm:
+        description: "Key LLM trong params.yaml (bỏ trống = production)"
+        required: false
+      limit:
+        description: "Số câu hỏi tối đa (bỏ trống = toàn bộ)"
+        required: false
+  push:
+    branches: [main]
+    paths:
+      - "source/configs/prompts/**"
+      - "source/configs/params.yaml"
+      - "source/app/rag/**"
+
+jobs:
+  ragas:
+    runs-on: [self-hosted, docqa]
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+        working-directory: source
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          clean: false
+      - name: Chuẩn bị môi trường (uv cache dùng lại giữa các lần chạy)
+        run: |
+          [ -d .venv ] || uv venv --python 3.12 .venv
+          uv pip install --python .venv -r requirements-eval.txt
+      - name: Index corpus nếu chưa có
+        run: .venv/Scripts/python scripts/ingest.py --if-empty
+      - name: Chạy Ragas + quality gate
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          MLFLOW_TRACKING_URI: http://localhost:5020
+        run: >
+          .venv/Scripts/python scripts/run_ragas.py --gate
+          ${{ inputs.llm && format('--llm {0}', inputs.llm) || '' }}
+          ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ragas-report
+          path: source/reports/ragas/

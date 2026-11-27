@@ -1,0 +1,38 @@
+```markdown
+# Phụ lục XII
+
+## QUY ƯỚC LẬP SỐ VÀO SỔ VĂN BẰNG, CHỨNG CHỈ
+
+(Kèm theo Quyết định số 1997/QĐ-HV ngày 13 tháng 7 năm 2026 của Giám đốc Học viện)
+
+### 1. Yêu cầu chung
+- Đảm bảo chặt chẽ, thuận tiện cho công tác quản lý văn bằng, chứng chỉ của Học viện;
+- Đảm bảo người học, cán bộ quản lý, nhà tuyển dụng lao động dễ hiểu, dễ tra cứu, dễ theo dõi và dễ phân loại từng loại văn bằng chứng chỉ cũng như năm cấp văn bằng chứng chỉ của Học viện;
+- Đảm bảo thuận tiện khi áp dụng phần mềm quản lý văn bằng, chứng chỉ của Học viện.
+
+### 2. Nguyên tắc lập số vào sổ văn bằng, chứng chỉ
+- Số vào sổ cấp văn bằng, chứng chỉ được lập liên tục theo thứ tự số tự nhiên từ nhỏ đến lớn và theo từng năm từ ngày 01/01 đến hết ngày 31/12;
+- Số vào sổ cấp văn bằng, chứng chỉ bảo đảm nhận diện và phân biệt theo trình độ, năm cấp của từng loại văn bằng, chứng chỉ và thứ tự văn bằng, chứng chỉ đã cấp trong năm.
+
+### 3. Cấu trúc số vào sổ cấp văn bằng, chứng chỉ
+Cấu trúc số vào sổ cấp văn bằng, chứng chỉ gồm từ 12 ký tự đến 16 ký tự.
+
+Cụ thể là: P.X1X2X3X4/X5 X6 X7 X8 /X9 X10 _X11
+
+Trong đó:
+- P.: Là ký hiệu số vào sổ cấp văn bằng, chứng chỉ của Học viện
+- X1X2X3X4: Là số thứ tự vào sổ cấp văn bằng, chứng chỉ của văn bằng, chứng chỉ.
+- X5 X6 X7 X8: Là năm cấp văn bằng, chứng chỉ.
+- X9 X10 _X11 ...: Là từ 2 đến 6 chữ cái ký hiệu trình độ của văn bằng, chứng chỉ được cấp cho người học.
+
+### 4. Nội dung
+a. Số thứ tự vào sổ cấp văn bằng, chứng chỉ (X1X2X3X4):
+- Số thứ tự vào sổ cấp văn bằng, chứng chỉ là số tự nhiên từ nhỏ đến lớn và đến hết đơn vị hàng nghìn (từ 0001 đến 9999).
+
+b. Năm cấp văn bằng, chứng chỉ (X5 X6 X7 X8):
+- Năm cấp văn bằng, chứng chỉ là số thứ tự năm mà văn bằng, chứng chỉ được cấp cho người học và đồng nhất với năm lập sổ gốc cấp văn bằng, chứng chỉ đó.
+  Ví dụ: Năm 2026 được ký hiệu là 2026
+
+c. Trình độ văn bằng, chứng chỉ được cấp (X9 X10 _X11):
+- Trình độ của văn bằng, chứng chỉ cấp cho người học được quy ước theo mã như sau:
+```

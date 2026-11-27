@@ -1,0 +1,35 @@
+```markdown
+# Điều 12. Quy định về đăng ký học tập
+
+## a) Đối với các chương trình đào tạo cử nhân: khối lượng tối thiểu không thấp hơn 15 tín chỉ và tối đa không vượt quá 25 tín chỉ;
+
+## b) Đối với các chương trình đào tạo kỹ sư: khối lượng tối thiểu không thấp hơn 16 tín chỉ và tối đa không vượt quá 25 tín chỉ;
+
+## c) Trong mỗi kỳ học phụ, khối lượng tối đa không vượt quá 12 tín chỉ;
+
+## d) Các trường hợp đặc biệt khác phải được sự đồng ý của Giám đốc Học viện.
+
+### 4. Đợt đăng ký học tập
+
+#### a) Mỗi học kỳ chính có hai (02) đợt đăng ký học tập: đợt đăng ký chính và đợt đăng ký điều chỉnh. Trong đợt đăng ký điều chỉnh, sinh viên có thể đăng ký bổ sung hoặc rút bớt một số học phần, nếu điều kiện tổ chức lớp học cho phép và sinh viên không vi phạm giới hạn khối lượng quy định. Sinh viên không đóng học phí cho những học phần đã được chấp nhận bỏ bớt.
+
+#### b) Học kỳ phụ chỉ có một (01) đợt đăng ký học tập.
+
+#### c) Thời gian bắt đầu và kết thúc các đợt đăng ký học tập được thông báo cụ thể trong kế hoạch đào tạo năm học, phụ thuộc theo thời gian bắt đầu học kỳ nhưng không ít hơn 03 tuần trước thời điểm bắt đầu học kỳ đối với đợt đăng ký chính và không nhiều hơn 03 tuần sau thời điểm bắt đầu học kỳ đối với đợt đăng ký điều chỉnh.
+
+#### 5. Sinh viên có trách nhiệm theo dõi kết quả đăng ký học tập của mình và những thông báo điều chỉnh của Học viện. Kết quả đăng ký học của mỗi sinh viên được thông báo trên Phiếu đăng ký học tập và trên tài khoản cá nhân trực tuyến của sinh viên đã được cấp. Trong đó, có các thông tin về học phần, số tín chỉ của mỗi học phần và lịch học.
+
+#### 6. Điều kiện đăng ký học tập: Điều kiện đăng ký từng học phần được quy định cụ thể trong chương trình đào tạo. Ngoài ra, sinh viên phải hoàn thành nghĩa vụ học phí của học kỳ hiện tại mới được đăng ký học tập cho học kỳ tới.
+
+#### 7. Sinh viên phải đăng ký học lại các học phần bắt buộc có điểm tổng kết không đạt yêu cầu ở các học kỳ trước. Đối với các học phần tự chọn không đạt, sinh viên được phép đăng ký học lại học phần đó hoặc chọn học phần khác thay thế trong số các học phần tự chọn quy định trong mỗi chương trình đào tạo.
+
+#### 8. Sinh viên được phép đăng ký học lại các học phần đã đạt để cải thiện điểm trung bình tích lũy. Điểm tổng kết học phần cao nhất trong các lần học là điểm chính thức của học phần.
+
+#### 9. Sinh viên có quyền đăng ký tham dự các học phần nằm ngoài chương trình đào tạo để bổ sung kiến thức theo nguyện vọng cá nhân hoặc để tích lũy tín chỉ cho một chương trình đào tạo thứ hai nếu khối lượng đăng ký chưa vượt quá giới hạn cho phép.
+
+#### 10. Phòng Giáo vụ chịu trách nhiệm xây dựng Quy trình đăng ký học tập để công bố và tổ chức cho sinh viên đăng ký học tập đầu mỗi học kỳ theo Quy chế.
+
+### Điều 13. Đăng ký bổ sung hoặc rút bớt học phần
+
+#### 1. Thời gian đăng ký bổ sung hoặc rút bớt học phần
+```

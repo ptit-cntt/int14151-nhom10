@@ -1,0 +1,26 @@
+```markdown
+# Điều 2
+Mỗi thành phần, học phần của chương trình đào tạo phải quy định mục tiêu, yêu cầu đầu vào và đầu ra, số tín chỉ và nội dung, đặc điểm chuyên môn; đóng góp rõ nét trong thực hiện mục tiêu và chuẩn đầu ra của chương trình đào tạo.
+
+# Điều 3
+Yêu cầu đối với chương trình đào tạo đại học và chương trình đào tạo chuyên sâu đặc thù trình độ bậc 7 (Kỹ sư):
+- a) Giáo dục đại cương bắt buộc bao gồm các môn lý luận chính trị, pháp luật, giáo dục thể chất, giáo dục quốc phòng – an ninh theo quy định hiện hành;
+- b) Đối với các chương trình đào tạo song ngành, ngành chính – ngành phụ, chương trình đào tạo cần được cấu trúc để thể hiện rõ những thành phần chung và những thành phần riêng theo từng ngành;
+- c) Đối với chương trình đào tạo chuyên sâu đặc thù trình độ bậc 7 (Kỹ sư), yêu cầu khối lượng thực tập tối thiểu 8 tín chỉ.
+
+# Điều 4
+Yêu cầu đối với chương trình đào tạo thạc sĩ:
+- a) Định hướng nghiên cứu: khối lượng nghiên cứu khoa học từ 24 đến 30 tín chỉ, bao gồm 12 đến 15 tín chỉ cho luận văn, 12 đến 15 tín chỉ cho các đồ án, dự án, chuyên đề nghiên cứu khác;
+- b) Định hướng ứng dụng: thực tập từ 6 đến 9 tín chỉ; học phần tốt nghiệp từ 6 đến 9 tín chỉ dưới hình thức đề án, đồ án hoặc dự án.
+
+# Điều 5
+Yêu cầu đối với chương trình đào tạo tiến sĩ:
+- a) Tối thiểu 80% nghiên cứu khoa học và luận án tiến sĩ;
+- b) Tối đa 16 tín chỉ các học phần, môn học bắt buộc hoặc tự chọn đối với đầu vào trình độ thạc sĩ;
+- c) Tối thiểu 30 tín chỉ các học phần, môn học bắt buộc hoặc tự chọn đối với đầu vào trình độ đại học.
+
+# Điều 9. Phương pháp giảng dạy và đánh giá kết quả học tập
+1. Phương pháp giảng dạy phải được thiết kế theo cách tiếp cận lấy người học làm trung tâm và chủ thể của quá trình đào tạo, thúc đẩy người học phát huy chủ động và nỗ lực tham gia các hoạt động học tập; định hướng hiệu quả để người học đạt được chuẩn đầu ra của mỗi học phần, mỗi thành phần và của cả chương trình đào tạo.
+- a) Giảng dạy và học tập tích hợp:
+Trong học tập tích hợp, sinh viên được học và rèn luyện các kỹ năng và phẩm chất cá nhân, kỹ năng phối hợp, các kỹ năng cốt lõi ngành (kỹ năng vận dụng kiến thức vào thực tiễn) đồng thời với việc học kiến thức. Học tập tích hợp thể hiện qua việc học từng môn học và tiến hành các hoạt động thực hành, thực tế theo một lộ trình tích hợp đã được thiết kế sẵn. Giảng dạy và học tập tích hợp phải hướng tới chuẩn đầu ra từng môn học, phù hợp với trình độ và năng lực nhận thức của sinh viên được xây dựng trên cơ sở phân loại mục tiêu học tập. Giảng viên hướng dẫn sinh viên tham gia vào các tình huống nghề nghiệp, nghiên cứu tình huống, mô phỏng và đóng vai người giải quyết công việc và các hoạt động khác để đạt chuẩn đầu ra môn học.
+```

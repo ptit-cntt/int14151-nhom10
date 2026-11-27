@@ -1,0 +1,29 @@
+```markdown
+# Điều 7. Chuẩn đầu ra của chương trình đào tạo
+
+1. Chuẩn đầu ra là những nội dung cụ thể hóa mục tiêu của chương trình đào tạo được trình bày thành một danh sách các chuẩn đầu ra đánh giá được; trong đó bao gồm các nội dung và mức độ yêu cầu về kiến thức, kỹ năng, mức độ tự chủ và trách nhiệm, năng lực cần thiết, phẩm chất đạo đức; công việc mà người học có thể đảm nhận sau khi tốt nghiệp và các yêu cầu đặc thù khác đối với từng chương trình và ngành đào tạo. Chuẩn đầu ra cũng chính là những cam kết của Học viện với xã hội về chất lượng đào tạo do Học viện cung cấp, những tiêu chí cụ thể để thiết kế chương trình giảng dạy, thiết kế dạy và học, và đánh giá.
+
+2. Các yêu cầu chung đối với chuẩn đầu ra
+
+a) Phải rõ ràng và thiết thực, thể hiện kết quả học tập mà người tốt nghiệp cần đạt được về hiểu biết chung và năng lực cốt lõi ở trình độ đại học, những yêu cầu riêng của lĩnh vực, ngành đào tạo;
+
+b) Phải đo lường, đánh giá được theo các cấp độ tư duy làm căn cứ thiết kế, thực hiện và cải tiến nội dung và phương pháp giảng dạy; kiểm tra, đánh giá kết quả học tập và cấp văn bằng cho người học;
+
+c) Phải nhất quán với mục tiêu của chương trình đào tạo, thể hiện được đóng góp rõ nét đồng thời phản ánh được những yêu cầu mang tính đại diện cao của nhà tuyển dụng và các bên liên quan khác;
+
+d) Phải bảo đảm tính liên thông với chuẩn đầu vào của trình độ đào tạo cao hơn (nếu có), đồng thời tạo cơ hội liên thông ngang giữa các chương trình cùng trình độ đào tạo, nhất là giữa các chương trình thuộc cùng nhóm ngành hoặc cùng lĩnh vực;
+
+d) Phải được cụ thể hóa một cách đầy đủ và rõ nét trong chuẩn đầu ra của các học phần và thành phần trong chương trình đào tạo, đồng thời được thực hiện một cách có hệ thống qua liên kết giữa các học phần và các thành phần;
+
+e) Phải đảm bảo tính khả thi, phù hợp với khối lượng chương trình để phần lớn người học đã đáp ứng chuẩn đầu vào có khả năng hoàn thành chương trình đào tạo trong thời gian tiêu chuẩn.
+
+3. Các yêu cầu chính của chuẩn đầu ra
+
+a) Kiến thức:
+
+Có kiến thức lý thuyết chuyên sâu trong lĩnh vực đào tạo; nắm vững kỹ thuật và có kiến thức thực tế để giải quyết các công việc phức tạp; tích lũy được kiến thức nền tảng về các nguyên lý cơ bản, các quy luật tự nhiên và xã hội trong lĩnh vực được đào tạo để phát triển kiến thức mới và có thể tiếp tục học tập ở trình độ cao hơn; có kiến thức quản lý, điều hành, kiến thức pháp luật và bảo vệ môi trường liên quan đến lĩnh vực được đào tạo;
+
+b) Kỹ năng:
+
+Có kỹ năng hoàn thành công việc phức tạp đòi hỏi vận dụng kiến thức lý thuyết và thực tiễn của ngành được đào tạo trong những bối cảnh khác nhau; có kỹ năng phân tích, tổng hợp, đánh giá dữ liệu và thông tin, tổng hợp ý kiến tập thể và sử dụng những thành
+```

@@ -1,0 +1,11 @@
+```markdown
+| Chương | Điều | Khoản |
+| --- | --- | --- |
+| 16. | Trọng số tính điểm xét của 01 môn trong 01 tổ hợp xét tuyển là phần đóng góp của môn đó trong tổ hợp xét tuyển. Tổ hợp có 03 môn (không nhân hệ số) thì trọng số tính điểm xét của 01 môn bất kỳ trong tổ hợp xét tuyển là 1/3. |
+| 17. | Dự tuyển là việc một thí sinh tham dự quy trình tuyển sinh vào chương trình đào tạo của một cơ sở đào tạo, thông qua việc đăng ký nguyện vọng xét tuyển trên Hệ thống hỗ trợ tuyển sinh chung và đăng ký dự thi, đăng ký xét tuyển theo quy định của cơ sở đào tạo (nếu có). |
+| 18. | Ngưỡng bảo đảm chất lượng đầu vào (gọi tắt là ngưỡng đầu vào) là yêu cầu tối thiểu về năng lực học tập thể hiện ở kết quả học tập, kết quả thi, đánh giá để thí sinh có khả năng theo học và hoàn thành chương trình đào tạo. |
+| 19. | Điểm ưu tiên là mức điểm thí sinh được hưởng theo khu vực, đối tượng ưu tiên được quy định tại Quy chế tuyển sinh các ngành đào tạo trình độ đại học và ngành Giáo dục Mầm non trình độ cao đẳng hiện hành của Bộ Giáo dục và Đào tạo. |
+| 20. | Điểm cộng do Học viện xây dựng và công bố theo các tiêu chí thành tích phù hợp với đầu vào chương trình đào tạo bao gồm: |
+| 21. | Xét tuyển thẳng là việc thực hiện quy trình xét tuyển hồ sơ thí sinh và công nhận trúng tuyển đối với những đối tượng xét tuyển thẳng theo quy định của Quy chế tuyển sinh các ngành đào tạo trình độ đại học và ngành Giáo dục Mầm non trình độ cao đẳng hiện hành của Bộ Giáo dục và Đào tạo. |
+| 22. | Xét tuyển là quy trình xử lý riêng tại từng cơ sở đào tạo hoặc xử lý chung theo nhóm cơ sở đào tạo để xác định điều kiện trúng tuyển và lập danh sách thí sinh đủ điều kiện trúng tuyển vào một chương trình đào tạo theo các tiêu chí xét tuyển do Học viện xác định căn cứ theo các quy định của Quy chế này. |
+```

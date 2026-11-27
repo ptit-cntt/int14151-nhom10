@@ -1,0 +1,20 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| c) | Thường xuyên theo dõi các thông báo trên hệ thống quản lý đào tạo, đọc kỹ các tài liệu hướng dẫn để thực hiện các công việc học tập theo đúng trình tự và thời hạn; |  |
+| d) | Thực hiện nghiêm túc và đầy đủ các yêu cầu của học phần đã đăng ký; |  |
+| e) | Nộp hồ sơ, lệ phí và học phí đầy đủ và đúng thời gian quy định; |  |
+| f) | Chấp hành đúng và đầy đủ các nội dung trong quy định này, nội quy và quy chế của Học viện và Quy chế ĐTTX của Bộ Giáo dục và Đào tạo; |  |
+| g) | Khi học tập trực tuyến, sinh viên phải tự bảo vệ tài khoản của mình, phải tự chịu trách nhiệm về các thông tin đưa lên hệ thống và phải chịu trách nhiệm về việc để người khác sử dụng tài khoản của mình sai mục đích, không đúng với quy định; |  |
+| h) | Trước khi đăng bài viết lên diễn đàn, phải lưu ý kiểm tra nội dung cho phù hợp với quy định của việc sử dụng hệ thống ĐTTT; nội dung bài viết cần rõ ràng, ngôn từ trong sáng, thể hiện sự tôn trọng và có thái độ đúng mực với giảng viên và sinh viên khác; |  |
+| i) | Có ý thức xây dựng, gìn giữ, bảo vệ và phát huy hình ảnh, uy tín và thương hiệu của Học viện; |  |
+| f) | Tích cực tham gia các hoạt động xã hội, bảo vệ môi trường, phòng chống tệ nạn xã hội và các hoạt động do Học viện tổ chức như: các chương trình giao lưu, hội diễn văn nghệ, phong trào Nghiên cứu khoa học, hội nghị sinh viên tiên tiến, ...; |  |
+| l) | Tôn trọng giảng viên, cán bộ, viên chức và người lao động của Học viện, Đoàn kết giúp đỡ lẫn nhau trong học tập và rèn luyện, thực hiện tốt nếp sống văn minh. Không vi phạm vào các hành vi mà sinh viên không được làm theo quy định của Bộ GD&ĐT, Học viện; |  |
+| m) | Có trách nhiệm khai báo các thông tin cá nhân, cập nhật dữ liệu về bản thân khi có những thay đổi trong quá trình học tập tại Học viện. |  |
+| Điều 35 | Khen thưởng và xử lý vi phạm đối với sinh viên |  |
+| 1. | Khen thưởng: Sinh viên có thành tích xuất sắc trong học tập, nghiên cứu khoa học và công tác của tập thể được Học viện khen thưởng. |  |
+| 2. | Xử lý vi phạm |  |
+| a) | Sinh viên vi phạm quy định của Học viện, quy chế học tập, quy chế thi, kiểm tra bị xử lý kỷ luật theo quy định hiện hành của Bộ GD&ĐT và của Học viện; |  |
+| b) | Trường hợp sinh viên khai man lý lịch, sử dụng văn bằng chứng chỉ bất hợp pháp sẽ bị xóa tên, hủy bỏ kết quả học tập, bị xử lý theo quy định pháp luật và thông báo về cơ quan, địa phương và gia đình; |  |
+| c) | Nghiêm cấm sử dụng hệ thống ĐTTT làm nơi thảo luận, truyền bá các thông tin không lành mạnh, phản động, khiêu dâm, chống lại đường lối, chính sách của Đảng và Nhà nước Việt Nam, vi phạm thuần phong, mỹ tục của dân tộc Việt Nam, các thông tin đưa lên với mục đích kiện cáo, bôi nhọ, gây dư luận... Các vi phạm, tùy theo mức độ, sẽ bị quản trị hệ thống nhắc nhở, tước quyền đăng bài, cảnh cáo trên toàn hệ thống, tước quyền truy cập hệ thống và xử lý kỷ luật theo quy định của Pháp luật. |  |
+```

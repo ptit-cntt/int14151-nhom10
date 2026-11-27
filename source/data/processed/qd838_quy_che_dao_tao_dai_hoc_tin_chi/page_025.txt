@@ -1,0 +1,35 @@
+```markdown
+b) Tổ chức cho sinh viên tìm hiểu những vấn đề căn bản của chương trình đào tạo (mục tiêu, cấu trúc của chương trình đào tạo và hướng dẫn thực hiện chương trình đào tạo) để sinh viên xây dựng chiến lược học tập của bản thân trong toàn khóa học;
+
+c) Hướng dẫn sinh viên hiểu Quy chế, Quy định đào tạo của Bộ Giáo dục & Đào tạo và của Học viện để sinh viên nắm rõ trách nhiệm, quyền lợi của mình;
+
+d) Tư vấn cho sinh viên đăng ký môn học, lập kế hoạch học tập trong từng học kỳ;
+
+e) Hướng dẫn sinh viên về các nguồn học liệu và phương pháp tiếp cận học liệu;
+
+f) Tư vấn cho sinh viên phương pháp học tập, phương pháp tự học và kỹ năng nghiên cứu khoa học;
+
+g) Tư vấn, trợ giúp sinh viên trong định hướng nghề nghiệp; trong việc lựa chọn nơi thực tập, lựa chọn đề tài khóa luận, tiểu luận, đề tài nghiên cứu khoa học phù hợp với năng lực, nguyện vọng và định hướng nghề nghiệp;
+
+h) Hàng tháng tổ chức gặp mặt sinh viên và nộp báo cáo tình hình sinh viên được giao nhiệm vụ quản lý cho phòng CT&CTSV. Cuối mỗi học kỳ, báo cáo tình hình sinh viên và đề xuất các giải pháp đối mới những vấn đề liên quan đến công tác tư vấn, hỗ trợ sinh viên;
+
+k) Chịu trách nhiệm bảo mật thông tin về kết quả học tập của sinh viên theo quy định.
+
+5. Chức năng, nhiệm vụ và quyền hạn của Cố vấn học tập được thực hiện theo Quy định về công tác cố vấn học tập ban hành kèm theo Quyết định số 1235/QĐ-HV ngày 31/12/2015 của Giám đốc Học viện.
+
+**Chương V**
+
+**ĐÁNH GIÁ KẾT QUẢ VÀ THI KẾT THÚC HỌC PHẦN**
+
+**Điều 23. Tiêu chí đánh giá kết quả học tập**
+
+Kết quả học tập của sinh viên được đánh giá sau từng học kỳ, từng năm học, khóa học dựa trên kết quả các học phần nằm trong yêu cầu của chương trình đào tạo mà sinh viên đã học và có điểm theo các tiêu chí sau:
+
+1. Số tín chỉ của các học phần mà sinh viên đăng ký học ở mỗi học kỳ (gọi tắt là số tín chỉ đăng ký). Số tín chỉ đăng ký bao gồm cả các học phần học lại, học cải thiện điểm, học lớp riêng, học ghép.
+
+2. Số tín chỉ tích lũy là tổng số tín chỉ của những học phần đã được đánh giá loại đạt tín từ đầu khóa học đến thời điểm đánh giá, tính cả các học phần được miễn học, được công nhận tín chỉ.
+
+3. Điểm trung bình chung học kỳ, năm học là điểm trung bình có trọng số của các học phần mà sinh viên đã đăng ký học trong học kỳ, năm học đó, với trọng số là số tín chỉ tương ứng của từng học phần.
+
+4. Điểm trung bình chung tích lũy là điểm trung bình của các học phần mà sinh viên đã tích lũy được tính từ đầu khóa học đến thời điểm đánh giá.
+```

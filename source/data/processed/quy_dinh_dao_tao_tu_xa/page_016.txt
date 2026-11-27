@@ -1,0 +1,21 @@
+```markdown
+# Điều 31. Quy trình Tổ chức đào tạo trực tuyến
+
+Quy trình tổ chức đào tạo trực tuyến gồm các nội dung cụ thể như sau:
+
+1. Nhập học và khai giảng
+   a) Đơn vị QL ĐTTX gửi thông báo nhập học cho sinh viên trúng tuyển, tổ chức nhập học, thông báo cho sinh viên kế hoạch khai giảng, kế hoạch học tập theo quy định.
+   b) Cung cấp thông tin và hướng dẫn sinh viên tham gia học tập
+      - Đầu mỗi khóa học, Đơn vị QLTX tổ chức tập trung sinh viên tại Học viện hoặc Trạm ĐTTX để cung cấp cho sinh viên các thông tin về quy chế đào tạo, CTĐT, làm thẻ sinh viên, tư vấn sử dụng các dịch vụ hỗ trợ đào tạo cho sinh viên;
+      - Trong tuần học đầu tiên của khóa học, Đơn vị QLTX tổ chức cho sinh viên tham gia học kỹ năng học tập qua mạng, nhằm cung cấp cho sinh viên kiến thức và kỹ năng cần thiết khi tham gia học tập theo phương thức ĐTTT.
+
+2. Chuẩn bị điều kiện đào tạo trực tuyến
+   a) Trước mỗi kỳ học, đơn vị QL ĐTTX cung cấp cho sinh viên môi trường học trực tuyến bao gồm: Lớp học trực tuyến trên hệ thống quản lý học tập; tạo lập diễn đàn và các môi trường trao đổi thông tin giữa sinh viên với giảng viên và các thành viên khác; các hình thức hỗ trợ kỹ thuật qua thư điện tử, trao đổi trực tuyến, tổng đài tư vấn, cố vấn học tập; cung cấp học liệu điện tử, bài giảng điện tử của kỳ học lên hệ thống đào tạo trực tuyến và tài khoản cho sinh viên tham gia học tập đối với các học phần được tổ chức trong học kỳ; nhập ngân hàng câu hỏi để tổ chức kiểm tra thường xuyên và định kỳ;
+   b) Căn cứ kế hoạch đào tạo, Đơn vị QL ĐTTX phối hợp với các Khoa phân công giảng viên cho từng kỳ học, quản lý và theo dõi tình hình giảng viên, nắm bắt các thông tin phản hồi trên hệ thống ĐTTT từ sinh viên để có phương án điều chỉnh phù hợp với tình hình thực tế của quá trình đào tạo;
+   c) Tổ chức giảng dạy, học tập trên hệ thống ĐTTT;
+   d) Sinh viên chuẩn bị máy tính kết nối internet, trình duyệt internet, tai nghe (hoặc loa) để học tập trên bài giảng đa phương tiện yêu cầu;
+   e) Việc tương tác giữa sinh viên với giảng viên chủ yếu thông qua các hình thức: Trao đổi thảo luận qua lớp học ảo (Virtual Classroom) và nội dung buổi trao đổi có thể được ghi lại, đăng tải trên lớp học, trên diễn đàn môn học (forum), qua e-mail, lớp học trực tiếp.
+
+3. Hướng dẫn học tập môn học
+   a) Hướng dẫn học tập được thực hiện theo hình thức lớp học trực tuyến hoặc trực tiếp và được thực hiện vào các tiết học đầu mỗi học phần. Thời gian cho hoạt động này được quy định trong đề cương chi tiết học phần;
+```

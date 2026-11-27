@@ -1,0 +1,37 @@
+```markdown
+# Phụ lục III
+## MẪU PHỤ LỤC VĂN BẰNG
+(Kèm theo Quyết định số 1997/QĐ-HV ngày 13 tháng 7 năm 2026 của Giám đốc Học viện)
+
+**BỘ KHOA HỌC VÀ CÔNG NGHỆ**
+**HỌC VIỆN CÔNG NGHỆ**
+**BƯU CHÍNH VIỄN THÔNG**
+
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM**
+**Độc lập - Tự do - Hạnh phúc**
+
+# PHỤ LỤC VĂN BẰNG
+
+| Họ và tên: | Giới tính: |
+| --- | --- |
+| Ngày sinh: | Nơi sinh: |
+| Trình độ đào tạo: | Dân tộc: |
+| Hình thức đào tạo: | Mã số học viên/sinh viên: |
+| Ngành đào tạo: | Ngày nhập học: |
+| Chương trình đào tạo: | Thời gian đào tạo: |
+| Chuyên ngành đào tạo: | Ngôn ngữ đào tạo: |
+| Khóa đào tạo: | Số hiệu văn bằng: |
+|  | Số vào sổ gốc cấp bằng: |
+
+**Quyết định công nhận và cấp bằng tốt nghiệp số .../QĐ-HV ngày ... tháng ... năm 20... của Giám đốc Học viện Công nghệ Bưu chính Viễn thông.**
+
+**Hà Nội, ngày ... tháng ... năm 20 ...**
+
+**TL. GIÁM ĐỐC**
+**TRƯỞNG PHÒNG ĐÀO TẠO**
+
+**Học viện Công nghệ Bưu chính Viễn thông**
+**122 Hoàng Quốc Việt, Phường Nghĩa Đô, Thành phố Hà Nội**
+**Website: https://ptit.edu.vn**
+**Trang tra cứu thông tin văn bằng: https://tracuuvanbang.ptit.edu.vn**
+```

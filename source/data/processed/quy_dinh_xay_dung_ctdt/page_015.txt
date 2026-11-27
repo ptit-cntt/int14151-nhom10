@@ -1,0 +1,19 @@
+```markdown
+| Chương | Điều | Khoản | Văn bản |
+|---|---|---|---|
+| 1 | 2 | a) | Chuyên gia phát triển chương trình đào tạo và bảo đảm chất lượng giáo dục đại học; |
+| 1 | 2 | b) | Đại diện giới tuyển dụng lao động trong lĩnh vực chuyên môn liên quan, có am hiểu về yêu cầu năng lực nghề nghiệp và các vị trí việc làm trong lĩnh vực của ngành đào tạo. |
+| 1 | 2 | c) | Hội đồng xây dựng chương trình có thể thành lập Tổ giúp việc cho Hội đồng nếu thấy cần thiết. |
+| 1 | 3 | a) | Đáp ứng các yêu cầu theo chuẩn chương trình đào tạo các trình độ của giáo dục đại học theo quy định tại Chương II của Quy định này, chuẩn chương trình của các ngành, khối ngành (nếu có) và Khung trình độ quốc gia Việt Nam; |
+| 1 | 3 | b) | Thể hiện rõ khả năng góp phần đáp ứng nhu cầu nhân lực theo kế hoạch, chiến lược phát triển kinh tế - xã hội của ngành, địa phương, quốc gia và nhu cầu của thị trường lao động; |
+| 1 | 3 | c) | Phản ánh yêu cầu của các bên liên quan, trong đó có đại diện giảng viên tại các đơn vị chuyên môn, đại diện các đơn vị sử dụng lao động và hiệp hội nghề nghiệp, các chuyên gia trong lĩnh vực chuyên môn, người đã tốt nghiệp chương trình đào tạo đang làm việc đúng chuyên môn; |
+| 1 | 3 | d) | Được tham khảo, đối sánh với chương trình đào tạo cùng trình độ, cùng ngành đã được kiểm định của các cơ sở đào tạo có uy tín ở trong nước và nước ngoài; |
+| 1 | 3 | e) | Được thiết kế dựa trên chuẩn đầu ra của chương trình đào tạo; phải tích hợp giảng dạy kỹ năng với kiến thức; phải có ma trận các môn học hoặc học phần với chuẩn đầu ra, bảo đảm chuẩn đầu ra của chương trình đào tạo được phân bổ và truyền tải đầy đủ thành chuẩn đầu ra của các môn học hoặc học phần; |
+| 1 | 3 | f) | Các hoạt động dạy và học, kiểm tra đánh giá phải được lập kế hoạch và thiết kế dựa vào chuẩn đầu ra của môn học hoặc học phần, bảo đảm cung cấp những hoạt động giảng dạy thúc đẩy việc học tập đáp ứng chuẩn đầu ra; |
+| 1 | 3 | g) | Có quy định, định hướng thực hiện chương trình đào tạo, bảo đảm chất lượng đào tạo; |
+| 1 | 3 | h) | Được Hội đồng khoa học và đào tạo của Học viện có ý kiến thông qua trước khi ban hành. |
+| 1 | Điều 11 | a) | Các bước xây dựng chuẩn đầu ra (CĐR) |
+| 1 | Điều 11 | b) | Bước 1. Giám đốc Học viện quyết định thành lập Hội đồng xây dựng chương trình đào tạo theo yêu cầu và quy định tại khoản 1, khoản 2 Điều 10 của Quy định này. |
+| 1 | Điều 11 | c) | Bước 2. Hội đồng xây dựng CTĐT thảo luận và thống nhất về mục tiêu, nội dung, cấu trúc, kế hoạch thời gian, cách thức triển khai, các nguồn lực và kế hoạch công việc cụ thể. |
+| 1 | Điều 11 | d) | Bước 3. Hội đồng xây dựng CTĐT nghiên cứu các chương trình đào tạo hiện hành của ngành (trong nước và nước ngoài), đề xuất các ý kiến tham khảo chuyên gia, đề |
+```

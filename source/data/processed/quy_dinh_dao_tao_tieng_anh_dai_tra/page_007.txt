@@ -1,0 +1,8 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 2. | Đối với khóa tuyển sinh đào tạo năm 2019, Phòng Đào tạo, Phòng Giáo vụ và Bộ môn Ngoại ngữ nghiên cứu, đề xuất điều chỉnh chương trình đào tạo và chuẩn đầu ra tiếng Anh cho phù hợp, trình Giám đốc Học viện phê duyệt trong năm 2020. |
+| 3. | Phòng Tài chính kế toán chủ trì phối hợp với các đơn vị liên quan nghiên cứu, đề xuất mức thu chi cho dịch vụ tổ chức đào tạo học phần tiếng Anh bổ trợ trên cơ sở nguyên tắc cân đối thu chi và trình Giám đốc Học viện ban hành. |
+| 4. | Cơ sở Học viện tại Thành phố Hồ Chí Minh nghiên cứu, đề xuất thời điểm áp dụng chương trình đào tạo và chuẩn đầu ra tiếng Anh TOEIC quốc tế đối với sinh viên đại học chính quy hệ đại trà tại Học viện cơ sở và báo cáo Giám đốc Học viện phê duyệt. |
+| 5. | Trong quá trình tổ chức triển khai, nếu phát sinh khó khăn, vướng mắc thì các đơn vị phản ánh bằng văn bản về phòng Đào tạo để tổng hợp trình Giám đốc Học viện. |
+```

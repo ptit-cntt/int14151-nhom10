@@ -1,0 +1,31 @@
+```markdown
+# I. Đối với bằng
+
+1. Chức danh của người ký bằng.
+2. Họ, chữ đệm, tên của người ký bằng.
+3. Số hiệu bằng.
+4. Số vào sổ gốc cấp bằng.
+5. Tình trạng văn bằng (đã được cấp lại, chỉnh sửa, thu hồi, hủy bỏ... nếu có).
+6. Ghi chú (dùng để ghi chú thêm, ví dụ "chương trình chất lượng cao", các thông tin khác).
+
+# II. Đối với chứng chỉ
+
+1. Tên chứng chỉ.
+2. Tên cơ quan cấp chứng chỉ.
+3. Họ, chữ đệm, tên của người được cấp chứng chỉ.
+4. Số định danh cá nhân người được cấp chứng chỉ.
+5. Ngày, tháng, năm sinh người được cấp chứng chỉ.
+6. Nơi sinh người được cấp chứng chỉ (đối với chứng chỉ có ghi nơi sinh).
+7. Giới tính người được cấp chứng chỉ ("Nam" hoặc "Nữ").
+8. Dân tộc của người được cấp chứng chỉ.
+9. Tên chương trình đào tạo, thời gian đào tạo/ bồi dưỡng (nếu có).
+10. Hội đồng thi (người được cấp chứng chỉ dự thi).
+11. Địa danh tỉnh, thành phố nơi cơ quan cấp chứng chỉ đặt trụ sở chính.
+12. Kết quả thi các môn / phần / kỹ năng (nếu có).
+13. Ngày, tháng, năm cấp chứng chỉ.
+14. Chức danh người ký chứng chỉ.
+15. Họ, chữ đệm, tên người ký chứng chỉ.
+16. Số hiệu chứng chỉ.
+17. Số vào sổ gốc cấp chứng chỉ.
+18. Tình trạng chứng chỉ (đã được cấp lại, chỉnh sửa, thu hồi, hủy bỏ... nếu có).
+```

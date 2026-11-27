@@ -1,0 +1,36 @@
+Điều 19. Điểm trung bình chung học kỳ và điểm trung bình chung tích lũy
+
+1. Điểm trung bình chung học kỳ (ĐTBCHK) và điểm trung bình chung tích lũy (ĐTBCTL) được tính theo công thức sau (làm tròn đến hai chữ số thập phân):
+
+\[ A = \frac{\sum_{i=1}^{N} a_i \cdot n_i}{\sum_{i=1}^{N} n_i} \]
+
+Trong đó:
+- \( A \) là điểm trung bình chung học kỳ hoặc trung bình chung tích lũy;
+- \( a_i \) là điểm học phần của học phần thứ \( i \);
+- \( n_i \) là số tín chỉ của học phần thứ \( i \);
+- \( N \) là tổng số học phần.
+
+2. Điểm trung bình chung học kỳ (ĐTBCHK) được tính sau từng học kỳ chính, được tính là điểm trung bình có trọng số của các học phần nằm trong chương trình đào tạo mà sinh viên đã đăng ký học kỳ đó (không tính điểm M và điểm R). Trọng số là số tín chỉ tương ứng của từng học phần trong chương trình đào tạo.
+
+3. Điểm trung bình chung tích lũy (ĐTBCTL)
+
+a) Điểm TBCTL được tính sau từng học kỳ, từng năm học hoặc cả khóa học và được tính theo điểm học phần của các học phần đạt từ điểm D trở lên mà sinh viên đã đăng ký học (kể cả điểm M và R);
+
+b) Điểm TBCTL được tính dựa trên điểm học phần ở lần học cuối cùng của tất cả các học phần nằm trong chương trình đào tạo đã được tích lũy tính từ đầu khóa học cho đến thời điểm được xem xét.
+
+4. Kết quả học tập của học kỳ phụ (nếu có) được tính vào ĐTBCTL nhưng không được sử dụng để xét các hình thức khen thưởng.
+
+5. Không tính kết quả các học phần Giáo dục thể chất, Giáo dục quốc phòng vào ĐTBCTL hoặc ĐTBCHK. Việc đánh giá kết quả và điều kiện cấp chứng chỉ đối với các môn học này theo quy định của Bộ GD&ĐT.
+
+6. Việc xét học bổng, khen thưởng được dựa trên ĐTBCHK (không tính điểm M và điểm R).
+
+7. ĐTBCTL dùng để phân loại và xếp hạng học lực cho sinh viên, xét tốt nghiệp, xét buộc thôi học, xét học cùng một lúc học hai chương trình đào tạo.
+
+Điều 20. Xếp hạng học lực cho sinh viên
+
+1. Thang điểm 4 là thang điểm chính thức được sử dụng để tính ĐTBCTL và để đánh giá xếp hạng học lực của sinh viên và được quy đổi từ thang điểm chữ, được làm tròn đến một (01) chữ số thập phân. Bảng quy đổi điểm chữ thành thang điểm 4 như sau:
+
+| Điểm chữ | Thang điểm 4 | Điểm chữ | Thang điểm 4 |
+| --- | --- | --- | --- |
+| A⁺ | Tương ứng với 4,0 | C | Tương ứng với 2,0 |
+| A | Tương ứng với 3,7 | D⁺ | Tương ứng với 1,5 |

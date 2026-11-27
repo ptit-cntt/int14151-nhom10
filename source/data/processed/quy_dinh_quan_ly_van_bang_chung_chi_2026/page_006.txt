@@ -1,0 +1,35 @@
+```markdown
+Chương II
+
+NỘI DUNG, NGÔN NGỮ GHI TRÊN VĂN BẰNG, CHỨNG CHỈ
+
+Điều 6. Nội dung ghi trên văn bằng
+
+1. Quốc ngữ, tiêu đề:
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+
+2. Tên văn bằng theo từng trình độ đào tạo (Bằng Cử nhân, Bằng Kỹ sư, Bằng Thạc sĩ, Bằng Tiến sĩ).
+
+3. Ngành đào tạo, Chương trình đào tạo
+
+4. Tên của cơ sở giáo dục đại học cấp văn bằng (HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG).
+
+5. Họ, chữ đệm, tên của người được cấp văn bằng.
+
+6. Ngày tháng năm sinh của người được cấp văn bằng.
+
+7. Hạng tốt nghiệp.
+
+8. Địa danh, ngày tháng năm cấp bằng.
+
+9. Chức danh, chữ ký, họ, chữ đệm, tên của người có thẩm quyền cấp văn bằng và đóng dấu theo quy định.
+
+10. Số hiệu, số vào sổ gốc cấp văn bằng.
+
+Điều 7. Nội dung ghi trên phụ lục văn bằng
+
+1. Thông tin về người được cấp văn bằng: họ, chữ đệm, tên; ngày, tháng, năm sinh.
+
+2. Thông tin về văn bằng: tên cơ sở giáo dục đại học cấp văn bằng, ngành đào tạo, chương trình đào tạo, chuyên ngành đào tạo, ngày nhập học, ngôn ngữ đào tạo, thời gian đào tạo, trình độ đào tạo theo Khung trình độ quốc gia Việt Nam, hình thức đào tạo.
+```

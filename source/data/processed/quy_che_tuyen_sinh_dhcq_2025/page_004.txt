@@ -1,0 +1,18 @@
+```markdown
+| Chương | Điều | Khoản |
+| --- | --- | --- |
+| 5. | Ngưỡng đầu vào (hay ngưỡng bảo đảm chất lượng đầu vào) là yêu cầu tối thiểu về năng lực học tập thể hiện ở kết quả học tập, kết quả thi, đánh giá để thí sinh có khả năng theo học và hoàn thành chương trình đào tạo. |
+| 6. | Xét tuyển thẳng là việc công nhận trúng tuyển đối với những đối tượng theo quy định của Quy chế tuyển sinh của Bộ Giáo dục và Đào tạo (gọi tắt là Bộ GD&ĐT) và đã đáp ứng yêu cầu về điều kiện dự tuyển nhưng không cần xét tới ngưỡng đầu vào. |
+| 7. | Tiêu chí đánh giá là những yếu tố được dùng trong kỳ thi, kiểm tra, đánh giá năng lực của thí sinh nhằm phân loại thí sinh theo mức độ đáp ứng yêu cầu đầu vào của chương trình đào tạo. |
+| 8. | Tiêu chí xét tuyển là những yếu tố được dùng để xác định điều kiện trúng tuyển của thí sinh, chủ yếu dựa trên thành tích học tập hoặc kết quả thi, đánh giá thí sinh; thông thường được quy thành điểm số để xét tuyển (điểm xét) trong đó có tính cả các điểm ưu tiên. |
+| 9. | Điểm trúng tuyển (của một nhóm ngành, một ngành, một chương trình đào tạo) là ngưỡng điểm mà những thí sinh (đã đăng ký nguyện vọng vào ngành, chương trình đào tạo đó) có điểm xét bằng hoặc cao hơn sẽ đủ điều kiện trúng tuyển. |
+| 10. | Điểm ưu tiên là số điểm chênh lệch giữa mức điểm trúng tuyển áp dụng cho nhóm thí sinh được ưu tiên so với mức điểm trúng tuyển bình thường; hay cũng chính là số điểm mà nhóm thí sinh được cộng vào điểm xét để áp dụng mức điểm trúng tuyển bình thường. |
+| 11. | Kỳ thi tuyển sinh là kỳ thi được tổ chức gắn với quy trình xét tuyển, lấy kết quả thi làm căn cứ duy nhất hoặc căn cứ chủ yếu phục vụ xét tuyển. |
+| 12. | Kỳ thi độc lập là kỳ thi được tổ chức độc lập với quy trình xét tuyển, lấy kết quả thi làm căn cứ ở các mức độ khác nhau phục vụ xét tuyển. |
+| 13. | Kỳ thi bổ trợ là kỳ thi được tổ chức bổ sung cho phương thức xét tuyển (như thi năng khiếu, thi tài năng, phỏng vấn) để lấy kết quả làm một căn cứ, một tiêu chí phục vụ xét tuyển. |
+| 14. | Thi trực tiếp là hình thức tổ chức thi có người coi thi trực tiếp; thí sinh làm bài trên giấy hoặc trên máy tính, thiết bị nối mạng hoặc trả lời phỏng vấn trước hội đồng. |
+| 15. | Thi trực tuyến là hình thức tổ chức thi có người coi thi trực tuyến và giám sát bằng công nghệ; thí sinh làm bài trên máy tính, thiết bị nối mạng hoặc trả lời phỏng vấn qua mạng. |
+| 16. | Hệ thống hỗ trợ tuyển sinh chung của Bộ GD&ĐT là hệ thống phần mềm hỗ trợ đăng ký nguyện vọng xét tuyển, trao đổi dữ liệu, xử lý nguyện vọng và quản lý dữ liệu trúng tuyển, nhập học của các cơ sở đào tạo. |
+| 17. | Hệ thống tuyển sinh trực tuyến của Học viện là hệ thống phần mềm hỗ trợ đăng ký nguyện vọng xét tuyển, trao đổi dữ liệu, xử lý nguyện vọng và quản lý dữ liệu trúng tuyển, nhập học theo các phương thức xét tuyển riêng của Học viện. |
+| 18. | Cổng thông tin tuyển sinh (của Bộ GD&ĐT) là giao diện web của hệ thống hỗ trợ tuyển sinh chung của Bộ GD&ĐT. |
+```

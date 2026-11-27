@@ -1,0 +1,33 @@
+```markdown
+b) Các học phần thuộc khối kiến thức giáo dục chuyên nghiệp: không quá 5 năm đối với chương trình đào tạo đại học và không quá 3 năm đối với chương trình đào tạo cao đẳng tính đến ngày xét.
+
+5. Hội đồng chuyên môn xem xét công nhận, bảo lưu kết quả học tập và chuyển đổi tín chỉ trên cơ sở đối sánh chuẩn đầu ra, nội dung và khối lượng học tập, cách thức đánh giá học phần và các điều kiện đảm bảo chất lượng thực hiện chương trình đào tạo theo các cấp độ:
+
+a) Công nhận, bảo lưu và chuyển đổi tín chỉ từng học phần;
+
+b) Công nhận, bảo lưu và chuyển đổi tín chỉ từng nhóm học phần;
+
+c) Công nhận, bảo lưu và chuyển đổi tín chỉ theo cả chương trình đào tạo.
+
+6. Sinh viên đã có quyết định xóa tên do bỏ học, nghỉ học hoặc bị buộc thôi học không được xét bảo lưu và miễn học phần trừ các học phần đã được cấp các chứng chỉ riêng (Giáo dục quốc phòng, Giáo dục thể chất).
+
+7. Đối với các môn tiếng Anh, Giáo dục thể chất và Giáo dục quốc phòng, căn cứ vào quy định hiện hành của Bộ Giáo dục và Đào tạo và của Học viện, phòng Giáo vụ lập danh sách các sinh viên đủ điều kiện để trình Giám đốc Học viện xem xét phê duyệt.
+
+Điều 27. Điểm trung bình chung học kỳ và điểm trung bình chung tích lũy
+
+1. Điểm trung bình chung học kỳ (ĐTBCHK) và điểm trung bình chung tích lũy (ĐTBCTL) được tính theo công thức sau (làm tròn đến hai chữ số thập phân):
+
+\[ A = \frac{\sum_{i=1}^{N} a_i \cdot n_i}{\sum_{i=1}^{N} n_i} \]
+
+Trong đó:
+- \( A \) là điểm trung bình chung học kỳ hoặc trung bình chung tích lũy;
+- \( a_i \) là điểm học phần của học phần thứ \( i \);
+- \( n_i \) là số tín chỉ của học phần thứ \( i \);
+- \( N \) là tổng số học phần.
+
+2. Điểm trung bình chung học kỳ (ĐTBCHK) được tính sau từng học kỳ chính, được tính là điểm trung bình có trọng số của các học phần nằm trong chương trình đào tạo mà sinh viên đã đăng ký học kỳ đó (không tính điểm M và điểm R). Trọng số là số tín chỉ tương ứng của từng học phần trong chương trình đào tạo.
+
+3. Điểm trung bình chung tích lũy (ĐTBCTL)
+a) Điểm TBCTL được tính sau từng học kỳ, từng năm học hoặc cả khóa học và được tính theo điểm học phần của các học phần đạt từ điểm D trở lên mà sinh viên đã đăng ký học (kể cả điểm M và R);
+b) Điểm TBCTL được tính dựa trên điểm học phần ở lần học cuối cùng của tất cả các học phần nằm trong chương trình đào tạo đã được tích lũy tính từ đầu khóa học cho đến thời điểm được xem xét.
+```

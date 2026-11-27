@@ -1,0 +1,43 @@
+```markdown
+| Chương I | 1 |
+| --- | --- |
+| NHỮNG QUY ĐỊNH CHUNG | 1 |
+| Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng | 1 |
+ | Điều 2. Mục tiêu đào tạo | 1 |
+ | Điều 3. Học chế tín chỉ | 1 |
+ | Điều 4. Học phần và tín chỉ | 2 |
+| Chương II | 4 |
+| CHƯƠNG TRÌNH ĐÀO TẠO | 4 |
+ | Điều 5. Ngành đào tạo | 4 |
+ | Điều 6. Chương trình đào tạo | 4 |
+ | Điều 7. Chuẩn đầu ra của chương trình đào tạo | 6 |
+| Chương III | 7 |
+| TỔ CHỨC ĐÀO TẠO | 7 |
+ | Điều 8. Thời gian và kế hoạch đào tạo | 7 |
+ | Điều 9. Đăng ký nhập học | 9 |
+ | Điều 10. Tổ chức lớp học | 9 |
+ | Điều 11. Lập và thông báo kế hoạch đào tạo | 11 |
+ | Điều 12. Đăng ký học tập | 11 |
+ | Điều 13. Đăng ký bổ sung hoặc rút bỏ học phần | 12 |
+ | Điều 14. Học lại và học cải thiện điểm | 13 |
+ | Điều 15. Nghỉ học tạm thời | 14 |
+ | Điều 16. Chuyển trường, chuyển cơ sở đào tạo, chuyển hình thức đào tạo | 15 |
+ | Điều 17. Học cùng lúc hai chương trình | 16 |
+ | Điều 18. Đánh giá lớp học phần | 17 |
+| Chương IV | 17 |
+| GIẢNG VIÊN, CÓ VẤN HỌC TẬP VÀ SINH VIÊN | 17 |
+ | Điều 19. Trách nhiệm và quyền hạn của giảng viên | 17 |
+ | Điều 20. Nghĩa vụ của sinh viên | 18 |
+ | Điều 21. Quyền lợi của sinh viên | 19 |
+ | Điều 22. Cố vấn học tập | 20 |
+| Chương V | 21 |
+| ĐÁNH GIÁ KẾT QUẢ VÀ THI KẾT THỨC HỌC PHẦN | 21 |
+ | Điều 23. Tiêu chí đánh giá kết quả học tập | 21 |
+ | Điều 24. Đánh giá kết quả học phần | 22 |
+ | Điều 25. Thang điểm đánh giá | 22 |
+ | Điều 26. Công nhận, bảo lưu kết quả học tập và chuyển đổi tín chỉ | 24 |
+ | Điều 27. Điểm trung bình chung học kỳ và điểm trung bình chung tích lũy | 25 |
+ | Điều 28. Xếp hạng học lực cho sinh viên | 26 |
+ | Điều 29. Tổ chức kỳ thi kết thúc học phần | 26 |
+ | Điều 30. Khiếu nại điểm và sửa điểm | 27 |
+```

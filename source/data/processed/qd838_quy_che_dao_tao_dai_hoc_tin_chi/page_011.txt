@@ -1,0 +1,25 @@
+```markdown
+**Chương III**
+
+**TỔ CHỨC ĐÀO TẠO**
+
+**Điều 8. Thời gian và kế hoạch đào tạo**
+
+1. **Thời gian của khóa học**
+
+   a) Thời gian của khóa đào tạo đại học chính quy là 8 học kỳ chính đối với đào tạo cử nhân và 9 học kỳ chính đối với đào tạo kỹ sư. Thời gian tối đa để sinh viên hoàn thành khóa học không vượt quá 02 lần thời gian theo kế hoạch học tập chuẩn toàn khóa;
+
+   b) Thời gian theo kế hoạch học tập chuẩn toàn khóa học đối với hình thức đào tạo vừa làm vừa học dài hơn tối thiểu 20% so với đào tạo chính quy của cùng chương trình đào tạo;
+
+   c) Thời gian của khóa học đào tạo liên thông được xác định trên cơ sở thời gian theo kế hoạch học tập chuẩn toàn khóa giảm tương ứng với khối kiến thức được miễn trừ. Thời gian tối đa để sinh viên hoàn thành khóa học không vượt quá 02 lần thời gian đào tạo của khóa học đã được xác định.
+
+2. **Khóa học**
+
+   a) Khóa học là thời gian chuẩn thiết kế để đa số sinh viên sẽ hoàn thành tích lũy đủ chương trình giáo dục của một ngành nhất định.
+
+   b) Tùy theo khả năng và năng lực học tập, sinh viên được rút ngắn hoặc kéo dài thời gian học tập của cá nhân so với thời gian đào tạo thiết kế chuẩn;
+
+3. **Năm đào tạo**
+
+   Sau mỗi học kỳ, sinh viên được xếp trình độ năm học căn cứ vào số tín chỉ tích lũy được từ đầu khóa, gọi tắt là N (không gồm các môn học giáo dục thể chất, giáo dục quốc
+```

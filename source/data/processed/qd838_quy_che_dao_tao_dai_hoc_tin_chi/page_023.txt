@@ -1,0 +1,19 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 4. | Thực hiện đầy đủ và nghiêm túc tất cả các yêu cầu của học phần đã đăng ký học; | |
+| 5. | Theo dõi kết quả kiểm tra, đánh giá, thi kết thúc học phần; tính điểm của từng học phần và tự đánh giá kết quả học tập theo quy định; bảo mật các thông tin, tài khoản cá nhân đã được cung cấp; | |
+| 6. | Hoàn thành nghĩa vụ học phí và các khoản nộp khác theo quy định; | |
+| 7. | Có ý thức xây dựng, gìn giữ, bảo vệ và phát huy hình ảnh, uy tín và thương hiệu của Học viện Công nghệ Bưu chính Viễn thông; | |
+| 8. | Tham gia hoạt động xã hội, bảo vệ môi trường và phòng chống các tệ nạn, tiêu cực xã hội và trong học đường; | |
+| 9. | Tôn trọng giảng viên, cán bộ, nhân viên của Học viện. Đoàn kết, giúp đỡ lẫn nhau trong học tập và rèn luyện, thực hiện tốt nếp sống văn minh. Tích cực tham gia các phong trào, các cuộc vận động về chính trị, tư tưởng, đạo đức của ngành giáo dục và của Học viện. | |
+| 10. | Có trách nhiệm khai báo các thông tin liên quan đến cá nhân, cập nhật dữ liệu khi có những thay đổi trong quá trình học tập và sau khi tốt nghiệp theo quy định của Học viện. | |
+| 11. | Trung thực trong học tập và rèn luyện. Tích cực tham gia phòng chống, phát hiện và báo cáo những hành vi tiêu cực, gian lận trong học tập, nghiên cứu khoa học, thi cử và các hoạt động khác của sinh viên; | |
+| 12. | Các hành vi sinh viên không được làm: vi phạm kỷ luật phòng thí, xin điểm; học, thi, thực tập hộ người khác hoặc nhờ người khác học, thi, thực tập hộ; sao chép tài liệu mà không trích dẫn hoặc nhờ làm hộ tiểu luận, khóa luận, đồ án tốt nghiệp, công trình nghiên cứu khoa học và các hành vi gian lận khác, tham gia các hoạt động trái pháp luật. | |
+| Điều 21. | Quyền lợi của sinh viên | |
+| 1. | Được tôn trọng và đối xử bình đẳng; được phổ biến chủ trương, chính sách của Đảng, pháp luật của Nhà nước, các quy chế, quy định liên quan đến sinh viên của Học viện; | |
+| 2. | Sau khi nhập học, sinh viên được cung cấp đầy đủ các thông tin về chương trình và kế hoạch đào tạo toàn khóa; Quy chế và Quy định của Bộ Giáo dục & Đào tạo và của Học viện về tổ chức đào tạo, thi, kiểm tra, đánh giá và công nhận tốt nghiệp; | |
+| 3. | Được khen thưởng, cấp học bổng khuyến khích học tập và các loại học bổng khác theo quy định; | |
+| 4. | Được cấp và sử dụng tài khoản cá nhân trên hệ thống quản lý đào tạo trực tuyến trong thời gian học tập; | |
+| 5. | Được hưởng các chế độ theo quy định của pháp luật đối với sinh viên; được tạo điều kiện trong học tập, tham gia hoạt động nghiên cứu khoa học và công nghệ, tham gia các hội nghị khoa học, công bố các công trình khoa học và công nghệ trong các ấn phẩm của Học viện; | |
+```

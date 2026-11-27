@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DocQA - Trợ lý tra cứu quy chế PTIT</title>
+  <meta name="description" content="Chatbot RAG tra cứu quy chế, quy định nội bộ - Nhóm 10 INT14151">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261127">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">DQ</div>
+        <div>
+          <div class="brand-title">DocQA</div>
+          <div class="brand-sub">Trợ lý tra cứu tài liệu nội bộ</div>
+        </div>
+      </div>
+
+      <section class="panel">
+        <h2>Câu hỏi gợi ý</h2>
+        <ul class="suggestions" id="suggestions"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Tài liệu đã nạp <span class="badge" id="doc-count">0</span></h2>
+        <ul class="doc-list" id="doc-list"><li class="muted">Đang tải...</li></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Quản trị tài liệu</h2>
+        <form id="upload-form" class="upload">
+          <input type="password" id="admin-token" placeholder="Admin token" autocomplete="off">
+          <input type="file" id="upload-file" accept=".pdf,.docx,.txt,.md">
+          <button type="submit" class="btn-secondary">Tải lên và lập chỉ mục</button>
+          <div class="upload-status" id="upload-status" role="status"></div>
+        </form>
+      </section>
+
+      <footer class="sidebar-foot" id="system-info">Nhóm 10 - INT14151</footer>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-head">
+        <button class="menu-btn" id="menu-btn" aria-label="Mở menu">Menu</button>
+        <div>
+          <h1>Hỏi đáp quy chế, quy định Học viện</h1>
+          <p class="muted">Câu trả lời được sinh từ tài liệu nội bộ, kèm trích dẫn nguồn.</p>
+        </div>
+        <span class="status-dot" id="status-dot" title="Trạng thái hệ thống"></span>
+      </header>
+
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <h2>Xin chào!</h2>
+          <p>Hãy đặt câu hỏi về quy chế đào tạo, tuyển sinh, chuẩn đầu ra tiếng Anh,
+            văn bằng chứng chỉ... Hệ thống sẽ tìm trong tài liệu và trả lời kèm nguồn.</p>
+        </div>
+      </div>
+
+      <form class="composer" id="composer">
+        <textarea id="question" rows="1" maxlength="1000"
+          placeholder="Nhập câu hỏi, ví dụ: Sinh viên bị cảnh báo học tập khi nào?" required></textarea>
+        <button type="submit" class="btn-primary" id="send-btn">Gửi</button>
+      </form>
+    </main>
+  </div>
+
+  <template id="message-template">
+    <article class="msg">
+      <div class="msg-role"></div>
+      <div class="msg-body"></div>
+      <div class="msg-sources"></div>
+      <div class="msg-foot"></div>
+    </article>
+  </template>
+
+  <script src="assets/app.js?v=20261127" defer></script>
+</body>
+</html>

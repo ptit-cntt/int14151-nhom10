@@ -1,0 +1,33 @@
+```markdown
+(*) thang điểm số theo thang điểm bài thi TOEIC
+
+Điều 4. Tổ chức kiểm tra trình độ tiếng Anh
+
+1. Sau khi sinh viên nhập học, Trung tâm Khảo thí và Đảm bảo chất lượng giáo dục (KT&ĐBCLGD) chủ trì, phối hợp với phòng Giáo vụ, phòng Đào tạo, Bộ môn Ngoại ngữ tổ chức kiểm tra phân loại trình độ tiếng Anh đầu vào cho sinh viên.
+
+2. Kết quả kiểm tra trình độ tiếng Anh được sử dụng làm căn cứ để phân loại trình độ tiếng Anh và bố trí lớp học vào chương trình học tiếng Anh.
+
+3. Miễn kiểm tra trình độ tiếng Anh đầu vào:
+
+a) Sinh viên đã có các chứng chỉ tiếng Anh quốc tế, còn trong thời hạn quy định và do các Trung tâm khảo thí được ủy quyền cấp, thỏa mãn yêu cầu trình độ tiếng Anh đầu vào của chương trình đào tạo môn tiếng Anh được quy định tại Điều 3 của Quy định này;
+
+b) Sinh viên đã đạt giải trong các kỳ thi học sinh giỏi tiếng Anh bậc Trung học phổ thông cấp tỉnh trở lên trong vòng ba năm tính đến thời điểm nhập học.
+
+4. Sinh viên sau khi kiểm tra trình độ tiếng Anh được phân loại thành hai (02) nhóm như sau:
+
+a) Nhóm 1: Sinh viên có kết quả kiểm tra tiếng Anh đạt trên 150 điểm theo bài thi phân loại trình độ TOEIC Placement Tests trở lên;
+
+b) Nhóm 2: sinh viên có kết quả kiểm tra tiếng Anh thấp hơn 150 điểm theo bài thi phân loại trình độ TOEIC Placement Tests và sinh viên không đăng ký dự kiểm tra.
+
+5. Sinh viên thuộc Nhóm 2 sẽ phải học và đạt học phần tiếng Anh bổ trợ (Course 0) trước khi đăng ký các học phần tiếng Anh chính thức trong chương trình đào tạo.
+
+6. Học viện tổ chức kiểm tra định kỳ trình độ tiếng Anh cho sinh viên vào Học kỳ thứ 6; các sinh viên chưa tham dự học các học phần tiếng Anh trong chương trình đào tạo hoặc chưa nộp chứng chỉ tiếng Anh quốc tế theo quy định bắt buộc phải dự kiểm tra.
+
+7. Trước khi tốt nghiệp, Học viện sẽ tổ chức kiểm tra trình độ tiếng Anh đối với sinh viên theo chuẩn đầu ra trình độ tiếng Anh của Học viện.
+
+Điều 5. Tổ chức lớp học phần tiếng Anh
+
+Căn cứ vào kết quả kiểm tra phân loại trình độ tiếng Anh đầu vào, việc tổ chức lớp học phần tiếng Anh thực hiện như sau:
+
+1. Các sinh viên thuộc Nhóm 1 như quy định tại khoản 4 Điều 4 và các sinh viên thuộc khoản 3 Điều 4 của Quy định này sẽ được xếp vào các lớp học phần tiếng Anh chính thức trong chương trình đào tạo, bắt đầu từ Course 1 trong chương trình khung tiếng Anh và phải tích lũy đủ 14 tín chỉ theo chương trình.
+```

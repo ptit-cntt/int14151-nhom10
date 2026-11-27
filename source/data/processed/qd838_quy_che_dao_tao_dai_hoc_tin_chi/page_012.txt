@@ -1,0 +1,64 @@
+```markdown
+# Chương trình đào tạo
+
+## Điều 1. Mục tiêu đào tạo
+
+### Khoản 1.1. Mục tiêu chung
+- Đào tạo sinh viên thành công trong việc nắm vững kiến thức chuyên môn và kỹ năng cần thiết để thực hiện các công việc trong lĩnh vực công nghệ thông tin.
+
+### Khoản 1.2. Mục tiêu cụ thể
+- Sinh viên có khả năng phân tích và giải quyết các vấn đề liên quan đến công nghệ thông tin.
+- Sinh viên có kỹ năng lập trình và thiết kế hệ thống thông tin.
+- Sinh viên có khả năng sử dụng và quản lý cơ sở dữ liệu.
+- Sinh viên có kiến thức về bảo mật thông tin và an ninh mạng.
+- Sinh viên có khả năng làm việc nhóm và giao tiếp hiệu quả.
+
+## Điều 2. Nội dung chương trình đào tạo
+
+### Khoản 2.1. Nội dung chương trình đào tạo
+- Sinh viên được đào tạo về kiến thức cơ bản về công nghệ thông tin.
+- Sinh viên được đào tạo về các ngôn ngữ lập trình cơ bản.
+- Sinh viên được đào tạo về cơ sở dữ liệu và quản lý cơ sở dữ liệu.
+- Sinh viên được đào tạo về bảo mật thông tin và an ninh mạng.
+- Sinh viên được đào tạo về thiết kế và phát triển hệ thống thông tin.
+
+## Điều 3. Kỹ năng và phẩm chất cần có
+
+### Khoản 3.1. Kỹ năng cần có
+- Sinh viên có khả năng phân tích và giải quyết các vấn đề liên quan đến công nghệ thông tin.
+- Sinh viên có kỹ năng lập trình và thiết kế hệ thống thông tin.
+- Sinh viên có khả năng sử dụng và quản lý cơ sở dữ liệu.
+- Sinh viên có kiến thức về bảo mật thông tin và an ninh mạng.
+- Sinh viên có khả năng làm việc nhóm và giao tiếp hiệu quả.
+
+### Khoản 3.2. Phẩm chất cần có
+- Sinh viên có tinh thần trách nhiệm và ý thức kỷ luật.
+- Sinh viên có khả năng tự học và tự nghiên cứu.
+- Sinh viên có khả năng làm việc độc lập và làm việc nhóm.
+- Sinh viên có khả năng thích ứng với môi trường làm việc mới.
+- Sinh viên có khả năng làm việc trong môi trường đa văn hóa.
+
+## Điều 4. Học kỳ
+
+### Khoản 4.1. Số lượng học kỳ
+- Một năm học có hai (02) hoặc ba (03) học kỳ chính với tổng số tối thiểu 30 tuần lên lớp và một (01) học kỳ phụ.
+
+### Khoản 4.2. Thời gian học kỳ
+- Mỗi học kỳ chính thức có tối đa không quá 15 tuần thực học và từ 03 đến 04 tuần thi, kiểm tra.
+- Mỗi học kỳ phụ có ít nhất 05 tuần thực học và 01 tuần thi, kiểm tra và được tổ chức trong thời gian hè.
+
+## Điều 5. Thời gian giảng dạy và học tập
+
+### Khoản 5.1. Đào tạo chính quy
+- Các hoạt động giảng dạy được thực hiện tại các Cơ sở đào tạo của Học viện, riêng những hoạt động thực hành, thực tập, trải nghiệm thực tế và giảng dạy trực tuyến có thể thực hiện ngoài cơ sở đào tạo.
+- Thời gian tổ chức giảng dạy và học tập trong khoảng thời gian từ 06 giờ đến 20 giờ các ngày trong tuần từ thứ 2 đến thứ 7; thời gian tổ chức những hoạt động đặc thù của chương trình đào tạo do Giám đốc Học viện quy định.
+
+### Khoản 5.2. Đào tạo vừa làm vừa học
+- Các hoạt động giảng dạy được thực hiện tại các Cơ sở đào tạo của Học viện hoặc cơ sở phối hợp đào tạo theo định liên kết đào tạo.
+- Thời gian tổ chức hoạt động giảng dạy linh hoạt trong ngày và trong tuần.
+
+## Điều 6. Kế hoạch giảng dạy và học tập
+
+### Khoản 6.1. Kế hoạch giảng dạy và học tập chi tiết hóa việc tổ chức thực hiện các chương trình đào tạo theo năm học, học kỳ, phù hợp với hình thức đào tạo và phương thức tổ chức đào tạo.
+- Kế hoạch năm học thể hiện những mốc thời gian chính của các hoạt động đào tạo trong năm học cho tất cả các hình thức, chương trình đào tạo, được công bố trước khi bắt đầu năm học;
+```

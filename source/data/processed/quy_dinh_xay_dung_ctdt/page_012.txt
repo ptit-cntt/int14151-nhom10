@@ -1,0 +1,19 @@
+```markdown
+| Điều 7. Khối lượng học tập |
+| --- |
+| 1. Khối lượng học tập của chương trình đào tạo, của mỗi thành phần hoặc của mỗi học phần trong chương trình đào tạo được xác định bằng số tín chỉ. |
+| a) Một tín chỉ được tính tương đương 50 giờ học tập định mức của người học, bao gồm cả thời gian dự giờ giảng, giờ học có hướng dẫn, tự học, nghiên cứu, trải nghiệm và dự kiểm tra, đánh giá; |
+| b) Đối với hoạt động dạy học trên lớp, một tín chỉ yêu cầu thực hiện tối thiểu 15 giờ giảng hoặc 30 giờ thực hành, thí nghiệm, thảo luận trong đó một giờ trên lớp được tính bằng 50 phút. |
+| 2. Khối lượng học tập tối thiểu của một chương trình đào tạo phải phù hợp với yêu cầu của Khung trình độ quốc gia Việt Nam, cụ thể như sau: |
+| a) Chương trình đào tạo đại học: 120 tín chỉ, cộng với khối lượng giáo dục thể chất, giáo dục quốc phòng – an ninh theo quy định hiện hành; |
+| b) Chương trình đào tạo chuyên sâu đặc thù trình độ bậc 7 hoặc chương trình đào tạo Kỹ sư: 150 tín chỉ, cộng với khối lượng giáo dục thể chất, giáo dục quốc phòng – an ninh theo quy định hiện hành; hoặc 30 tín chỉ đối với người có trình độ đại học thuộc cùng nhóm ngành; |
+| c) Chương trình đào tạo thạc sĩ: 60 tín chỉ đối với người có trình độ đại học thuộc cùng nhóm ngành; |
+| d) Chương trình đào tạo tiến sĩ: 90 tín chỉ với người có trình độ thạc sĩ, 120 tín chỉ với người có trình độ đại học thuộc cùng nhóm ngành. |
+| 3. Khối lượng học tập tối thiểu đối với các chương trình đào tạo song ngành phải cộng thêm 30 tín chỉ, đối với chương trình đào tạo ngành chính – ngành phụ phải cộng thêm 15 tín chỉ so với chương trình đào tạo đơn ngành tương ứng. |
+| Điều 8. Cấu trúc và nội dung chương trình đào tạo |
+| 1. Cấu trúc và nội dung chương trình đào tạo: |
+| a) Phải thể hiện rõ vai trò của từng thành phần, học phần, sự liên kết logic và bổ trợ lẫn nhau giữa các thành phần, học phần đảm bảo thực hiện mục tiêu, yêu cầu tổng thể của chương trình đào tạo; |
+| b) Phải thể hiện rõ đặc điểm và yêu cầu chung về chuyên môn, nghề nghiệp trong lĩnh vực, nhóm ngành ở trình độ đào tạo, tạo điều kiện thực hiện liên thông giữa các ngành và trình độ đào tạo; đồng thời thể hiện những đặc điểm và yêu cầu riêng của ngành đào tạo; |
+| c) Phải quy định rõ những thành phần chính yếu, bắt buộc đối với tất cả người học; đồng thời đưa ra các thành phần bổ trợ, tự chọn để người học lựa chọn học phù hợp với định hướng nghề nghiệp của bản thân; |
+| d) Phải định hướng được cho người học đồng thời đảm bảo tính mềm dẻo, tạo điều kiện cho người học xây dựng kế hoạch học tập cá nhân theo tiến độ và trình tự phù hợp với năng lực, điều kiện của bản thân. |
+```

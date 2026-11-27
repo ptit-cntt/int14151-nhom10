@@ -1,0 +1,27 @@
+```markdown
+# Chương 1
+
+## Điều 19. Quy trình cấp bản sao văn bằng, chứng chỉ từ sổ gốc
+
+### Khoản 1. Đối với trường hợp cấp bản sao văn bằng, chứng chỉ từ sổ gốc
+
+#### a) Ngay trong ngày tiếp nhận yêu cầu cấp bản sao hoặc trong ngày làm việc tiếp theo, nếu tiếp nhận yêu cầu sau 03 (ba) giờ chiều, Phòng Đào tạo có trách nhiệm xem xét, kiểm tra, thẩm định thông tin, đối chiếu với sổ gốc để thực hiện việc cấp bản sao văn bằng, chứng chỉ từ sổ gốc cho người có yêu cầu. Trong trường hợp yêu cầu cấp bản sao từ sổ gốc được gửi qua đường bưu điện thì thời hạn được xác định từ thời điểm tiếp nhận đủ hồ sơ hợp lệ theo dấu bưu điện;
+
+#### b) Đối với trường hợp cùng một lúc yêu cầu cấp bản sao từ sổ gốc, yêu cầu số lượng nhiều bản sao, nội dung văn bằng, chứng chỉ phức tạp khó kiểm tra, đối chiếu thì thời hạn cấp bản sao được kéo dài thêm không quá 02 (hai) ngày làm việc hoặc dài hơn theo thỏa thuận bằng văn bản với người yêu cầu cấp bản sao.
+
+### Khoản 2. Trường hợp không còn lưu trữ được sổ gốc hoặc trong sổ gốc không có thông tin về nội dung yêu cầu cấp bản sao hoặc lý do khác không cấp bản sao cho người yêu cầu thì Phòng Đào tạo có trách nhiệm trả lời bằng văn bản cho người yêu cầu và nêu rõ lý do theo thời hạn quy định tại điểm b khoản 4 Điều này.
+
+### Khoản 3. Người yêu cầu cấp bản sao văn bằng, chứng chỉ từ sổ gốc phải trả phí cấp bản sao, nếu yêu cầu gửi qua đường bưu điện thì người yêu cầu còn phải trả cước phí bưu điện.
+
+### Khoản 4. Phòng Đào tạo có trách nhiệm xây dựng hướng dẫn cụ thể trình tự, thủ tục thực hiện việc yêu cầu cấp bản sao văn bằng, chứng chỉ từ sổ gốc của Học viện và công khai trên cổng thông tin điện tử.
+
+## Điều 20. Sổ cấp bản sao và quản lý việc cấp bản sao văn bằng, chứng chỉ từ sổ gốc
+
+### Khoản 1. Sổ cấp bản sao văn bằng, chứng chỉ từ sổ gốc là tài liệu của Học viện do Phòng Đào tạo chịu trách nhiệm lập ra khi thực hiện việc cấp bản sao văn bằng, chứng chỉ từ sổ gốc trong đó ghi đầy đủ những nội dung của bản sao mà Học viện đã cấp.
+
+#### Sổ cấp bản sao văn bằng, chứng chỉ từ sổ gốc phải được ghi chép chính xác, đánh số trang, đóng dấu giáp lai, không được tẩy xóa, đảm bảo quản lý chặt chẽ và lưu trữ vĩnh viễn.
+
+### Khoản 2. Mỗi lần cấp bản sao văn bằng, chứng chỉ từ sổ gốc đều phải ghi vào sổ cấp bản sao văn bằng, chứng chỉ từ sổ gốc; phải lập số vào sổ cấp bản sao, đảm bảo mỗi số vào sổ cấp bản sao được ghi duy nhất trên một bản sao văn bằng, chứng chỉ đồng thời lập cơ sở dữ liệu về bản sao từ sổ gốc.
+
+#### Số vào sổ cấp bản sao văn bằng, chứng chỉ từ sổ gốc được lập liên tục theo số tự nhiên từ nhỏ đến lớn theo từng năm từ ngày 01/01 đến hết ngày 31/12; đảm bảo phân biệt được số vào sổ cấp bản sao của từng loại văn bằng, chứng chỉ và năm cấp bản sao văn bằng, chứng chỉ từ sổ gốc.
+```

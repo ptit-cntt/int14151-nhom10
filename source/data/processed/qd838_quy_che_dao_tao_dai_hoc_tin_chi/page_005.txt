@@ -1,0 +1,26 @@
+```markdown
+# QUY CHẾ ĐÀO TẠO ĐẠI HỌC THEO TÍN CHỈ
+CỦA HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG
+(Kèm theo Quyết định số 838/QĐ-HV ngày M tháng AO năm 2021 của Giám đốc Học viện)
+
+## Chương I
+### NHỮNG QUY ĐỊNH CHUNG
+
+#### Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+1. Quy chế này quy định về tổ chức và quản lý đào tạo trình độ đại học theo tín chỉ, bao gồm: Chương trình đào tạo; thời gian học tập; hình thức và phương thức tổ chức đào tạo; lập kế hoạch và tổ chức giảng dạy; đánh giá kết quả học tập và cấp bằng tốt nghiệp; những quy định khác đối với sinh viên của Học viện Công nghệ Bưu chính Viễn thông (viết tắt là Học viện).
+
+2. Quy chế này áp dụng đối với các đơn vị, cá nhân liên quan trong đào tạo trình độ đại học theo hình thức chính quy và hình thức vừa làm vừa học. Các chương trình đào tạo liên kết với nước ngoài và do cơ sở giáo dục nước ngoài cấp bằng, bao gồm cả chương trình liên kết đào tạo với thời gian đào tạo 100% trong nước hoặc một phần thời gian đào tạo trong nước được áp dụng quy chế này cho thời gian học tập ở trong nước.
+
+3. Quy chế này không áp dụng đối với hình thức đào tạo giáo dục từ xa.
+
+#### Điều 2. Mục tiêu đào tạo
+1. Mục tiêu chung: Đào tạo nguồn nhân lực có chất lượng cao đáp ứng yêu cầu sự thay đổi và phát triển của ngành thông tin và truyền thông; phục vụ nhu cầu phát triển kinh tế, xã hội, sự nghiệp công nghiệp hóa, hiện đại hóa của đất nước; từng bước tiếp cận với chuẩn mực chất lượng giáo dục tiên tiến của khu vực và thế giới.
+
+2. Mục tiêu đào tạo: Đào tạo những kỹ sư, cử nhân có phẩm chất chính trị, đạo đức, sức khỏe, có kiến thức và năng lực thực hành nghề nghiệp tương xứng với từng trình độ đào tạo:
+   - Có kiến thức khoa học cơ bản về kỹ thuật, kinh tế, văn hóa và xã hội vững chắc; kiến thức chuyên môn sâu, kỹ năng thực hành tốt, khả năng thích ứng với môi trường kinh tế - xã hội;
+   - Có năng lực tự chủ để tiếp cận nhanh và ứng dụng kiến thức, công nghệ giải quyết tốt các vấn đề khoa học, kỹ thuật, kinh tế - xã hội thuộc lĩnh vực đào tạo;
+   - Có các kỹ năng nghề nghiệp và kỹ năng tiếng Anh để thích ứng với công việc.
+
+#### Điều 3. Học chế tín chỉ
+1. Đào tạo theo tín chỉ là phương thức tổ chức đào tạo theo từng lớp học phần, cho phép sinh viên tích lũy của từng học phần và thực hiện chương trình đào tạo theo kế hoạch học tập cá nhân, phù hợp với kế hoạch giảng dạy của Học viện.
+```

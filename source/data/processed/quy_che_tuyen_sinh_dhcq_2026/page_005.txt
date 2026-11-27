@@ -1,0 +1,15 @@
+```markdown
+| Chương | Điều | Khoản | Nội dung |
+|---|---|---|---|
+| 23. | Xử lý nguyện vọng là quy trình xử lý trên Hệ thống hỗ trợ tuyển sinh chung để xác định nguyện vọng cao nhất trong số nguyện vọng mà thí sinh đủ điều kiện trúng tuyển, trên cơ sở đó lập danh sách thí sinh trúng tuyển. |
+| 24. | Điểm trúng tuyển của một chương trình đào tạo là ngưỡng điểm mà những thí sinh (đã đăng ký nguyện vọng vào chương trình đào tạo đó) có điểm xét tuyển bằng hoặc cao hơn sẽ đủ điều kiện trúng tuyển và được làm tròn đến hàng phần trăm. Việc làm tròn điểm được thực hiện theo nguyên tắc làm tròn toán học đến hàng phần trăm, sau khi cộng đầy đủ điểm ưu tiên và điểm cộng (nếu có). |
+| Điều 3. | Yêu cầu chung trong tuyển sinh | 1. | Học viện thực hiện quyền tự chủ và trách nhiệm giải trình về công tác tuyển sinh, bảo đảm đúng quy định của pháp luật và chịu trách nhiệm trước pháp luật. |
+| 2. | Học viện thực hiện tất cả biện pháp cần thiết nhằm tạo điều kiện thuận lợi và cơ hội bình đẳng cho mọi thí sinh; tuyển chọn được những thí sinh có nguyện vọng và năng lực phù hợp nhất với yêu cầu của chương trình và ngành đào tạo. |
+| 3. | Học viện phối hợp chặt chẽ với các cơ sở đào tạo khác dưới sự hỗ trợ, giám sát của Bộ GD&ĐT nhằm bảo đảm tính thống nhất, đồng bộ và liên thông trong hệ thống; giúp nâng cao chất lượng, hiệu quả tuyển sinh của Học viện và của toàn hệ thống, đồng thời tác động tích cực tới việc dạy và học ở giáo dục phổ thông. |
+| Điều 4. | Nguyên tắc cơ bản trong tuyển sinh | 1. | Công bằng đối với thí sinh |
+| a) | Về cung cấp thông tin: Mỗi thí sinh quan tâm được cung cấp thông tin đầy đủ, rõ ràng, tin cậy, nhất quán và kịp thời để có quyết định phù hợp và chuẩn bị tốt nhất cho việc tham gia tuyển sinh; |
+| b) | Về cơ hội dự tuyển: Không thí sinh nào bị mất cơ hội dự tuyển do những quy định không liên quan tới trình độ, năng lực (trừ những quy định của Bộ Công an và Bộ Quốc phòng mang tính đặc thù trong lĩnh vực quốc phòng, an ninh); hoặc do quy trình tuyển sinh gây phiền hà, tổn kém; |
+| c) | Về đánh giá năng lực: Thí sinh phải được đánh giá khách quan, công bằng và tin cậy về khả năng học tập và triển vọng thành công, đáp ứng yêu cầu của chương trình và ngành đào tạo; |
+| d) | Về cơ hội trúng tuyển: Thí sinh phải được tạo cơ hội trúng tuyển cao nhất và quyền xác định nguyện vọng ưu tiên trong số những chương trình, ngành đào tạo đủ điều kiện trúng tuyển; |
+| đ) | Về thực hiện cam kết: Học viện thực hiện các cam kết đối với thí sinh; tư vấn, hỗ trợ và giải quyết khiếu nại, bảo vệ quyền lợi chính đáng của thí sinh trong những trường hợp rủi ro. |
+```

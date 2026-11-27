@@ -1,0 +1,24 @@
+```markdown
+# Chương II
+## XÉT TUYỂN ĐÀO TẠO CHÍNH QUY
+
+### Điều 12. Xây dựng kế hoạch xét tuyển
+
+1. Căn cứ kế hoạch chung của Bộ GD&ĐT ban hành, Học viện xây dựng kế hoạch cho công tác xét tuyển đào tạo chính quy đợt 1 để triển khai các quy trình:
+   a) Đăng ký xét tuyển trên Cổng thông tin tuyển sinh của Bộ GD&ĐT (gọi tắt là Hệ thống trong phạm vi Chương này) hoặc trên Cổng dịch vụ công Quốc gia và Hệ thống xét tuyển trực tuyến của Học viện;
+   b) Tổ chức xét tuyển tại Học viện theo quy định của Quy chế;
+   c) Xử lý nguyện vọng trên hệ thống hoặc hệ thống xét tuyển trực tuyến của Học viện (theo chu trình lập kết hợp với quy trình xét tuyển tại Học viện);
+   d) Xác nhận nhập học trên Hệ thống và nhập học trên hệ thống xét tuyển trực tuyến tại Học viện.
+
+2. Căn cứ kế hoạch tuyển sinh chung, Học viện xây dựng kế hoạch xét tuyển thẳng, xét tuyển đợt 1 và kế hoạch xét tuyển các đợt bổ sung (nếu có).
+
+### Điều 13. Tổ chức đăng ký và xét tuyển thẳng
+
+1. Căn cứ thông tin tuyển sinh đã công bố, Học viện tổ chức cho thí sinh thuộc đối tượng được xét tuyển thẳng theo Quy chế tuyển sinh các ngành đào tạo trình độ đại học và ngành Giáo dục Mầm non trình độ cao đẳng hiện hành của Bộ GD&ĐT đăng ký dự tuyển.
+
+2. Học viện tổ chức xét tuyển thẳng cho những thí sinh đủ điều kiện, công bố và đưa danh sách thí sinh đủ điều kiện trúng tuyển (trừ điều kiện tốt nghiệp THPT) lên Hệ thống để xử lý nguyện vọng cùng với các phương thức xét tuyển khác theo kế hoạch chung, hoàn thành trước khi thí sinh đăng ký xét tuyển trên Hệ thống.
+
+3. Thí sinh đã trúng tuyển vào Học viện theo kế hoạch xét tuyển thẳng thực hiện đăng ký nguyện vọng trên Hệ thống theo kế hoạch chung của Bộ GD&ĐT để lựa chọn chương trình, ngành, nhóm ngành đã trúng tuyển thẳng tại Học viện hoặc đăng ký nguyện vọng xét tuyển khác.
+
+4. Thí sinh trúng tuyển thẳng xác nhận nhập học theo kế hoạch chung; không yêu cầu thí sinh cam kết nhập học hoặc xác nhận nhập học sớm hơn lịch trình theo kế hoạch chung.
+```

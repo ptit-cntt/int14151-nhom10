@@ -1,0 +1,27 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 4. | Các phản biện đọc bản nhận xét. |  |
+| 5. | Tác giả trả lời các câu hỏi hoặc giải đáp các vấn đề của phản biện. |  |
+| 6. | Các thành viên hội đồng chất vấn, đóng góp ý kiến và nghe giải đáp của tác giả. |  |
+| 7. | Hội đồng họp và bỏ phiếu đánh giá chất lượng. |  |
+| 8. | Chủ tịch hội đồng công bố kết luận. |  |
+| 9. | Hồ sơ báo cáo sau thẩm định: Sau khi thẩm định, Trưởng đơn vị chịu trách nhiệm đôn đốc tác giả hoặc nhóm tác giả hoàn chỉnh học liệu và hoàn chỉnh bộ hồ sơ để nộp về Học viện (phòng Đào tạo). Hồ sơ gồm có: |  |
+| a. | Văn bản đề nghị cho phép ban hành hoặc đề nghị thẩm định cấp cao hơn (đối với giáo trình); |  |
+| b. | Biên bản họp của Hội đồng thẩm định (Phụ lục 3); |  |
+| c. | Các ý kiến nhận xét của phản biện (Phụ lục 4); |  |
+| d. | Bản tiếp thu ý kiến của tác giả hoặc nhóm tác giả; |  |
+| e. | Nội dung học liệu đã hoàn chỉnh sau thẩm định (bản in + đĩa CD chứa nội dung). |  |
+| Điều 18. | Thẩm định sách dịch |  |
+| 1. | Các sách biên dịch của Học viện sẽ được tổ chức hiệu đính để đánh giá chất lượng của nội dung biên dịch. |  |
+| 2. | Người hiệu đính là những nhà khoa học, có trình độ chuyên môn, am hiểu lĩnh vực của tài liệu dịch và có trình độ ngoại ngữ phù hợp. |  |
+| 3. | Mỗi cuốn sách biên dịch sẽ được lựa chọn từ một đến hai người hiệu đính. |  |
+| 4. | Hồ sơ báo cáo: Sau khi hiệu đính, tác giả hoặc nhóm tác giả có trách nhiệm hoàn chỉnh tài liệu và hồ sơ để nộp cho Học viện (phòng Đào tạo). Hồ sơ gồm có: |  |
+| a. | Ý kiến nhận xét của người hiệu đính sách; |  |
+| b. | Bản tiếp thu ý kiến của tác giả hoặc nhóm tác giả; |  |
+| c. | Nội dung sách biên dịch sau khi đã hiệu chỉnh (bản in + đĩa CD có chứa nội dung). |  |
+| Điều 19. | Đánh giá chất lượng |  |
+| 1. | Các mức đánh giá chất lượng: Giáo trình, bài giảng được đánh giá theo các mức sau: |  |
+| a. | Không đạt: Là học liệu biên soạn không đúng theo đề cương đã phê duyệt hoặc có sai sót lớn về kiến thức, nội dung sơ sài hoặc nội dung học liệu bị phát hiện vi phạm bản quyền tác giả; bản thảo trình bày có quá nhiều lỗi, không đúng quy định, tiêu chuẩn của Học viện; không hoàn thành đúng thời hạn đã đăng ký; |  |
+| b. | Đạt: Là học liệu được biên soạn đầy đủ theo đúng đề cương đã phê duyệt, không có nội dung vi phạm bản quyền tác giả, đảm bảo thời hạn hoàn thành đã đăng ký; |  |
+```

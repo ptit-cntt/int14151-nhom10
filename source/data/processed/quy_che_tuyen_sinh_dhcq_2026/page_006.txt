@@ -1,0 +1,30 @@
+```markdown
+# Điều 2. Bình đẳng giữa các cơ sở đào tạo
+
+- a) Về hợp tác: Học viện hợp tác bình đẳng với các cơ sở đào tạo nhằm nâng cao chất lượng và hiệu quả tuyển sinh, đồng thời mang lại lợi ích tốt nhất cho thí sinh;
+- b) Về cạnh tranh: Học viện cam kết cạnh tranh trung thực, công bằng và lành mạnh trong tuyển sinh theo quy định của pháp luật về cạnh tranh.
+
+# Điều 3. Minh bạch đối với xã hội
+
+- a) Về minh bạch thông tin: Học viện có trách nhiệm công bố thông tin tuyển sinh đầy đủ, rõ ràng và kịp thời qua các phương tiện truyền thông phù hợp để xã hội và cơ quan quản lý nhà nước giám sát;
+- b) Về trách nhiệm giải trình: Học viện có trách nhiệm báo cáo theo yêu cầu của các cơ quan quản lý nhà nước và giải trình với xã hội qua hình thức phù hợp về những vấn đề lớn, gây bức xúc cho người dân.
+
+# Điều 5. Người dự tuyển, điều kiện dự tuyển
+
+1. Người dự tuyển được xác định tại thời điểm xét tuyển trước khi công bố kết quả xét tuyển chính thức bao gồm:
+- a) Người đã được công nhận tốt nghiệp trung học phổ thông (THPT), trung học nghề của Việt Nam hoặc của nước ngoài được công nhận trình độ tương đương với THPT, trung học nghề của Việt Nam do các đơn vị chức năng xác định;
+- b) Người đã có bằng tốt nghiệp trung cấp ngành nghề thuộc cùng nhóm ngành dự tuyển và đã hoàn thành đủ yêu cầu khối lượng kiến thức văn hóa cấp THPT theo quy định của pháp luật.
+
+2. Người dự tuyển quy định tại khoản 1 Điều này phải đáp ứng các điều kiện sau:
+- a) Đạt ngưỡng đầu vào theo quy định tại Điều 9 Quy chế này;
+- b) Có đủ sức khỏe để học tập theo quy định hiện hành;
+- c) Có đủ thông tin cá nhân, hồ sơ dự tuyển theo quy định của Học viện.
+
+3. Các điều kiện khác về đối tượng, hồ sơ, trình tự, điều kiện dự tuyển cho mỗi phương thức tuyển sinh đảm bảo tuân thủ nguyên tắc quy định tại điểm b khoản 1 Điều 4 Quy chế này được quy định cụ thể trong Đề án tuyển sinh hàng năm.
+
+4. Đối với thí sinh khuyến tật bị suy giảm khả năng học tập, Học viện xem xét thực hiện các biện pháp cần thiết và tạo điều kiện tốt nhất để thí sinh có nguyện vọng được đăng ký dự tuyển và theo học các ngành phù hợp với điều kiện sức khỏe của thí sinh.
+
+# Điều 6. Phương thức tuyển sinh và nguồn tuyển
+
+1. Hàng năm trong Thông tin tuyển sinh, Học viện công bố các phương thức tuyển sinh (thi tuyển, xét tuyển hoặc kết hợp giữa thi tuyển với xét tuyển), áp dụng chung cho toàn Học viện hoặc áp dụng riêng cho một số chương trình, ngành, nhóm ngành đào tạo.
+```

@@ -1,0 +1,18 @@
+```markdown
+| Chương | Điều | Khoản |
+|---|---|---|
+| 2. | Một học phần được phép miễn học theo diện bảo lưu kết quả điểm khi sinh viên đã có điểm tích lũy học phần có khối lượng và kiến thức tương đương trong thời gian học để lấy văn bằng thứ nhất. Số tín chỉ tích lũy của một học phần bảo lưu được tính theo số tín chỉ của học phần trong chương trình đào tạo hiện hành mà sinh viên đang theo học. |
+| 3. | Tổng số tín chỉ miễn học, bảo lưu kết quả đối với sinh viên thuộc diện chuyển trường (chuyển đến) không được quá 50% khối lượng kiến thức toàn khóa. |
+| 4. | Thời gian bảo lưu các kết quả học tập của các học phần: |
+| a) | Các học phần thuộc khối kiến thức giáo dục đại cương: Thời gian bảo lưu không quá 7 năm đối với chương trình đào tạo đại học và không quá 5 năm đối với chương trình đào tạo cao đẳng tính đến ngày xét; |
+| b) | Các học phần thuộc khối kiến thức giáo dục chuyên nghiệp: Thời gian bảo lưu không quá 5 năm đối với chương trình đào tạo đại học và không quá 3 năm đối với chương trình đào tạo cao đẳng tính đến ngày xét. |
+| 5. | Sinh viên đã có quyết định xóa tên do bỏ học, nghỉ học hoặc bị buộc thôi học không được xét bảo lưu và miễn học phần. |
+| 6. | Điều kiện xem xét bảo lưu kết quả và miễn học học phần: |
+| a) | Sinh viên muốn xét công nhận bảo lưu kết quả và miễn học học phần phải hoàn thành các nghĩa vụ sinh viên theo quy định, đang tham gia học tập và không thuộc diện trong thời gian bị kỷ luật, phải nộp hồ sơ gồm các loại tài liệu sau: |
+| - | Đơn đề nghị xét công nhận bảo lưu kết quả và miễn học học phần kèm theo danh sách các học phần xin xét cụ thể; |
+| - | Bản sao công chứng bằng tốt nghiệp văn bằng thứ nhất và giấy xác nhận giá trị văn bằng (nếu cần) theo quy định. Trường hợp sinh viên đang theo học trình độ đại học trở lên ở một trường đại học khác thì nộp giấy xác nhận đang là sinh viên hoặc hồ sơ bảo lưu nếu sinh viên đang bảo lưu tại trường đó; |
+| - | Bản sao công chứng bảng điểm tốt nghiệp nếu sinh viên đã được cấp văn bằng tốt nghiệp hoặc bản gốc bảng điểm của trường đang theo học (có ghi đầy đủ tên học phần, số tín chỉ, điểm của học phần). |
+| b) | Khi nộp hồ sơ xét công nhận và chuyển đổi kết quả học tập, miễn trừ học phần yêu cầu xuất trình bản gốc để đối chiếu. |
+| 7. | Nguyên tắc xem xét: Việc xét công nhận văn bằng, rút ngắn thời gian đào tạo và chuyển đổi kết quả học tập, miễn trừ học phần do Hội đồng chuyên môn của Học viện thực hiện theo nguyên tắc: |
+| a) | Chỉ xem xét đối với các học phần có cùng tên hoặc tên tương đương, đồng thời đảm bảo nội dung kiến thức tương đương. Sự tương đương tên học phần do Hội đồng chuyên môn xem xét quyết định; |
+```

@@ -1,0 +1,39 @@
+```markdown
+## Chương 1. Quy định chung về tổ chức thi
+
+### Điều 1. Điều kiện dự thi
+
+a) Tham gia học tập tối thiểu 80% số giờ lên lớp của học phần;
+
+b) Đáp ứng các điều kiện dự thi học phần đã được yêu cầu cụ thể trong đề cương chi tiết học phần;
+
+c) Đã hoàn thành nghĩa vụ học phí theo quy định của Học viện;
+
+d) Không vi phạm kỷ luật, nội quy, quy định của Học viện.
+
+### Điều 2. Tổ chức thi kết thúc học phần
+
+1. Vào buổi học cuối cùng của mỗi học phần, giảng viên giảng dạy lớp học phần lập danh sách sinh viên đủ điều kiện dự thi và không đủ điều kiện dự thi kết thúc học phần, hoàn thành bảng điểm thành phần theo mẫu quy định, báo cáo Lãnh đạo Bộ môn hoặc Khoa/Viện phê duyệt và công bố cho sinh viên; đồng thời gửi bảng điểm thành phần cho Trung tâm KT&ĐBCLGD để tổ chức thi kết thúc học phần, chậm nhất 03 ngày trước ngày thi.
+
+2. Mỗi học kỳ chỉ tổ chức một kỳ thi kết thúc học phần (gọi là kỳ thi chính) và một kỳ thi phụ dành cho sinh viên chưa dự thi kỳ thi chính có lý do chính đáng và đã được chấp nhận (nếu có). Trường hợp đặc biệt do Giám đốc Học viện quyết định.
+
+3. Mỗi một học phần, sinh viên chỉ được dự thi một lần trong cùng một kỳ thi. Sinh viên có lý do chính đáng (ốm đau, tai nạn hoặc lý do đặc biệt) muốn hoãn thi kết thúc học phần phải làm đơn kèm theo các giấy tờ, minh chứng cần thiết và nộp cho Trung tâm KT&ĐBCLGD chậm nhất 02 ngày trước khi thi.
+
+4. Thời gian dành cho ôn thi mỗi học phần tỷ lệ thuận với số tín chỉ của học phần đó, ít nhất là nửa (0,5) ngày cho mỗi tín chỉ.
+
+5. Lịch thi của kỳ thi chính phải được thông báo cho sinh viên ít nhất 01 tháng và kỳ thi bổ sung ít nhất 01 tuần trước kỳ thi.
+
+6. Việc chấm thi kết thúc các học phần phải do hai giảng viên đảm nhiệm. Đối với các học phần thi vấn đáp cũng phải do hai giảng viên thực hiện và phải công bố ngay sau mỗi buổi thi.
+
+7. Điểm thi kết thúc học phần phải ghi vào bảng điểm theo mẫu thống nhất của Học viện, có chữ ký của cả hai giảng viên chấm thi.
+
+8. Các quy định chi tiết khác liên quan thực hiện theo Quy định tổ chức thi kết thúc học phần hệ cao đẳng, đại học chính quy theo học chế tín chỉ ban hành kèm theo Quyết định số 691/QĐ-KT&ĐBCLGD ngày 13 tháng 9 năm 2013 của Giám đốc Học viện.
+
+### Điều 30. Khiếu nại điểm và sửa điểm
+
+1. Đối với điểm đánh giá quá trình, sinh viên có thể khiếu nại trực tiếp với giảng viên giảng dạy học phần khi công bố điểm.
+
+2. Đối với điểm thi kết thúc học phần, khi khiếu nại điểm sinh viên phải làm đơn xin phúc tra, đóng lệ phí theo quy định và nộp cho Trung tâm KT&ĐBCLGD.
+
+3. Thời hạn khiếu nại điểm là chậm nhất 10 ngày kể từ ngày công bố điểm. Sau thời hạn này, mọi yêu cầu khiếu nại điểm đều không được chấp nhận.
+```

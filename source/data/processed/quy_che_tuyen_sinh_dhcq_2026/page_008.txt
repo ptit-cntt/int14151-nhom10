@@ -1,0 +1,21 @@
+```markdown
+5. Phương thức tuyển sinh dựa trên kết quả học tập các môn học cấp THPT bắt buộc môn Toán hoặc Ngữ văn với trọng số tính điểm xét của môn Toán hoặc môn Ngữ văn tối thiểu 1/3 và đáp ứng một trong những yêu cầu sau:
+
+a) Tổ hợp xét tuyển sử dụng điểm trung bình chung kết quả học tập cả năm các lớp 10, 11, 12 của tối thiểu 03 môn học theo thang điểm 30;
+
+b) Tổ hợp xét tuyển sử dụng điểm trung bình chung kết quả học tập cả năm các lớp 10, 11, 12 của tối thiểu 02 môn học (trong đó bắt buộc phải có môn Toán hoặc Ngữ văn) và dùng chứng chỉ ngoại ngữ (chứng chỉ ngoại ngữ sử dụng miễn thi tốt nghiệp THPT theo quy định tại Quy chế thi tốt nghiệp THPT hiện hành), Học viện quy đổi kết quả chứng chỉ ngoại ngữ thành điểm môn ngoại ngữ theo thang điểm 10 để đưa vào tổ hợp môn xét tuyển thay thế môn ngoại ngữ;
+
+c) Trường hợp môn học trong tổ hợp xét tuyển không đủ 06 học kỳ cấp THPT theo năm do thay đổi lựa chọn môn học thì sử dụng kết quả học tập môn học khác gần lĩnh vực thay thế.
+
+6. Phương thức tuyển sinh dựa trên kết quả các môn thi tốt nghiệp THPT bắt buộc phải có môn Toán hoặc Ngữ văn với trọng số tính điểm xét của môn Toán hoặc môn Ngữ văn tối thiểu 1/3 và đáp ứng một trong những yêu cầu sau:
+
+a) Tổ hợp xét tuyển sử dụng kết quả các môn thi tốt nghiệp THPT dùng để xét tuyển có ít nhất 03 môn phù hợp với đặc điểm, yêu cầu đầu vào của chương trình đào tạo;
+
+b) Tổ hợp xét tuyển sử dụng kết quả các môn thi tốt nghiệp THPT nếu có dùng chứng chỉ ngoại ngữ (chứng chỉ ngoại ngữ áp dụng miễn thi tốt nghiệp THPT theo quy định tại Quy chế thi tốt nghiệp THPT hiện hành), Học viện sẽ quy đổi kết quả chứng chỉ ngoại ngữ thành điểm môn ngoại ngữ theo thang điểm 10 để đưa vào tổ hợp môn xét tuyển thay thế môn ngoại ngữ.
+
+7. Đối với một chương trình đào tạo có nhiều phương thức tuyển sinh hoặc kết hợp các phương thức tuyển sinh hoặc sử dụng kết quả kỳ thi tuyển sinh, kỳ thi độc lập hoặc tổ hợp xét tuyển khác:
+
+a) Học viện xác định độ lệch điểm theo hướng dẫn thống nhất của Bộ GD&ĐT; bảo đảm tuyển chọn được các thí sinh đáp ứng tốt nhất yêu cầu đầu vào của chương trình, ngành, nhóm ngành đào tạo;
+
+b) Học viện không quy định mã xét tuyển riêng, chỉ tiêu riêng cho từng phương thức xét tuyển hoặc tổ hợp xét tuyển, trừ việc quy định chỉ tiêu xét tuyển thẳng theo quy định tại Điều 8 Quy chế này.
+```

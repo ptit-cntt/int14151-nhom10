@@ -1,0 +1,42 @@
+4. Kết quả học tập của học kỳ phụ (nếu có) được tính vào ĐTBCTL nhưng không được sử dụng để xét các hình thức khen thưởng.
+
+5. Không tính kết quả các học phần Giáo dục thể chất, Giáo dục quốc phòng và Kỹ năng mềm vào ĐTBCTL hoặc ĐTBCHK. Việc đánh giá kết quả và điều kiện cấp chứng chỉ đối với các môn học này theo quy định của Bộ GD&ĐT.
+
+6. Việc xét học bổng, khen thưởng được dựa trên ĐTBCHK (không tính điểm M và điểm R).
+
+7. ĐTBCTL dùng để phân loại và xếp hạng học lực cho sinh viên, xét tốt nghiệp, xét buộc thôi học, xét học cùng một lúc học hai chương trình đào tạo.
+
+**Điều 28. Xếp hạng học lực cho sinh viên**
+
+1. Thang điểm 4 là thang điểm chính thức được sử dụng để tính ĐTBCTL và để đánh giá xếp hạng học lực của sinh viên và được quy đổi từ thang điểm chữ, được làm tròn đến một (01) chữ số thập phân. Bảng quy đổi điểm chữ thành thang điểm 4 như sau:
+
+| Điểm chữ | Thang điểm 4 | Điểm chữ | Thang điểm 4 |
+| --- | --- | --- | --- |
+| A⁺ | Tương ứng với 4,0 | C | Tương ứng với 2,0 |
+| A | Tương ứng với 3,7 | D⁺ | Tương ứng với 1,5 |
+| B⁺ | Tương ứng với 3,5 | D | Tương ứng với 1,0 |
+| B | Tương ứng với 3,0 | F | Tương ứng với 0,0 |
+| C⁺ | Tương ứng với 2,5 |  |  |
+
+**Bảng 2. Bảng quy đổi điểm chữ sang thang điểm 4**
+
+2. Xếp hạng học lực của sinh viên
+
+| TT | Xếp loại kết quả học tập | Điểm trung bình chung tích lũy |
+| --- | --- | --- |
+| a) Loại đạt |  |  |
+| 1. | Loại XUẤT SẮC | Từ 3,60 đến 4,00 |
+| 2. | Loại GIỎI | Từ 3,20 đến 3,59 |
+| 3. | Loại KHÁ | Từ 2,50 đến 3,19 |
+| 4. | Loại TRUNG BÌNH | Từ 2,00 đến 2,49 |
+| b) Loại không đạt |  |  |
+| 5. | Yếu | Từ 1,00 đến 1,99 |
+| 6. | Kém | Dưới 1,0 |
+
+**Bảng 3. Xếp loại học lực của sinh viên**
+
+**Điều 29. Tổ chức kỳ thi kết thúc học phần**
+
+1. Điều kiện dự thi kết thúc học phần
+
+Sinh viên phải hội tụ đầy đủ các điều kiện sau đây mới được dự thi kết thúc học phần:

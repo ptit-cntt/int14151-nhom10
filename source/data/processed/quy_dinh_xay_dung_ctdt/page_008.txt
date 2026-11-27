@@ -1,0 +1,29 @@
+```markdown
+## 1. Mục tiêu và nguyên tắc xây dựng chương trình đào tạo
+
+### a) Phải đo lường, đánh giá được theo các cấp độ tư duy làm căn cứ thiết kế, thực hiện và cải tiến nội dung và phương pháp giảng dạy; kiểm tra, đánh giá kết quả học tập và cấp văn bằng cho người học.
+
+### b) Phải nhất quán với mục tiêu của CTĐT, thể hiện được sự đóng góp rõ nét đồng thời phản ánh được những yêu cầu mang tính đại diện cao của giới tuyển dụng và các bên liên quan khác.
+
+### c) Phải chỉ rõ bậc trình độ cụ thể và đáp ứng chuẩn đầu ra về kiến thức, kỹ năng, mức độ tự chủ và trách nhiệm, năng lực cần thiết theo quy định cho bậc trình độ tương ứng theo Khung trình độ quốc gia Việt Nam.
+
+### d) Phải đảm bảo tính liên thông với chuẩn đầu vào của trình độ đào tạo cao hơn (nếu có), đồng thời tạo cơ hội liên thông ngang giữa các chương trình cùng trình độ đào tạo, nhất là giữa các chương trình thuộc cùng nhóm ngành hoặc cùng lĩnh vực.
+
+### e) Phải được cụ thể hóa một cách đầy đủ và rõ nét trong chuẩn đầu ra của các học phần và thành phần trong CTĐT, đồng thời được thực hiện một cách có hệ thống qua liên kết giữa các học phần và các thành phần.
+
+### f) Phải đảm bảo tính khả thi, phù hợp với khối lượng chương trình để phần lớn người học đã đáp ứng chuẩn đầu vào có khả năng hoàn thành CTĐT trong thời gian tiêu chuẩn.
+
+### 2. Mục tiêu xây dựng và công bố chuẩn đầu ra
+
+#### a) Công khai với xã hội và người học về năng lực đào tạo và cam kết chất lượng đào tạo của Học viện để người học, nhà tuyển dụng và xã hội biết, giám sát; Thực hiện cam kết của Học viện với xã hội về chất lượng đào tạo để cán bộ, giảng viên và người học nỗ lực, phấn đấu trong giảng dạy và học tập; Nâng cao hiệu quả công tác quản lý, đổi mới phương pháp giảng dạy, phương pháp kiểm tra đánh giá và đổi mới phương pháp nghiên cứu, học tập; đồng thời xác định rõ nghĩa vụ và trách nhiệm của cán bộ, giảng viên trong mọi hoạt động để đảm bảo người học đạt được chuẩn đầu ra.
+
+#### b) Công khai để người học biết các kiến thức sẽ được trang bị sau khi tốt nghiệp ở một trình độ, một ngành hoặc chuyên ngành về chuẩn năng nghề nghiệp, về kiến thức chuyên môn, kỹ năng thực hành, khả năng nhận thức và giải quyết vấn đề mà người học có thể đảm nhận sau khi tốt nghiệp.
+
+#### c) Mở rộng cơ hội hợp tác và gắn kết giữa Học viện với doanh nghiệp trong hoạt động đào tạo, chia sẻ và khai thác nguồn lực hiệu quả giữa các bên liên quan và cung cấp nguồn nhân lực đáp ứng yêu cầu của xã hội, của doanh nghiệp.
+
+### 3. Nội dung chuẩn đầu ra
+
+#### Căn cứ mục tiêu đào tạo, chuẩn đào tạo chung, yêu cầu chuyên môn của từng ngành, chuyên ngành đào tạo; trên cơ sở nghiên cứu tham khảo kinh nghiệm của nước ngoài; thực tiễn và yếu tố đặc thù của Học viện để đảm bảo chuẩn đầu ra có tính khoa học, thực tiễn và khả thi. Chuẩn đầu ra chương trình đào tạo gồm các nội dung:
+
+#### a) Tên ngành đào tạo: tiếng Việt và tiếng Anh;
+```

@@ -1,0 +1,29 @@
+```markdown
+### Điều 11. Lập và thông báo kế hoạch đào tạo
+
+Trước năm học mới, phòng Giáo vụ phối hợp với các đơn vị lập kế hoạch đào tạo năm học và thông báo rộng rãi tới toàn thể cán bộ, giảng viên và sinh viên. Kế hoạch đào tạo cho mỗi năm học bao gồm các thông tin sau:
+
+1. Kế hoạch đào tạo năm học, trong đó thể hiện rõ các mốc thời gian chủ yếu như thời gian đăng ký học tập, thời điểm bắt đầu và kết thúc mỗi học kỳ, thời gian thi học kỳ, nghỉ Tết, các ngày lễ và nghi đặc biệt, các thời gian học giáo dục quốc phòng hoặc thực tập cho mỗi khóa/ngành đào tạo.
+
+2. Danh mục các học phần dự kiến giảng dạy trong mỗi học kỳ, số lớp dự kiến tổ chức cho mỗi học phần.
+
+3. Thời khóa biểu các lớp học, công bố trước thời gian đăng ký học tập của sinh viên.
+
+4. Dạy và học trực tuyến
+
+a) Học viện sẽ tổ chức các lớp học theo phương thức trực tuyến khi đáp ứng các quy định hiện hành về công nghệ thông tin trong quản lý và tổ chức đào tạo qua mạng; có các giải pháp bảo đảm chất lượng và minh chứng về chất lượng tổ chức lớp học phương thức trực tuyến không thấp hơn chất lượng lớp học phương thức trực tiếp;
+
+b) Học phần/Môn học trong chương trình đào tạo được tổ chức dạy và học trực tuyến theo toàn bộ hoặc một phần của học phần/môn học nhưng đảm bảo tối đa không quá 30% khối lượng chương trình đào tạo được thực hiện bằng lớp học trực tuyến. Trong trường hợp thiên tai, dịch bệnh phức tạp và các trường hợp bất khả kháng khác, Học viện thực hiện theo hướng dẫn của Bộ Giáo dục và Đào tạo.
+
+### Điều 12. Đăng ký học tập
+
+1. Đăng ký học tập là quy trình bắt buộc đối với mỗi sinh viên. Sinh viên chọn đăng ký các học phần phù hợp với kế hoạch của bản thân.
+
+Trong học kỳ đầu của khóa học, sinh viên học theo thời khóa biểu do Học viện sắp xếp. Từ học kỳ thứ hai trở đi, trước khi bắt đầu mỗi học kỳ sinh viên phải đăng ký học các học phần trong học kỳ đó trên cơ sở kế hoạch, tiến trình học tập chuẩn và thời khóa biểu chung của Học viện và tùy theo khả năng, điều kiện học tập của bản thân.
+
+2. Để chuẩn bị đăng ký học tập cho mỗi học kỳ, từng sinh viên cần tìm hiểu các thông tin chi tiết về chương trình đào tạo, tiến trình học tập chuẩn, kế hoạch giảng dạy của Học viện, kiểm tra kết quả quá trình học tập của bản thân, trên cơ sở đó lên kế hoạch học tập cho mình. Sinh viên phải gặp giáo viên chủ nhiệm lớp, cố vấn học tập để được cố vấn và duyệt kế hoạch học tập. Sau đó, chủ động đăng ký tham dự các lớp học tổ chức trong học kỳ tùy theo khả năng và tiến độ học tập của mình.
+
+3. Khối lượng học tập
+
+Để đảm bảo tiến độ và chất lượng học tập, số tín chỉ đăng ký học trong mỗi học kỳ (không bao gồm các môn học giáo dục thể chất, giáo dục quốc phòng, kỹ năng mềm, cải thiện điểm) được quy định như sau:
+```

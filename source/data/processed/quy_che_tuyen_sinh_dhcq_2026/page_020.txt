@@ -1,0 +1,18 @@
+```markdown
+| TT | Mã xét tuyển | Tên chương trình đào tạo, ngành, nhóm ngành xét tuyển | Mã chương trình đào tạo, ngành, nhóm ngành | Tên chương trình đào tạo, ngành, nhóm ngành | Phương thức tuyển sinh | Năm ... (Ví dụ: 2024 nếu tuyển sinh năm 2025) | Năm ... (Ví dụ: 2023 nếu tuyển sinh năm 2025) | Ghi chú |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. |  |  |  |  |  |  |  |  |
+| 2. |  |  |  |  |  |  |  |  |
+| 3. |  |  |  |  |  |  |  |  |
+| ... |  |  |  |  |  |  |  |  |
+
+**Cán bộ tuyển sinh**<br>
+(Ghi rõ họ tên, số điện thoại liên hệ, địa chỉ email)<br>
+**THỦ TRƯỞNG ĐƠN VỊ**
+
+1. Thông tin tối thiểu, cơ sở đào tạo bổ sung các thông tin khác của CSĐT (nếu cần).
+2. Chính quy/đào tạo thường xuyên (liên thông, đã có một văn bằng...); cập nhật theo kế hoạch tuyển sinh đảm quy định về công bố thông tin tuyển sinh.
+3. Theo quy định hiện hành của Bộ trưởng Bộ GDĐT về việc công khai các thông tin về hoạt động của các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân.
+4. Phân biệt trình độ đại học và cao đẳng.
+5, 6. Theo danh mục thống kê ngành đào tạo của giáo dục đại học.
+```

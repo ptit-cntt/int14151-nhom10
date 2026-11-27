@@ -1,0 +1,28 @@
+```markdown
+# Điều 1
+
+| TT | Nội dung trình độ | Ký hiệu |
+|---|------------------|---------|
+| 1. | Trình độ Tiến sĩ | TS |
+| 2. | Trình độ Thạc sĩ | TH |
+| 3. | Trình độ Đại học | DH |
+| 4. | Chứng chỉ | CC |
+
+- Đối với bản sao văn bằng, chứng chỉ từ sổ gốc cấp cho người học được quy ước là thêm ký tự “_” + chữ cái “C” phía sau ký hiệu trình độ của bản gốc văn bằng, chứng chỉ. Cụ thể:
+
+| TT | Nội dung trình độ | Ký hiệu |
+|---|------------------|---------|
+| 1. | Trình độ Tiến sĩ | TS_C |
+| 2. | Trình độ Thạc sĩ | TH_C |
+| 3. | Trình độ Đại học | DH_C |
+
+- Đối với trường hợp người học đề nghị cấp số lượng bản sao văn bằng, chứng chỉ từ 02 bản trở lên thì số vào sổ gốc cấp bản sao được thêm số thứ tự của số bản sao văn bằng, chứng chỉ ngay sau số thứ tự bản sao, cách nhau bằng ký tự “-”.
+
+5. Ví dụ đầy đủ:
+
+a. Bản gốc văn bằng đại học đầu tiên trong năm 2026 cấp cho người học có số vào sổ cấp văn bằng như sau: P.0001/2026/DH.
+
+b. Bản sao văn bằng đại học đầu tiên trong năm 2026 cấp cho người học có số vào sổ cấp bản sao văn bằng như sau: P.0001/2026/DH_C.
+
+c. Bản sao văn bằng đại học cấp cho người học với số lượng 02 bản sao có số vào sổ cấp bản sao văn bằng như sau: P.0001-01/2026/DH_C và P.0001-02/2026/DH_C.
+```

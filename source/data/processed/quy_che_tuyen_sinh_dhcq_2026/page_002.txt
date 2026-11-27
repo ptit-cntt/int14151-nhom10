@@ -1,0 +1,28 @@
+```markdown
+# QUY CHẾ TUYỂN SINH ĐẠI HỌC
+
+(Kèm theo Quyết định số 426/QĐ-HV ngày 05 tháng 03 năm 2026 của Giám đốc Học viện)
+
+## Chương I
+### QUY ĐỊNH CHUNG
+
+#### Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
+
+1. Quy chế này quy định nguồn tuyển, chính sách ưu tiên, ngưỡng bảo đảm chất lượng đầu vào, phương thức tuyển sinh; quy trình, nguyên tắc, yêu cầu; đăng ký xét tuyển, xét tuyển bổ sung; trúng tuyển, xác nhận nhập học, bảo lưu kết quả trúng tuyển; quyền hạn và trách nhiệm của các bên liên quan trong công tác tuyển sinh đại học chính quy, đào tạo thường xuyên của Học viện Công nghệ Bưu chính Viễn thông (gọi tắt là Học viện).
+
+2. Quy chế này áp dụng cho các đơn vị, cá nhân có liên quan trong công tác tuyển sinh đại học chính quy, đào tạo thường xuyên của Học viện.
+
+#### Điều 2. Giải thích từ ngữ
+
+Trong văn bản này, các từ ngữ dưới đây được hiểu như sau:
+
+1. Phạm vi tuyển sinh là các chương trình, ngành, nhóm ngành (sau đây gọi chung là chương trình đào tạo) và hình thức đào tạo được tổ chức tuyển sinh trong một đợt, hoặc theo một phương thức tuyển sinh nhất định.
+
+2. Cổng thông tin tuyển sinh của Bộ Giáo dục và Đào tạo (Bộ GD&ĐT) là giao diện trang điện tử (website) của Hệ thống hỗ trợ tuyển sinh chung; là một phần của cơ sở dữ liệu ngành về giáo dục đại học.
+
+3. Hệ thống hỗ trợ tuyển sinh chung của Bộ GD&ĐT là hệ thống phần mềm hỗ trợ đăng ký nguyện vọng xét tuyển, trao đổi dữ liệu, xử lý nguyện vọng và quản lý dữ liệu trúng tuyển, nhập học của các cơ sở đào tạo.
+
+4. Hệ thống tuyển sinh trực tuyến của Học viện là hệ thống phần mềm hỗ trợ đăng ký thông tin tuyển sinh, trao đổi dữ liệu, xử lý thông tin và quản lý dữ liệu trúng tuyển, nhập học theo các phương thức xét tuyển của Học viện.
+
+5. Mã trường trong tuyển sinh là một mã quy ước gồm 03 ký tự chữ hoặc số thống nhất toàn quốc dùng để định danh tuyển sinh một cơ sở đào tạo; phân hiệu hoặc đơn vị đào tạo thuộc, trực thuộc cơ sở đào tạo có bộ máy quản lý được lập mã tuyển sinh riêng. Mã trường của Học viện (Trụ sở chính tại Hà Nội) là BVH và của Cơ sở đào tạo phía Nam là BVS.
+```

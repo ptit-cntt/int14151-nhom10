@@ -1,0 +1,32 @@
+```markdown
+PHỤ LỤC 2: BẢNG QUY ĐỔI CHUYỂN ĐIỂM CHI TIẾT TRÌNH ĐỘ, NĂNG LỰC TIẾNG ANH
+(Kèm theo Quyết định số 734/QĐ-HV ngày 05 tháng 10 năm 2020 của Giám đốc Học viện)
+
+| Bậc (KNLNVN) | Trình độ | Khung tham chiếu Châu Âu (CEFR) | Bài thi Aptis General của British Council (điểm * /200) | Bài thi Jetset của Pearson (điểm * /200) | Các bài thi TA Cơ bản của Cambridge (điểm * /230) | Các bài thi TA Hướng nghiệp | Các bài thi TA Học thuật | Điểm quy đổi, chuyển điểm các học phần TA |
+|--------------|----------|--------------------------------|----------------------------------------------------------|---------------------------------------------|---------------------------------------------------|-----------------------------|-----------------------------|---------------------------------------------|
+| 6           | Cao cấp  | C2                              | Aptis C                                                  | Jetset Level 6                             | CPE (200-230)                                    | CAE (180-199)               | BEC Higher (180-199)         | TOEIC (điểm * /990)            |
+| 5           | Trung cấp | B2                              | Aptis B2                                                 | Jetset Level 5                             | CPE (180-199)                                    | CAE (180-199)               | BEC Higher (180-199)         | TOEIC (điểm * /990)            |
+| 4C          | B1       | B1                              | Aptis B1                                                 | Jetset Level 4                             | CPE (160-179)                                    | CAE (160-179)               | BEC Higher (160-179)         | TOEIC (điểm * /990)            |
+| 4B          | B2       | B2                              | Aptis B2                                                 | Jetset Level 5                             | CPE (152-159)                                    | CAE (152-159)               | BEC Vantage (160-179)        | TOEIC (điểm * /990)            |
+| 4A          | B2       | B2                              | Aptis B2                                                 | Jetset Level 5                             | CPE (152-159)                                    | CAE (152-159)               | BEC Vantage (160-179)        | TOEIC (điểm * /990)            |
+| 3B          | B1       | B1                              | Aptis B1                                                 | Jetset Level 4                             | FCE (152-159)                                    | PET (152-159)                | BEC Preliminary (140-152)     | TOEIC (điểm * /990)            |
+| 3A          | B2       | B2                              | Aptis B2                                                 | Jetset Level 5                             | FCE (140-152)                                    | PET (140-152)                | BEC Preliminary (140-152)     | TOEIC (điểm * /990)            |
+| 2B          | A2       | A2                              | Aptis A2                                                 | Jetset Level 4                             | FCE (120-139)                                    | PET (120-139)                | KET (100-120)                 | TOEIC (điểm * /990)            |
+| 2A          | A2       | A2                              | Aptis A2                                                 | Jetset Level 4                             | FCE (120-139)                                    | PET (120-139)                | KET (100-120)                 | TOEIC (điểm * /990)            |
+| 1           | A1       | A1                              | Aptis A1                                                 | Jetset Level 3                             | FCE (100-119)                                    | PET (100-119)                | KET (100-119)                 | TOEIC (điểm * /990)            |
+
+* Điểm tối thiểu cần đạt được. Điểm TOEIC phải có đủ hai cột điểm, tương ứng với 4 kỹ năng.
+
+KET: Key English Test
+PET: B1 Preliminary
+FCE: B2 First for Schools
+CAE: C1 Advanced
+CPE: C2 Proficiency
+
+TOEIC: Test of English for International Communication
+BULATS: Business Language Testing Service
+IELTS: International English Language Testing Service
+TOEFL: Test of English as a Foreign Language
+TOEFL iBT: TOEFL iBT (điểm * /120)
+TOEFL ITP: TOEFL ITP (điểm * /777)
+```

@@ -1,0 +1,33 @@
+```markdown
+**Chương 1. Quy trình xây dựng chương trình đào tạo**
+
+**Điều 11. Các bước xây dựng chương trình đào tạo (CTĐT)**
+
+a) Bước 1. Thiết kế phiếu điều tra CTĐT phù hợp với các đối tượng được hỏi và những thông tin cần thiết, xây dựng kế hoạch điều tra khảo sát, xác định đối tượng và thời gian khảo sát, tiến hành điều tra thử và điều chỉnh phiếu điều tra. Tiến hành điều tra khảo sát thu thập thông tin từ các đối tượng; đối tượng điều tra là các bên liên quan quy định tại khoản 14 Điều 2 của Quy định này, trong đó đối tượng sinh viên bao gồm: cựu sinh viên, sinh viên năm thứ nhất và sinh viên năm cuối.
+
+b) Bước 2. Thực hiện điều tra khảo sát thu thập thông tin từ các đối tượng; đối tượng điều tra là các bên liên quan quy định tại khoản 14 Điều 2 của Quy định này, trong đó đối tượng sinh viên bao gồm: cựu sinh viên, sinh viên năm thứ nhất và sinh viên năm cuối.
+
+c) Bước 3. Tổng hợp và xử lý số liệu thu được (sử dụng phần mềm xử lý dữ liệu khảo sát chuyên dụng). Đối với dữ liệu định lượng cần lập bảng biểu và xử lý kết quả; thực hiện các thống kê mô tả, tần suất và tính toán độ tin cậy của các câu trả lời và xử lý thông tin. Đối với các dữ liệu định tính cần đọc tất cả các câu trả lời; sắp xếp thành những nhóm tương đồng; phân loại nhóm theo tiêu chí; xác định các câu trả lời điển hình hoặc mối liên hệ của các câu trả lời trong mỗi nhóm. Từ thông tin thu được, Hội đồng xây dựng CTĐT bổ sung, hoàn thiện dự thảo CTĐT cho ngành đào tạo (Dự thảo CTĐT).
+
+d) Bước 4. Thiết kế phiếu điều tra CTĐT phù hợp với các đối tượng được hỏi và những thông tin cần thiết. Tiến hành điều tra thử và điều chỉnh phiếu điều tra.
+
+e) Bước 5. Thực hiện điều tra khảo sát thu thập thông tin từ các đối tượng; đối tượng điều tra là các bên liên quan quy định tại khoản 14 Điều 2 của Quy định này, trong đó đối tượng sinh viên bao gồm: cựu sinh viên, sinh viên năm thứ nhất và sinh viên năm cuối.
+
+f) Bước 6. Tổng hợp và xử lý số liệu thu được (sử dụng phần mềm xử lý dữ liệu khảo sát chuyên dụng). Đối với dữ liệu định lượng cần lập bảng biểu và xử lý kết quả; thực hiện các thống kê mô tả, tần suất và tính toán độ tin cậy của các câu trả lời và xử lý thông tin. Đối với các dữ liệu định tính cần đọc tất cả các câu trả lời; sắp xếp thành những nhóm tương đồng; phân loại nhóm theo tiêu chí; xác định các câu trả lời điển hình hoặc mối liên hệ của các câu trả lời trong mỗi nhóm. Từ thông tin thu được, Hội đồng xây dựng CTĐT bổ sung, hoàn thiện dự thảo CTĐT cho ngành đào tạo (Dự thảo CTĐT).
+
+g) Bước 7. Hội đồng xây dựng CTĐT lấy ý kiến đóng góp từ các bên liên quan, nhà khoa học, chuyên gia...; đối chiếu với bộ tiêu chí kiểm định chương trình đào tạo (Việt Nam, Khu vực và Thế giới) để hoàn thiện CTĐT phù hợp với vị trí công việc của ngành đào tạo; tóm tắt CTĐT theo hệ thống và xây dựng ma trận đối chiếu CTĐT với mục tiêu đào tạo của chương trình đào tạo.
+
+h) Bước 8. Học viện tổ chức hội thảo lấy ý kiến đóng góp rộng rãi thêm để hoàn thành Bản chuẩn đầu ra của ngành đào tạo và thông qua Hội đồng khoa học và đào tạo.
+
+i) Bước 9. Tiếp thu ý kiến đóng góp và hoàn thiện văn bản chuẩn đầu ra. Giám đốc Học viện ký công bố chuẩn đầu ra của ngành đào tạo. Chuẩn đầu ra được đăng trên website, sổ tay sinh viên, tờ rơi để công khai với người học và xã hội.
+
+**Điều 12. Các bước xây dựng chương trình đào tạo (CTĐT)**
+
+Việc khảo sát để thu thập thông tin về chương trình đào tạo từ các bên liên quan được tiến hành đồng thời với việc khảo sát để xây dựng chuẩn đầu ra nhưng với nội dung và mẫu phiếu phù hợp.
+
+a) Bước 1. Giám đốc Học viện quyết định thành lập Hội đồng xây dựng chương trình đào tạo theo yêu cầu và quy định tại khoản 1, khoản 2 Điều 10 của Quy định này.
+
+b) Bước 2. Hội đồng xây dựng CTĐT nghiên cứu các chương trình đào tạo hiện hành của ngành (trong nước và nước ngoài), đề xuất các ý kiến tham khảo chuyên gia, dựa vào chuẩn đầu ra để dự kiến khung chương trình đào tạo với các khối kiến thức, các modul các môn học hoặc học phần trong từng khối kiến thức và mối liên hệ giữa các môn học hoặc học phần; đề xuất Dự thảo chương trình đào tạo lần 1.
+
+c) Bước 3. Thiết kế phiếu điều tra CTĐT phù hợp với các đối tượng được hỏi và những thông tin cần thiết, xây dựng kế hoạch điều tra khảo sát, xác định đối tượng và thời gian khảo sát, tiến hành điều tra thử và điều chỉnh phiếu điều tra. Tiến hành điều tra khảo
+```

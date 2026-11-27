@@ -1,0 +1,14 @@
+```markdown
+# Điều 33. Quyền và trách nhiệm của cán bộ quản lý, cán bộ hỗ trợ, cố vấn học tập
+
+## 1. Cán bộ quản trị hệ thống
+a) Phải am hiểu các hệ thống ứng dụng công nghệ thông tin liên quan đến đào tạo qua mạng; được hướng dẫn, chuyển giao công nghệ để quản trị, vận hành hệ thống công nghệ thông tin đảm bảo hoạt động ổn định;
+b) Có trách nhiệm tạo lập khóa học, phân quyền cho giảng viên, cấp phát tài khoản cho sinh viên và phối hợp với giảng viên để hướng dẫn sinh viên đăng ký học tại hệ thống ĐTTT ngay trong tuần đầu tiên của kỳ học;
+c) Hỗ trợ, tư vấn cho sinh viên, cung cấp các thông tin liên quan đến khóa học, giải đáp thắc mắc của sinh viên liên quan đến vấn đề kỹ thuật, nhắc nhở sinh viên các thời hạn hoàn thành nhiệm vụ và kiểm soát các thông tin sinh viên đưa lên hệ thống ĐTTT;
+d) Có quyền đưa ra khỏi hệ thống các nội dung, thông tin trái quy định và không phù hợp với mục đích của hệ thống ĐTTT mà không cần thông báo cho các thành viên.
+
+## 2. Cán bộ quản lý lớp, hỗ trợ, cố vấn học tập
+a) Thường xuyên tư vấn cho sinh viên về kiến thức, kỹ năng về học tập từ xa; quy trình kiểm tra, đánh giá và các yêu cầu cho việc hoàn thành từng học phần và CTĐT;
+b) Hướng dẫn sinh viên xây dựng kế hoạch tự học tập, lựa chọn môn học trong chương trình đào tạo của ngành học, phương pháp học tập, nghiên cứu phù hợp với điều kiện học tập;
+c) Quản lý, theo dõi, nắm tình hình thực hiện kế hoạch học tập, tinh thần, thái độ của sinh viên, xử lý tình huống khi có sự việc xảy ra; giải đáp những thắc mắc của sinh viên
+```

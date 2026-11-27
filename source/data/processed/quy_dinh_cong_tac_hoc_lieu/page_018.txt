@@ -1,0 +1,9 @@
+```markdown
+Chủ biên báo cáo tóm tắt nội dung học liệu biên soạn.
+
+- Ý kiến nhận xét của các phản biện.
+- Chủ biên trả lời và giải thích các ý kiến phản biện.
+- Hội đồng và các đại biểu cùng chủ biên trao đổi về nội dung học liệu:
+
+Chủ biên tiếp thu các đóng góp và giải đáp các câu hỏi, nhận xét của các phản biện, các uỷ viên Hội đồng và các đại biểu.
+```

@@ -1,0 +1,27 @@
+```markdown
+### Điều 9. Đăng ký nhập học
+
+1. Sinh viên nhập học và nộp đầy đủ hồ sơ theo quy định của Quy chế tuyển sinh hiện hành và hướng dẫn nhập học trên Giấy báo trúng tuyển của Học viện.
+
+2. Mọi thủ tục đăng ký nhập học phải được hoàn thành trong thời hạn theo quy định tại Quy chế tuyển sinh hiện hành.
+
+3. Sau khi làm thủ tục nhập học, sinh viên được phòng Giáo vụ cung cấp đầy đủ các thông tin: mã sinh viên, nội dung và kế hoạch học tập của các chương trình đào tạo, quy chế đào tạo, nghĩa vụ và quyền lợi của sinh viên.
+
+4. Mỗi sinh viên được cấp một mã số sinh viên và tài khoản để đăng nhập hệ thống phần mềm đăng ký học tập, quản lý kết quả học tập của mình. Các đơn vị liên quan sử dụng thống nhất mã sinh viên này.
+
+5. Phòng Giáo vụ có trách nhiệm làm thẻ cho sinh viên trong thời gian 04 tuần đầu của khóa đào tạo.
+
+### Điều 10. Tổ chức lớp học
+
+1. Lớp khóa học
+
+a) Lớp khóa học được tổ chức cho những sinh viên trúng tuyển vào học cùng khóa học và cùng ngành hoặc chuyên ngành, được ổn định từ đầu đến cuối khóa học nhằm quản lý sinh viên, duy trì các hoạt động đoàn thể, các phong trào thi đua, các hoạt động chính trị - xã hội, văn hóa, thể thao trong quá trình học tập;
+
+b) Mỗi ngành, chuyên ngành trong cùng một khóa đào tạo có thể có một hoặc nhiều lớp;
+
+c) Lớp khóa học được gọi tên theo ngành và năm nhập học của sinh viên, được mã hóa theo quy định của Học viện;
+
+d) Mỗi lớp khóa học có giáo viên chủ nhiệm do Khoa phụ trách ngành đào tạo phân công và được Giám đốc Học viện quyết định phê duyệt (thông qua phòng Chính trị và Công tác sinh viên);
+
+e) Trước khi bắt đầu khóa học, Phòng Chính trị và Công tác sinh viên (CT&CTSV) chỉ định Ban cán sự lớp gồm có 02 thành viên: 01 Lớp trưởng và 01 Lớp phó; những năm tiếp theo sau đó, tập thể sinh viên của lớp sẽ bầu Ban cán sự lớp;
+```

@@ -1,0 +1,35 @@
+```markdown
+## Điều 19. Nhiệm vụ của giảng viên
+
+a) Nắm vững quy chế đào tạo, các quy định và hướng dẫn của Học viện về công tác đào tạo;
+
+b) Chuẩn bị bài giảng nghiêm túc, giảng dạy theo đúng đề cương chi tiết học phần đã được phê duyệt;
+
+c) Giảng dạy, kiểm tra, đánh giá môn học một cách khách quan, chính xác theo đúng đề cương chi tiết học phần và kế hoạch giảng dạy, thời khóa biểu đã được ban hành;
+
+d) Thường xuyên đổi mới phương pháp giảng dạy, kiểm tra đánh giá để đảm bảo truyền thụ cho sinh viên phương pháp luận, phát triển năng lực nhận thức, năng lực sáng tạo, kỹ năng nghề nghiệp và kỹ năng mềm; rèn luyện cho sinh viên phương pháp tự học, tư duy sáng tạo và đạo đức nghề nghiệp;
+
+e) Tham gia quản lý giờ học của sinh viên trên lớp, trong phòng thí nghiệm, thực hành và hướng dẫn sinh viên tự học, tự nghiên cứu, bao gồm:
+
+- Xác định và giao các vấn đề, nội dung, yêu cầu đề sinh viên hoặc nhóm sinh viên chuẩn bị trước khi nghe giảng và thảo luận trên lớp, thực hành, thí nghiệm; Xác định và giao các nhiệm vụ tự học, tự nghiên cứu cho sinh viên hoặc nhóm sinh viên;
+
+- Hướng dẫn, nhận xét sinh viên thảo luận, làm thực hành, thực tập, thí nghiệm. Cung cấp hoặc giới thiệu địa chỉ tìm tài liệu tham khảo cho sinh viên đọc và nghiên cứu;
+
+- Theo dõi và kiểm tra đánh giá sinh viên nghe giảng, thảo luận trên lớp, thực hành, thực tập, thí nghiệm, làm việc theo nhóm, tự học, tự nghiên cứu để tích hợp vào kết quả đánh giá cuối cùng của môn học. Biên soạn đề kiểm tra và các tiêu chí đánh giá môn học;
+
+f) Tham gia xây dựng chương trình đào tạo, xây dựng đề cương môn học, giáo trình, bài giảng, tài liệu phục vụ dạy – học;
+
+g) Nghiên cứu khoa học, vận dụng kết quả nghiên cứu vào giảng dạy và ứng dụng thực tiễn; tham gia hướng dẫn sinh viên nghiên cứu khoa học theo kế hoạch hàng năm;
+
+h) Ra đề thi, chấm thi và trả bài thi theo đúng thời hạn quy định;
+
+k) Thực hiện các nhiệm vụ khác theo quy định hiện hành của Học viện về nhiệm vụ của giảng viên.
+
+## Điều 20. Nghĩa vụ của sinh viên
+
+1. Tìm hiểu và nghiên cứu để nắm vững chương trình đào tạo, ngành đào tạo, kế hoạch học tập mỗi học kỳ và những quy định, chế độ liên quan của Học viện. Sinh viên liên lạc với cố vấn học tập, văn phòng khoa, bộ môn và các phòng chức năng để được hướng dẫn, giúp đỡ và tư vấn;
+
+2. Sinh viên phải chủ động xây dựng kế hoạch học tập cá nhân của toàn khóa học, từng năm và từng học kỳ theo yêu cầu của chương trình đào tạo và quy định của Học viện, phù hợp với năng lực và nguyện vọng cá nhân;
+
+3. Thường xuyên theo dõi các thông báo trên hệ thống quản lý đào tạo, đọc kỹ các tài liệu hướng dẫn mỗi học kỳ để thực hiện các công việc học tập theo đúng trình tự và đúng thời hạn;
+```

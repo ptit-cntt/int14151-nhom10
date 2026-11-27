@@ -1,0 +1,13 @@
+| TT | Mã xét tuyển | Tên chương trình, ngành, nhóm ngành xét tuyển | Mã chương trình, ngành, nhóm ngành | Tên chương trình, ngành, nhóm ngành | Số lượng tuyển sinh | Phương thức tuyển sinh | Ghi chú |
+|---|-------------|---------------------------------------------|------------------------------------|------------------------------------|-------------------|------------------------|---------|
+| 1. | | | | | | - Phương thức 1 (Tổ hợp...) - Phương thức 2... - Phương thức 3... | |
+| 2. | | | | | | | |
+| 3. | | | | | | | |
+| ... | | | | | | | |
+| | | | | | | | |
+
+**Cán bộ tuyển sinh**
+
+(Ghi rõ họ tên, số điện thoại liên hệ, địa chỉ email) **THỦ TRƯỞNG ĐƠN VỊ**
+
+...ngày... tháng ...năm...

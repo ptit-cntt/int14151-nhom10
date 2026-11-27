@@ -1,0 +1,25 @@
+```markdown
+c) Khối kiến thức giáo dục kỹ năng và tổ chất cá nhân gồm các môn học về kỹ năng mềm nhằm trang bị cho sinh viên các kỹ năng và phẩm chất cá nhân về giao tiếp, làm việc nhóm; kỹ năng phân tích và giải quyết vấn đề; tư duy, thái độ về đạo đức và học tập.
+
+6. Chương trình đào tạo được thiết kế gắn với một ngành (kiểu đơn ngành) hoặc với một vài ngành (kiểu song ngành hoặc ngành chính – ngành phụ), tổng khối lượng chương trình toàn khóa (không tính các môn học Giáo dục quốc phòng, Giáo dục thể chất và các môn học yêu cầu cấp chứng chỉ riêng) có khối lượng học tập tối thiểu cụ thể như sau:
+
+a) Chương trình đào tạo đại học cấp văn bằng Cử nhân: tối thiểu 120 tín chỉ;
+
+b) Chương trình đào tạo đại học cấp văn bằng Kỹ sư: tối thiểu 150 tín chỉ;
+
+c) Chương trình đào tạo thiết kế theo kiểu song ngành phải cộng thêm 30 tín chỉ, đối với chương trình đào tạo kiểu ngành chính – ngành phụ phải cộng thêm 15 tín chỉ so với chương trình đào tạo đơn ngành tương ứng;
+
+6. Chương trình đào tạo bao gồm các nhóm học phần bắt buộc và học phần tự chọn
+
+a) Nhóm học phần bắt buộc: Sinh viên phải hoàn thành tất cả học phần trong danh mục của chương trình. Khối lượng Nhóm học phần bắt buộc trong chương trình đào tạo chiếm từ 80 – 90% tổng khối lượng toàn khóa.
+
+b) Nhóm học phần tự chọn: Sinh viên tự chọn tự do hoặc tự chọn có định hướng một số các học phần trong danh mục của chương trình. Các học phần tự chọn có thể được xếp theo nhóm và gắn với từng lĩnh vực chuyên ngành. Khối lượng Nhóm học phần tự chọn trong chương trình đào tạo chiếm 10 – 20% tổng khối lượng toàn khóa.
+
+7. Chương trình đào tạo có thể được điều chỉnh và áp dụng cho từng khóa tuyển sinh; sinh viên nhập học khóa nào sẽ được áp dụng chương trình đào tạo của khóa đó. Sinh viên học chậm tiến độ có thể đăng ký học các học phần và được xét công nhận tốt nghiệp theo chương trình đào tạo của các khóa sau.
+
+8. Tiến trình học tập chuẩn cho sinh viên một ngành/chuyên ngành được xây dựng một cách tối ưu dựa trên logic kiến thức của chương trình đào tạo, phù hợp với đa số sinh viên theo ngành/chuyên ngành tương ứng. Tiến trình học tập thể hiện các học phần sinh viên nên dự học trong mỗi học kỳ chính, có ý nghĩa định hướng cho sinh viên trong việc lập kế hoạch học tập cá nhân. Sinh viên theo đúng tiến trình học tập chuẩn sẽ gặp thuận lợi nhất trong quá trình đăng ký học tập và tốt nghiệp ra trường đúng thời gian thiết kế. Tùy theo năng lực và điều kiện cá nhân, sinh viên cũng có thể lập và điều chỉnh tiến độ học tập cho riêng mình dựa vào tiến trình học tập chuẩn bằng cách bỏ bớt hoặc bổ sung một số học phần (học lại hoặc học vượt trước) với việc tuân thủ các điều kiện ràng buộc.
+
+9. Thời gian theo kế hoạch học tập chuẩn toàn khóa đối với hình thức đào tạo vừa làm vừa học dài hơn tối thiểu 20% so với hình thức đào tạo chính quy của cùng chương trình đào tạo.
+
+10. Đề cương chi tiết của từng học phần phải thể hiện rõ khối lượng học tập, điều kiện tham dự học phần; mục tiêu và chuẩn đầu ra môn học; cách thức đánh giá học phần; nội dung và kế hoạch học tập; danh mục học liệu yêu cầu.
+```

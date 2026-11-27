@@ -1,0 +1,21 @@
+```markdown
+# MỤC LỤC
+
+| Contents | Chương I | QUY ĐỊNH CHUNG | Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng | 1 |
+| --- | --- | --- | --- | --- |
+|  | Chương II | CHƯƠNG TRÌNH ĐÀO TẠO | Điều 3. Các thành phần của chương trình đào tạo | 2 |
+|  |  |  | Điều 4. Yêu cầu đối với mục tiêu của chương trình đào tạo | 3 |
+|  |  |  | Điều 5. Chuẩn đầu ra của chương trình đào tạo | 3 |
+|  |  |  | Điều 6. Chuẩn đầu vào của chương trình đào tạo | 7 |
+|  |  |  | Điều 7. Khối lượng học tập | 8 |
+|  |  |  | Điều 8. Cấu trúc và nội dung chương trình đào tạo | 8 |
+|  |  |  | Điều 9. Phương pháp giảng dạy và đánh giá kết quả học tập | 9 |
+|  | Chương III | XÂY DỰNG, THẨM ĐỊNH VÀ BAN HÀNH CHUẨN ĐẦU RA, CHƯƠNG TRÌNH ĐÀO TẠO | Điều 10. Tổ chức xây dựng chuẩn đầu ra và chương trình đào tạo | 10 |
+|  |  |  | Điều 11. Các bước xây dựng chuẩn đầu ra (CĐR) | 11 |
+|  |  |  | Điều 12. Các bước xây dựng chương trình đào tạo (CTĐT) | 12 |
+|  |  |  | Điều 13. Thẩm định và ban hành chương trình đào tạo | 13 |
+|  |  |  | Điều 14. Đánh giá, cải tiến chất lượng chương trình đào tạo | 14 |
+|  | Chương IV | LƯU TRỮ VÀ TỔ CHỨC THỰC HIỆN | Điều 15. Lưu trữ hồ sơ | 14 |
+|  |  |  | Điều 16. Công khai thông tin về chương trình đào tạo | 15 |
+|  |  |  | Điều 17. Tổ chức thực hiện | 15 |
+```

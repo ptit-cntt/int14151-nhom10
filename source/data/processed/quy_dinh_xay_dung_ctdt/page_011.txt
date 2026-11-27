@@ -1,0 +1,26 @@
+```markdown
+# Yêu cầu về kiến thức:
+- Kiến thức tiên tiến, chuyên sâu ở vị trí hàng đầu của một lĩnh vực khoa học;
+- Kiến thức cốt lõi, nền tảng thuộc lĩnh vực của chuyên ngành đào tạo;
+- Kiến thức về tổ chức nghiên cứu khoa học và phát triển công nghệ mới;
+- Kiến thức về quản trị tổ chức.
+
+# Yêu cầu về kỹ năng:
+- Kỹ năng làm chủ các lý thuyết khoa học, phương pháp, công cụ phục vụ nghiên cứu và phát triển;
+- Kỹ năng tổng hợp, làm giàu và bổ sung tri thức chuyên môn;
+- Kỹ năng suy luận, phân tích các vấn đề khoa học và đưa ra những xử lý một cách sáng tạo, độc đáo;
+- Kỹ năng quản lý, điều hành chuyên môn trong nghiên cứu và phát triển.
+
+# Yêu cầu về mức tự chủ và trách nhiệm:
+- Nghiên cứu, sáng tạo tri thức mới;
+- Đưa ra các ý tưởng, kiến thức mới trong những hoàn cảnh phức tạp và khác nhau;
+- Thích ứng, tự định và dẫn dắt những người khác;
+- Phán quyết, ra quyết định mang tính chuyên gia;
+- Quản lý nghiên cứu và có trách nhiệm cao trong việc học tập để phát triển tri thức chuyên nghiệp, kinh nghiệm, sáng tạo ra ý tưởng mới và quá trình mới.
+
+### Điều 6. Chuẩn đầu vào của chương trình đào tạo
+1. Chuẩn đầu vào của chương trình đào tạo phải xác định rõ những yêu cầu tối thiểu về trình độ, năng lực, kinh nghiệm phù hợp với từng trình độ, ngành và định hướng đào tạo mà người học cần đáp ứng để có thể học tập thành công và hoàn thành chương trình đào tạo.
+2. Chuẩn đầu vào của chương trình đào tạo đại học và chương trình đào tạo chuyên sâu đặc thù trình độ bậc 7 (Kỹ sư): Người học phải tốt nghiệp trung học phổ thông hoặc trình độ tương đương.
+3. Chuẩn đầu vào của chương trình đào tạo thạc sĩ: Người học phải tốt nghiệp đại học (hoặc trình độ tương đương trở lên) ngành phù hợp; có trình độ tiếng Anh bậc 3 theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam hoặc tương đương. Đối với chương trình đào tạo thạc sĩ theo định hướng nghiên cứu, người học phải tốt nghiệp đại học hạng khá trở lên hoặc có công bố khoa học liên quan đến lĩnh vực sẽ học tập.
+4. Chuẩn đầu vào của chương trình đào tạo tiến sĩ: Người học phải tốt nghiệp thạc sĩ hoặc chương trình đào tạo chuyên sâu đặc thù trình độ bậc 7 ngành phù hợp hoặc tốt nghiệp hạng giỏi trình độ đại học (hoặc trình độ tương đương trở lên) ngành phù hợp; có trình độ ngoại ngữ bậc 4 theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam (hoặc trình độ tương đương trở lên); có năng lực, kinh nghiệm nghiên cứu.
+```

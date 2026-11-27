@@ -1,0 +1,22 @@
+```markdown
+# CÁC TỪ VIẾT TẮT
+
+- Bộ GD&ĐT: Bộ Giáo dục và Đào tạo
+- VP: Văn phòng
+- GV: Phòng Giáo vụ
+- CT&CTSV: Phòng Chính trị và Công tác sinh viên
+- ĐT: Phòng Đào tạo
+- KT&ĐBCLGD: Trung tâm Khảo thí và Đảm bảo chất lượng giáo dục
+- CVHT: Cố vấn học tập
+- GDĐC: Kiến thức giáo dục đại cương
+- GDCN: Kiến thức giáo dục chuyên nghiệp
+- TC: Tín chỉ
+- HP: Học phần
+- LT: Lý thuyết
+- BT: Bài tập, thảo luận
+- TN: Thực hành/Thí nghiệm
+- TTCS: Thực tập cơ sở
+- TTTN: Thực tập tốt nghiệp
+- ĐAMH: Đề án môn học
+- ĐATN/KLTN: Đồ án hoặc khóa luận tốt nghiệp
+```

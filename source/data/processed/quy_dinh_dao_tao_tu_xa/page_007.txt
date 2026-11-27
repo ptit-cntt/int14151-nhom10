@@ -1,0 +1,18 @@
+```markdown
+| Chương | Điều | Khoản | Văn bản |
+|---|---|---|---|
+| 2. | 2. Nghỉ học tạm thời dài hạn: | a) Được điều động vào lực lượng vũ trang; | Sinh viên được nghỉ học tạm thời dài hạn (thời gian từ 02 tuần trở lên) với một trong các điều kiện sau: |
+| 2. | 2. Nghỉ học tạm thời dài hạn: | b) Bị ốm hoặc tai nạn buộc phải điều trị trong thời gian dài, có xác nhận của bệnh viện cấp huyện trở lên hoặc của cơ quan y tế tương đương; | Trường hợp nghỉ học tạm thời vì nhu cầu cá nhân chỉ áp dụng đối với sinh viên đã học ít nhất 01 học kỳ và phải đạt điểm trung bình chung tích lũy các học phần tính từ đầu khóa học không dưới 2,0; |
+| 2. | 2. Nghỉ học tạm thời dài hạn: | c) Nghi học vì nhu cầu cá nhân: | Thời gian nghỉ học tạm thời vì nhu cầu cá nhân không quá 02 học kỳ cho một lần xin nghỉ và được tính vào thời gian tối đa được phép học quy định cho khóa đào tạo; |
+| 2. | 2. Nghỉ học tạm thời dài hạn: | d) Sinh viên nghỉ học tạm thời dài hạn phải gửi đơn xin nghỉ học tạm thời và bảo lưu kết quả đã tích lũy tới Đơn vị QL ĐTTX chậm nhất là 03 tuần kể từ khi kỳ học bắt đầu. Đơn vị QL ĐTTX xem xét điều kiện theo quy định và trình Giám đốc Học viện quyết định cho phép sinh viên được nghỉ học tạm thời và bảo lưu kết quả học tập đã tích lũy. |
+| 3. | 3. Tiếp nhận trở lại học tập | a) Sinh viên nghỉ học tạm thời dài hạn khi muốn trở lại học tiếp phải có đơn xin được học tiếp gửi Đơn vị QL ĐTTX ít nhất 03 tuần trước khi bắt đầu kỳ học; | |
+| 3. | 3. Tiếp nhận trở lại học tập | b) Đơn vị QL ĐTTX xem xét và trình Giám đốc Học viện ký quyết định tiếp nhận sinh viên quay trở lại học tập, thời gian ít nhất 01 tuần trước khi bắt đầu học kỳ; | |
+| 3. | 3. Tiếp nhận trở lại học tập | c) Đối với trường hợp tại điểm a, khoản 2, Điều này, sinh viên phải nộp kèm theo giấy xác nhận đã hoàn thành nhiệm vụ; đối với các trường hợp còn lại, đơn xin quay trở lại học tiếp phải có xác nhận của chính quyền địa phương nơi sinh viên đăng ký hộ khẩu thường trú; | |
+| 3. | 3. Tiếp nhận trở lại học tập | d) Quá thời hạn ghi trong quyết định tạm thời nghỉ học, sinh viên không đến làm thủ tục xin học tiếp, Học viện sẽ xóa tên khỏi danh sách sinh viên.; | |
+| 3. | 3. Tiếp nhận trở lại học tập | d) Trường hợp đặc biệt do Giám đốc Học viện xem xét quyết định. | |
+| 4. | 4. Xin thôi học | a) Khi sinh viên xin thôi học, Học viện sẽ ra quyết định thôi học và xóa tên khỏi danh sách sinh viên; | |
+| 4. | 4. Xin thôi học | b) Sinh viên xin thôi học phải làm thủ tục theo hướng dẫn của đơn vị QL ĐTTX và hoàn thành các thủ tục khác theo quy định của Học viện. | |
+| Điều 12. | 12. Học đồng thời hai chương trình | 1. Học đồng thời hai chương trình dành cho sinh viên đại học hệ từ xa có nhu cầu đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng. | |
+| Điều 12. | 12. Học đồng thời hai chương trình | 2. Điều kiện để học đồng thời hai chương trình: | |
+| Điều 12. | 12. Học đồng thời hai chương trình | a) Ngành đào tạo ở chương trình thứ hai phải khác ngành đào tạo ở chương trình thứ nhất; | |
+```

@@ -1,0 +1,18 @@
+Phụ lục XI
+SỐ HIỆU VĂN BẰNG, CHỨNG CHỈ
+(Kèm theo Quyết định số 1991/QĐ-HV ngày 13 tháng 7 năm 2026 của Giám đốc Học viện)
+
+1. Cấu trúc số hiệu (seri) của văn bằng, chứng chỉ
+Cấu trúc số hiệu (seri) ghi trên văn bằng, chứng chỉ bao gồm phần chữ và phần số để đảm bảo phân biệt được từng loại văn bằng, chứng chỉ của Học viện Công nghệ Bưu chính Viễn thông. Cụ thể, cấu trúc như sau: Y.PTITxxxx. Trong đó, Y là số hiệu bằng chữ dùng để nhận diện loại văn bằng, chứng chỉ; PTIT là số hiệu nhận diện văn bằng, chứng chỉ của Học viện Công nghệ Bưu chính Viễn thông; xxxxx là nhóm chữ số liên tục theo thứ tự số tự nhiên từ nhỏ đến lớn.
+
+2. Quy định cụ thể
+
+| TT | Loại văn bằng, chứng chỉ | Số hiệu | Số hiệu chữ | Số hiệu số | Ghi chú |
+|----|--------------------------|---------|--------------|-------------|---------|
+| I  | Văn bằng                 |         |             |             |         |
+|    | Bằng Tiến sĩ            | A.PTITxxxx | A.PTIT | 00001 -> n |         |
+|    | Bằng Thạc sĩ            | B.PTITxxxx | B.PTIT | 00001 -> n |         |
+|    | Bằng Đại học            | D.PTITxxxx | D.PTIT | 00001 -> n |         |
+| II | Chứng chỉ                |         |             |             |         |
+|    | Chứng chỉ theo các chương trình đào tạo, bồi dưỡng có cấp chứng chỉ do Nhà nước ban hành | CC.PTITxxxx | CC.PTIT | 00001 -> n |         |
+|    | Chứng chỉ theo các chương trình đào tạo, bồi dưỡng có cấp chứng chỉ do Học viện ban hành | DP.PTITxxxx | DP.PTIT | 00001 -> n |         |

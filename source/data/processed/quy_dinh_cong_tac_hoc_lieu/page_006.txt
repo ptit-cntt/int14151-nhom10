@@ -1,0 +1,28 @@
+```markdown
+| Chương | Điều | Nội dung |
+| --- | --- | --- |
+| 2. | 2.1. | Giới thiệu mục tiêu của môn học (gồm cả mô tả môn học, vị trí, yêu cầu) |
+| 2. | 2.2. | Phân bổ thời gian của môn học |
+| 2. | 2.3. | Nội dung của môn học, thể hiện các Phần (nếu có), Chương, Mục và tiểu mục. |
+| 2. | 2.4. | Tóm tắt nội dung của chương |
+| 2. | 2.5. | Hướng dẫn giảng dạy theo từng phần, chương, mục v.v..., gồm những vấn đề sau: |
+| 2. | 2.5a. | Những yêu cầu đạt được sau khi giảng: |
+| 2. | 2.5a. | - Những kiến thức cần có sau khi giảng |
+| 2. | 2.5a. | - Những kỹ năng cần đạt được |
+| 2. | 2.5a. | - Phương pháp tư duy |
+| 2. | 2.5a. | - Khả năng thực hành |
+| 2. | 2.5a. | - Kỹ thuật tính toán |
+| 2. | 2.5a. | - Một số yêu cầu khác v.v... |
+| 2. | 2.5b. | b. Phương pháp giảng |
+| 2. | 2.5c. | c. Hướng dẫn thảo luận |
+| 2. | 2.5d. | d. Hướng dẫn giải bài tập |
+| 2. | 2.5e. | e. Hướng dẫn sử dụng thiết bị giảng dạy |
+| 2. | 2.5f. | f. Thiết bị minh họa dùng trong quá trình giảng |
+| 2. | 2.5g. | g. Những vấn đề khó, dễ trùng lắp, cách tiếp cận khi giảng từng chương, mục v.v. |
+| 2. | 2.6. | Câu hỏi |
+| 2. | 2.6a. | a. Câu hỏi được trình bày theo từng phần, chương. Trong đó thiết kế các câu hỏi, đánh giá, kiểm tra nội dung kiến thức đã học và các câu hỏi theo tình huống, nâng cao trình độ. |
+| 2. | 2.6b. | b. Xây dựng đề cương trả lời cho các câu hỏi, nhất là các câu hỏi thảo luận ở trên lớp (đối với các câu hỏi này phải hướng dẫn một cách chi tiết). |
+| 2. | 3. | 3. Quy trình biên soạn, phương thức đăng ký biên soạn, ... thực hiện giống như biên soạn mới giáo trình, bài giảng. |
+| Điều 11. | Điều 11. | Sách bài tập |
+| Điều 11. | Điều 11. | Sách bài tập gồm có: |
+```

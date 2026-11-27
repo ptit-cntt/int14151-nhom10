@@ -1,0 +1,21 @@
+4. Số lượng tuyển sinh
+(Ghi rõ địa chỉ đào tạo; đối với mỗi mã trường trong tuyển sinh lập một bảng theo bảng dưới đây).
+| TT | Mã xét tuyển | Tên chương trình, ngành, nhóm ngành xét tuyển | Mã chương trình, ngành, nhóm ngành5 | Tên chương trình, ngành, nhóm ngành6 | Số lượng tuyển sinh | Phương thức tuyển sinh | Ghi chú |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. |  |  |  |  |  | - Phương thức 1 (Tổ hợp...) |  |
+| 2. |  |  |  |  |  | - Phương thức 2... |  |
+| 3. |  |  |  |  |  | - Phương thức 3... |  |
+| ... |  |  |  |  |  |  |  |
+5. Các thông tin cần thiết khác để thí sinh dự tuyển vào cơ sở đào tạo
+a. Các điều kiện phụ sử dụng trong xét tuyển
+b. Điểm cộng
+c. Tiêu chí phân bổ ngành, chương trình đào tạo (CSĐT tuyển sinh theo nhóm ngành)
+d. Các thông tin khác...
+6. Tổ chức tuyển sinh
+Thời gian dự kiến tuyển sinh các đợt trong năm, hình thức; các điều kiện xét tuyển, thi tuyển.
+7. Chính sách ưu tiên
+Xét tuyển thẳng; ưu tiên xét tuyển.
+8. Mức thu dịch vụ tuyển sinh (xét tuyển, thi tuyển)
+9. Cam kết của cơ sở đào tạo đối với thí sinh (Giải quyết khiếu nại, bảo vệ quyền lợi chính đáng của thí sinh trong những trường hợp rủi ro, trách nhiệm giải quyết việc thí sinh được chuyển đến hoặc chuyển đi do sai sót trong tuyển sinh)
+10. Các nội dung khác (không trái quy định hiện hành)
+11. Thông tin về tuyển sinh của 02 năm gần nhất

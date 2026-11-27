@@ -1,0 +1,15 @@
+```markdown
+BỘ THÔNG TIN VÀ TRUYỀN THÔNG
+HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG
+
+PLT
+
+TÊN TÁC GIẢ
+
+LOẠI HỌC LIỆU
+
+TÊN MÔN HỌC
+(Chú thích thêm nếu có)
+
+tháng/năm
+```

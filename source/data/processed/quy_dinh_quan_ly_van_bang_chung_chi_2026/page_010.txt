@@ -1,0 +1,30 @@
+```markdown
+# Điều 3
+
+### Khoản 1
+Các thông tin ghi trên văn bằng, chứng chỉ đã cấp gồm: số hiệu, số vào sổ gốc, ngày cấp; số định danh cá nhân (nếu có), họ và tên, ngày tháng năm sinh của người đã được cấp văn bằng, chứng chỉ;
+
+### Khoản 2
+a) Các thông tin về nội dung chỉnh sửa; lý do chỉnh sửa hoặc cấp lại, thu hồi, hủy bỏ;
+
+b) Số hiệu, số vào sổ gốc, ngày cấp văn bằng, chứng chỉ mới đối với trường hợp cấp lại;
+
+c) Số, ngày tháng năm ban hành quyết định chỉnh sửa, cấp lại, thu hồi, hủy bỏ;
+
+d) Chữ ký, ghi rõ họ tên của người nhận văn bằng, chứng chỉ được chỉnh sửa, cấp lại hoặc thu hồi, hủy bỏ (đối với cấp lại, chỉnh sửa văn bằng, chứng chỉ dưới dạng văn bằng, chứng chỉ giấy).
+
+### Khoản 3
+Sổ gốc và phụ lục sổ gốc cấp văn bằng, chứng chỉ phải được đánh số trang, đóng dấu giáp lai, không được tẩy xóa, bảo đảm quản lý chặt chẽ và lưu trữ vĩnh viễn.
+
+### Khoản 4
+Trường hợp sổ gốc hỏng, rách nát hoặc không có sổ gốc, Phòng Đào tạo có trách nhiệm lập danh mục tài liệu có đủ thông tin về cấp văn bằng, chứng chỉ, thông tin tốt nghiệp được sử dụng thay cho sổ gốc để phục vụ cho việc bảo đảm quyền lợi của người được cấp văn bằng, chứng chỉ. Danh mục phải có mô tả rõ số lượng tài liệu, quy cách, tình trạng của từng tài liệu và số người được cấp văn bằng, chứng chỉ của từng tài liệu.
+
+### Khoản 5
+Trường hợp cấp văn bằng, chứng chỉ số, Phòng Đào tạo lập sổ gốc và phụ lục sổ gốc cấp văn bằng, chứng chỉ dưới dạng văn bản số đồng thời in 01 bản dưới dạng giấy, ký đóng dấu trực tiếp để lưu trữ. Trường hợp thông tin trên cơ sở dữ liệu về văn bằng, chứng chỉ bị mất hoặc có sự cố thì Phòng Đào tạo phải tổ chức cập nhật lại dữ liệu từ sổ gốc dưới dạng giấy; trường hợp sổ gốc dạng giấy bị mất hoặc hỏng, cũ nát không sử dụng được thì phải in 01 bản dưới dạng giấy từ cơ sở dữ liệu về văn bằng, chứng chỉ, ký đóng dấu trực tiếp để lưu trữ và phải lập biên bản chi tiết về việc cập nhật cơ sở dữ liệu về văn bằng, chứng chỉ và sao lưu sổ gốc.
+
+### Khoản 6
+Khi cấp văn bằng, chứng chỉ giấy, các thông tin ghi trong sổ gốc và phụ lục sổ gốc cấp văn bằng, chứng chỉ quy định tại khoản 1, khoản 2 Điều này, Phòng Đào tạo chịu trách nhiệm cập nhật vào cơ sở dữ liệu về văn bằng, chứng chỉ ngay sau khi lập sổ và có biên bản kiểm tra, rà soát bảo đảm việc cập nhật được đầy đủ, chính xác. Biên bản kiểm tra, rà soát việc cập nhật cơ sở dữ liệu về văn bằng, chứng chỉ phải được đính kèm với sổ gốc cấp văn bằng, chứng chỉ. Dữ liệu văn bằng, chứng chỉ phải thường xuyên được sao lưu đầy đủ.
+
+### Khoản 7
+Mẫu sổ gốc văn bằng, chứng chỉ được quy định tại Phụ lục V, Phụ lục VI kèm theo Quy định này.
+```
