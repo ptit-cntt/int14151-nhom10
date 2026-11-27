@@ -19,7 +19,7 @@ import pandas as pd  # noqa: E402
 from eval_common import REPORTS_DIR, load_testset, logger, setup_logging  # noqa: E402
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch  # noqa: E402
 
-from app.config import get_settings, load_params  # noqa: E402
+from app.config import get_settings, header_titles, load_params  # noqa: E402
 from app.rag.chunking import split_documents  # noqa: E402
 from app.rag.loaders import load_directory  # noqa: E402
 
@@ -36,7 +36,8 @@ STOPWORDS = set(
 )
 plt.rcParams.update(
     {
-        "font.family": "DejaVu Sans",
+        # Đồng bộ phông với báo cáo (Times New Roman); DejaVu dự phòng khi máy không có
+        "font.family": ["Times New Roman", "DejaVu Serif"],
         "font.size": 10,
         "axes.spines.top": False,
         "axes.spines.right": False,
@@ -61,7 +62,12 @@ def figures_eda() -> dict:
     settings = get_settings()
     rag = load_params()["rag"]
     pages = load_directory(settings.raw_dir, settings.processed_dir)
-    chunks = split_documents(pages, rag["chunk_size"], rag["chunk_overlap"])
+    chunks = split_documents(
+        pages,
+        rag["chunk_size"],
+        rag["chunk_overlap"],
+        header_titles(rag.get("contextual_header", False)),
+    )
     page_frame = pd.DataFrame(
         [
             {
@@ -157,22 +163,33 @@ def figures_comparison() -> None:
     embedding_csv = REPORTS_DIR / "embedding_comparison.csv"
     if embedding_csv.exists():
         frame = pd.read_csv(embedding_csv)
-        metrics = ["hit@1", "hit@3", "hit@5", "mrr", "ndcg@5"]
-        fig, ax = plt.subplots(figsize=(10, 4.5))
-        width = 0.8 / len(frame)
-        for index, (_, row) in enumerate(frame.iterrows()):
-            positions = [m + index * width for m in range(len(metrics))]
-            ax.bar(
-                positions,
-                [row[m] for m in metrics],
-                width,
-                label=row["embedding"],
-                color=PALETTE[index % len(PALETTE)],
-            )
-        ax.set_xticks([m + width * (len(frame) - 1) / 2 for m in range(len(metrics))], metrics)
-        ax.set_ylim(0, 1)
-        ax.set_title("So sánh Embedding - chất lượng truy xuất")
-        ax.legend(ncol=len(frame), loc="upper center", bbox_to_anchor=(0.5, -0.1), frameon=False)
+        frame["base"] = frame["embedding"].str.split("+").str[0]
+        frame["header"] = frame["embedding"].str.contains(r"\+")
+        # Thứ tự mô hình theo MRR tốt nhất của mỗi mô hình
+        order = frame.groupby("base")["mrr"].max().sort_values(ascending=False).index.tolist()
+        metrics = [("hit@1", "Hit@1"), ("hit@5", "Hit@5"), ("mrr", "MRR")]
+        fig, axes = plt.subplots(1, len(metrics), figsize=(12, 4.4), sharey=True)
+        for ax, (metric, title) in zip(axes, metrics, strict=True):
+            positions = range(len(order))
+            for offset, (has_header, label, color) in enumerate(
+                [(False, "Chunk gốc", PALETTE[5]), (True, "Có contextual header", BRAND)]
+            ):
+                values = [
+                    frame[(frame["base"] == key) & (frame["header"] == has_header)][metric].max()
+                    for key in order
+                ]
+                bars = ax.bar(
+                    [p + (offset - 0.5) * 0.38 for p in positions],
+                    values,
+                    0.38,
+                    label=label,
+                    color=color,
+                )
+                ax.bar_label(bars, fmt="%.2f", fontsize=8, padding=2)
+            ax.set_xticks(list(positions), order, rotation=15)
+            ax.set_title(title)
+            ax.set_ylim(0, 1)
+        axes[0].legend(frameon=False, loc="upper right")
         save(fig, "cmp_embeddings")
 
     llm_csv = REPORTS_DIR / "llm_comparison.csv"
@@ -257,73 +274,110 @@ def _arrow(ax, start, end, text="", style="-|>", color="#1d2330"):
         )
 
 
+def _zone(ax, x, y, w, h, label, edge="#9aa3b5", face="#fafafa") -> None:
+    """Vùng nét đứt (máy chủ, cụm container) chứa các thành phần."""
+    ax.add_patch(
+        FancyBboxPatch(
+            (x, y),
+            w,
+            h,
+            boxstyle="round,pad=0.02",
+            facecolor=face,
+            edgecolor=edge,
+            linestyle="--",
+        )
+    )
+    ax.text(x + 0.15, y + h - 0.3, label, fontsize=9, color="#555")
+
+
 def figure_architecture() -> None:
-    fig, ax = plt.subplots(figsize=(12, 6.5))
+    fig, ax = plt.subplots(figsize=(12, 6.8))
     ax.set_xlim(0, 12)
-    ax.set_ylim(0, 7)
+    ax.set_ylim(0, 7.2)
     ax.axis("off")
-    _box(ax, 0.2, 5.6, 1.8, 0.8, "Người dùng\n(Trình duyệt)", "#fdecec")
+    # Hàng trên: phía Internet
+    _box(ax, 0.2, 5.9, 1.8, 0.8, "Người dùng\n(Trình duyệt)", "#fdecec")
     _box(
         ax,
-        2.8,
-        5.4,
+        2.7,
+        5.7,
         2.6,
         1.2,
         "Cloudflare Pages\nWeb tĩnh + Pages Function\n/api/* proxy",
         "#e8f0fb",
     )
-    _box(ax, 6.2, 5.6, 2.0, 0.8, "Nginx\nreverse proxy", "#f3f4f6")
-    _arrow(ax, (2.0, 6.0), (2.8, 6.0), "HTTPS")
-    _arrow(ax, (5.4, 6.0), (6.2, 6.0), "X-Origin-Auth")
-    ax.add_patch(
-        FancyBboxPatch(
-            (0.2, 0.3),
-            11.5,
-            4.6,
-            boxstyle="round,pad=0.02",
-            facecolor="#fafafa",
-            edgecolor="#9aa3b5",
-            linestyle="--",
-        )
-    )
-    ax.text(0.4, 4.6, "Docker Compose (máy chủ ứng dụng)", fontsize=9, color="#555")
+    _box(ax, 6.0, 5.9, 1.9, 0.8, "Nginx\nreverse proxy", "#f3f4f6")
+    _box(ax, 9.3, 5.8, 2.3, 1.0, "API mô hình bên ngoài\nOpenAI, Gemini", "#f3f4f6")
+    _arrow(ax, (2.0, 6.3), (2.7, 6.3), "HTTPS")
+    _arrow(ax, (5.3, 6.3), (6.0, 6.3), "có khóa")
+    # Máy chủ ứng dụng: Docker Compose + Ollama trên host (dùng GPU)
+    _zone(ax, 0.2, 0.2, 11.5, 4.9, "Máy chủ ứng dụng")
+    _zone(ax, 0.4, 0.4, 8.3, 4.2, "Docker Compose", edge="#6b7280", face="#ffffff")
+    _box(ax, 0.6, 2.7, 1.9, 1.2, "Corpus PDF/DOCX/TXT\n+ kết quả OCR", "#ffffff")
+    _box(ax, 3.0, 2.7, 2.2, 1.2, "ChromaDB\nvector store\n(cosine, HNSW)", "#e9f6ee")
     _box(
         ax,
-        6.0,
-        3.0,
-        2.4,
-        1.3,
+        5.8,
+        2.7,
+        2.6,
+        1.2,
         "API FastAPI\nLangChain RAG\n(chat, upload, feedback)",
         "#fdecec",
         bold=True,
     )
-    _arrow(ax, (7.2, 5.6), (7.2, 4.3))
-    _box(ax, 3.0, 3.0, 2.2, 1.3, "ChromaDB\nvector store\n(cosine, HNSW)", "#e9f6ee")
-    _arrow(ax, (6.0, 3.65), (5.2, 3.65), "top-k")
+    _box(ax, 0.6, 0.7, 1.9, 1.1, "Prometheus\n(metrics, alert)", "#e8f0fb")
+    _box(ax, 3.0, 0.7, 2.2, 1.1, "Grafana\ndashboard", "#e8f0fb")
+    _box(ax, 5.8, 0.7, 2.6, 1.1, "MLflow\ntracking + prompt registry", "#efe8f7")
     _box(
         ax,
-        9.2,
-        3.0,
-        2.3,
-        1.3,
+        9.1,
+        2.7,
+        2.4,
+        1.2,
         "Ollama (GPU)\nbge-m3, qwen3, llama3.1,\nmistral, qwen2.5vl",
         "#fff6e0",
     )
-    _arrow(ax, (8.4, 3.65), (9.2, 3.65), "embed/LLM")
-    _box(ax, 9.2, 1.0, 2.3, 1.2, "API ngoài\nOpenAI (ada-002, judge)\nGemini", "#f3f4f6")
-    _arrow(ax, (8.0, 3.0), (9.6, 2.2))
-    _box(ax, 0.5, 1.0, 2.0, 1.2, "Prometheus\n(metrics, alert)", "#e8f0fb")
-    _box(ax, 3.0, 1.0, 2.0, 1.2, "Grafana\ndashboard", "#e8f0fb")
-    _box(ax, 5.6, 1.0, 2.6, 1.2, "MLflow\ntracking + prompt registry", "#efe8f7")
-    _arrow(ax, (6.5, 3.0), (1.6, 2.2), "/metrics", style="<|-")
-    _arrow(ax, (2.5, 1.6), (3.0, 1.6))
-    _box(ax, 0.5, 3.0, 2.0, 1.3, "Corpus PDF/DOCX/TXT\n+ cache OCR", "#ffffff")
-    _arrow(ax, (2.5, 3.65), (3.0, 3.65), "ingest")
-    ax.set_title("Kiến trúc tổng thể hệ thống DocQA", fontsize=12, fontweight="bold")
+    _arrow(ax, (6.95, 5.9), (6.95, 3.9))
+    _arrow(ax, (2.5, 3.3), (3.0, 3.3), "ingest")
+    _arrow(ax, (5.8, 3.3), (5.2, 3.3), "top-k")
+    _arrow(ax, (8.4, 3.3), (9.1, 3.3), "embed/LLM")
+    _arrow(ax, (8.0, 3.9), (9.6, 5.8))
+    _arrow(ax, (6.3, 2.7), (2.0, 1.8), "/metrics", style="<|-")
+    _arrow(ax, (2.5, 1.25), (3.0, 1.25))
     save(fig, "architecture")
 
 
+def _production_labels() -> dict[str, str]:
+    """Tên mô hình/prompt đang chạy production, lấy từ cấu hình để sơ đồ luôn khớp."""
+    settings = get_settings()
+    params = load_params()
+    rag = params["rag"]
+    with open(settings.prompts_dir / f"{rag['prompt_name']}.yaml", encoding="utf-8") as handle:
+        import yaml
+
+        prompt = yaml.safe_load(handle)
+    return {
+        "embedding": params["embeddings"][rag["embedding"]]["model"],
+        "llm": params["llms"][rag["llm"]]["model"],
+        "prompt": prompt["aliases"]["production"],
+        "top_k": str(rag["top_k"]),
+    }
+
+
+def _flow_row(ax, labels, y, color, width=1.45, step=1.7, height=0.9, size=8.5):
+    """Một hàng các bước nối tiếp nhau, trả về toạ độ x bắt đầu của từng bước."""
+    positions = []
+    for index, label in enumerate(labels):
+        x = 0.1 + index * step
+        positions.append(x)
+        _box(ax, x, y, width, height, label, color, size=size)
+        if index:
+            _arrow(ax, (x - (step - width), y + height / 2), (x, y + height / 2))
+    return positions
+
+
 def figure_rag_pipeline() -> None:
+    labels = _production_labels()
     fig, ax = plt.subplots(figsize=(12, 3.8))
     ax.set_xlim(0, 12)
     ax.set_ylim(0, 4)
@@ -332,62 +386,69 @@ def figure_rag_pipeline() -> None:
         "Tài liệu\nPDF/DOCX/TXT",
         "OCR (VLM)\nnếu bản scan",
         "Làm sạch\nUnicode NFC",
-        "Chunking\ntheo Điều",
-        "Embedding\nBGE-M3",
+        "Chia đoạn theo\nChương / Điều",
+        "Contextual\nheader",
+        f"Embedding\n{labels['embedding']}",
         "ChromaDB",
     ]
     online = [
         "Câu hỏi",
-        "Embedding\ncâu hỏi",
-        "Truy xuất\ntop-k",
-        "Prompt v2\n(registry)",
-        "LLM\nQwen3",
-        "Trả lời +\ntrích dẫn [n]",
+        f"Embedding\n{labels['embedding']}",
+        f"Truy xuất\ntop-{labels['top_k']}",
+        f"Prompt {labels['prompt']}\n(alias production)",
+        f"LLM\n{labels['llm']}",
+        "Trả lời + nguồn\n(streaming)",
     ]
-    for row, (labels, y, color, title) in enumerate(
-        [(offline, 2.4, "#e8f0fb", "Offline: Ingest"), (online, 0.5, "#fdecec", "Online: Hỏi đáp")]
-    ):
-        ax.text(0.05, y + 1.05, title, fontsize=9, fontweight="bold")
-        for index, label in enumerate(labels):
-            x = 0.1 + index * 2.0
-            _box(ax, x, y, 1.7, 0.9, label, color, size=8.5)
-            if index:
-                _arrow(ax, (x - 0.3, y + 0.45), (x, y + 0.45))
-        del row
-    _arrow(ax, (10.95, 2.4), (4.95, 1.4), style="-|>", color=BRAND)
-    ax.set_title("Đường ống RAG của DocQA", fontsize=12, fontweight="bold")
+    ax.text(0.05, 3.45, "Nạp tài liệu (khi khởi tạo / tải lên)", fontsize=9, fontweight="bold")
+    top = _flow_row(ax, offline, 2.4, "#e8f0fb")
+    ax.text(0.05, 1.55, "Hỏi đáp (mỗi câu hỏi)", fontsize=9, fontweight="bold")
+    bottom = _flow_row(ax, online, 0.5, "#fdecec", width=1.65, step=1.98)
+    # ChromaDB cung cấp chunk cho bước truy xuất
+    _arrow(ax, (top[-1] + 0.7, 2.4), (bottom[2] + 1.1, 1.4), color=BRAND)
     save(fig, "rag_pipeline")
 
 
 def figure_llmops() -> None:
-    fig, ax = plt.subplots(figsize=(12, 3.2))
+    fig, ax = plt.subplots(figsize=(12, 4.6))
     ax.set_xlim(0, 12)
-    ax.set_ylim(0, 3)
+    ax.set_ylim(0, 4.6)
     ax.axis("off")
-    steps = [
+    ci_steps = [
         "Commit /\nPull Request",
-        "CI: ruff +\npytest",
-        "Ragas eval +\nquality gate",
-        "Build image\n(GHCR)",
-        "Deploy Pages\n+ API (CD)",
-        "Monitoring\nPrometheus/Grafana",
-        "Feedback &\ncải tiến prompt",
+        "Lint (ruff)\n+ pytest",
+        "Build image\nDocker (GHCR)",
+        "Deploy web (Pages)\n+ API (Compose)",
+        "Giám sát\nPrometheus/Grafana",
     ]
-    for index, label in enumerate(steps):
-        x = 0.1 + index * 1.7
-        _box(ax, x, 1.0, 1.45, 1.0, label, "#fdecec" if index in (2, 6) else "#e8f0fb", size=8.5)
-        if index:
-            _arrow(ax, (x - 0.25, 1.5), (x, 1.5))
-    _arrow(ax, (10.95, 1.0), (0.8, 1.0), style="-|>", color=BRAND)
+    eval_steps = [
+        "Đổi prompt / tham số /\nmã RAG, hoặc hằng đêm",
+        "Ragas trên\ntestset cố định",
+        "Quality gate\nso với ngưỡng",
+        "MLflow: lưu run,\nchuyển alias prompt",
+        "Phản hồi, cảnh báo\n-> testset/prompt mới",
+    ]
+    ax.text(0.05, 4.2, "CI/CD (mỗi lần push vào main)", fontsize=9, fontweight="bold")
+    top = _flow_row(ax, ci_steps, 3.0, "#e8f0fb", width=2.0, step=2.4, height=1.0)
+    ax.text(0.05, 2.2, "Đánh giá liên tục (workflow RAG evaluation)", fontsize=9, fontweight="bold")
+    bottom = _flow_row(ax, eval_steps, 1.0, "#fdecec", width=2.0, step=2.4, height=1.0)
+    # Giám sát vận hành sinh phản hồi -> quay lại vòng đánh giá
+    _arrow(ax, (top[-1] + 1.0, 3.0), (bottom[-1] + 1.0, 2.0), color=BRAND)
+    loop_y = 0.55
+    ax.plot(
+        [bottom[-1] + 1.0, bottom[-1] + 1.0, bottom[0] + 1.0],
+        [1.0, loop_y, loop_y],
+        color=BRAND,
+        linewidth=1.2,
+    )
+    _arrow(ax, (bottom[0] + 1.0, loop_y), (bottom[0] + 1.0, 1.0), color=BRAND)
     ax.text(
         6,
-        0.55,
-        "vòng lặp LLMOps: dữ liệu phản hồi -> testset/prompt mới -> đánh giá lại",
+        loop_y - 0.3,
+        "Vòng lặp cải tiến: phản hồi vận hành -> cập nhật testset/prompt -> đánh giá lại",
         ha="center",
         fontsize=8.5,
         color=BRAND,
     )
-    ax.set_title("Quy trình LLMOps / CI-CD", fontsize=12, fontweight="bold")
     save(fig, "llmops_flow")
 
 
