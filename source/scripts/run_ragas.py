@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 from datetime import datetime
 
@@ -20,11 +21,18 @@ from app.config import load_params
 
 
 def check_gate(summary: dict[str, float], thresholds: dict[str, float]) -> list[str]:
-    return [
-        f"{name}={summary[name]:.3f} < {minimum}"
-        for name, minimum in thresholds.items()
-        if summary.get(name, 0.0) < minimum
-    ]
+    """Danh sách chỉ số không đạt; NaN hoặc thiếu chỉ số cũng tính là không đạt.
+
+    So sánh NaN < ngưỡng luôn False, nếu không chặn thì judge lỗi (hết quota) vẫn PASS.
+    """
+    failures = []
+    for name, minimum in thresholds.items():
+        value = summary.get(name)
+        if value is None or math.isnan(value):
+            failures.append(f"{name}=NaN (judge không chấm được)")
+        elif value < minimum:
+            failures.append(f"{name}={value:.3f} < {minimum}")
+    return failures
 
 
 def main() -> None:

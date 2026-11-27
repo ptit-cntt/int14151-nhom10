@@ -108,6 +108,10 @@ def score_with_ragas(records: list[dict], judge_llm_key: str, judge_embedding_ke
         show_progress=True,
     )
     frame = result.to_pandas()
+    unscored = [name for name in RAGAS_METRIC_NAMES if frame[name].isna().all()]
+    if unscored:
+        # Thường do judge hết quota/429: dừng hẳn thay vì ghi kết quả NaN như thật
+        raise RuntimeError(f"Judge không chấm được chỉ số nào cho: {', '.join(unscored)}")
     for record, (_, row) in zip(usable, frame.iterrows(), strict=True):
         record["ragas"] = {name: _to_float(row.get(name)) for name in RAGAS_METRIC_NAMES}
     return frame
