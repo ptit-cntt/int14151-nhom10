@@ -44,18 +44,18 @@ llms:
   gemini-flash:
     provider: google
     model: gemini-2.5-flash
-  # LLM đã dùng sinh testset (và làm giám khảo Ragas ban đầu); không thuộc nhóm so sánh
+  # LLM dùng sinh testset + làm giám khảo Ragas; không nằm trong nhóm được so sánh
   gpt-judge:
     provider: openai
     model: gpt-4.1-mini
-  # Giám khảo Ragas hiện tại: khác họ với cả 4 ứng viên, chi phí thấp hơn gpt-4.1-mini
+  # Giám khảo dự phòng: khác họ với cả 4 ứng viên, chi phí thấp hơn gpt-4.1-mini
   deepseek-judge:
     provider: deepseek
     model: deepseek-flash
 
 evaluation:
   testset: data/eval/qa_testset.jsonl
-  judge_llm: deepseek-judge
+  judge_llm: gpt-judge
   # Các ứng viên trong thí nghiệm so sánh CLO1
   candidate_embeddings: [openai-ada-002, bge-m3, phobert, multilingual-e5]
   candidate_llms: [llama3.1-8b, mistral-7b, qwen3-8b, gemini-flash]
