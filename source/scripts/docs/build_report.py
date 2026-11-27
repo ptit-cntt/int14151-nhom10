@@ -565,10 +565,12 @@ class Report:
         self.h3("2.2.3. Thiết kế prompt")
         self.p(
             "Prompt được quản lý trong prompt registry có phiên bản (tệp YAML và MLflow Prompt "
-            "Registry, alias production/staging). Phiên bản v3 đang dùng quy định: chỉ trả lời "
-            "dựa trên các đoạn ngữ cảnh được đánh số; nếu không có thông tin thì trả lời đúng "
-            "một câu từ chối cố định; giữ nguyên con số, mốc thời gian; trích dẫn dạng [1], "
-            "[1][3] sau mỗi ý. Mỗi thay đổi prompt phải qua đánh giá Ragas trước khi chuyển alias."
+            f"Registry, alias production/staging). Phiên bản {self.gate['prompt_version']} đang "
+            "dùng quy định: chỉ trả lời dựa trên các đoạn ngữ cảnh được đánh số; nếu không có "
+            "thông tin thì trả lời đúng một câu từ chối cố định; câu đầu tiên trả lời thẳng vào "
+            "câu hỏi rồi mới liệt kê chi tiết; giữ nguyên con số, mốc thời gian; trích dẫn dạng "
+            "[1], [1][3] sau mỗi ý. Mỗi thay đổi prompt phải qua đánh giá Ragas trước khi chuyển "
+            "alias."
         )
 
         self.h2("2.3. Quy trình xử lý hệ thống")
@@ -942,12 +944,58 @@ class Report:
         )
 
     def llm_analysis(self, champion: dict) -> list[str]:
-        """Nhận xét kết quả LLM; viết dựa trên số liệu thực tế của lần chạy."""
-        return self.LLM_ANALYSIS_TEXT(self, champion)
+        """Nhận xét kết quả LLM, sinh từ số liệu của lần chạy (không ghi cứng con số)."""
+        rows = {r["llm"]: r for _, r in self.llm.iterrows()}
+        name = self.LLM_NAMES.get
 
-    @staticmethod
-    def LLM_ANALYSIS_TEXT(report, champion):  # noqa: N802 - được gán lại sau khi có kết quả
-        return []
+        def best(metric: str, highest: bool = True) -> dict:
+            pick = max if highest else min
+            return pick(rows.values(), key=lambda r: r[metric])
+
+        faithful = best("faithfulness")
+        relevant = best("answer_relevancy")
+        fastest = best("latency_p50_ms", highest=False)
+        texts = [
+            f"Về độ trung thực, {name(faithful['llm'])} dẫn đầu với faithfulness "
+            f"{fmt(faithful['faithfulness'])}: hầu hết nhận định trong câu trả lời đều suy ra "
+            "được từ ngữ cảnh truy xuất. Đây là tiêu chí quan trọng nhất với bài toán tra cứu "
+            "quy chế, vì một câu trả lời sai về điều kiện, mốc thời gian có thể gây hậu quả "
+            "cho người học."
+        ]
+        if relevant["llm"] != faithful["llm"]:
+            texts.append(
+                f"{name(relevant['llm'])} có answer relevancy cao nhất "
+                f"({fmt(relevant['answer_relevancy'])}) nhờ câu trả lời dài, diễn giải đầy đủ "
+                f"(trung bình {fmt_int(relevant['answer_chars_avg'])} ký tự), nhưng đổi lại "
+                f"faithfulness chỉ đạt {fmt(relevant['faithfulness'])} và tỉ lệ từ chối đúng "
+                f"câu hỏi ngoài phạm vi là {pct(float(relevant['refusal_accuracy']))}: mô hình "
+                "có xu hướng bổ sung kiến thức ngoài tài liệu."
+            )
+        over_refusers = [
+            r
+            for r in rows.values()
+            if r["false_refusal_rate"] >= 2 * champion["false_refusal_rate"]
+        ]
+        for r in over_refusers:
+            texts.append(
+                f"{name(r['llm'])} từ chối đúng các câu ngoài phạm vi nhưng lại từ chối nhầm "
+                f"{pct(float(r['false_refusal_rate']))} câu trong phạm vi, tức là bỏ sót thông "
+                "tin có trong ngữ cảnh - mô hình áp dụng quy tắc từ chối của prompt quá chặt."
+            )
+        texts.append(
+            f"Về tốc độ, {name(fastest['llm'])} có độ trễ trung vị thấp nhất "
+            f"({fmt(fastest['latency_p50_ms'] / 1000, 1)} giây). Các mô hình chạy cục bộ trên "
+            "GPU 12 GB đều đáp ứng ràng buộc p95 không quá 20 giây; "
+            "mô hình qua API phụ thuộc thêm vào mạng và giới hạn tần suất "
+            "gọi của nhà cung cấp."
+        )
+        texts.append(
+            "Tổng hợp theo điểm lựa chọn có trọng số đã nêu ở mục 2.2, "
+            f"{champion['display']} đạt điểm cao nhất ({fmt(champion['selection_score'])}) và "
+            "được chọn làm mô hình production. Ngoài chất lượng, mô hình chạy cục bộ nên không "
+            "phát sinh chi phí theo lượt gọi và dữ liệu câu hỏi không rời khỏi hạ tầng của nhóm."
+        )
+        return texts
 
     def ui_section(self) -> None:
         self.p(
@@ -1062,6 +1110,13 @@ class Report:
                     "Prompt v2 chưa quy định rõ",
                     "Prompt v3",
                     "Định dạng trích dẫn ổn định",
+                ],
+                [
+                    "Quality gate không đạt: answer relevancy 0,696 < 0,70",
+                    "Câu trả lời chỉ liệt kê, không nêu lại chủ thể câu hỏi",
+                    "Prompt v4: câu mở đầu trả lời thẳng câu hỏi (thử trên staging)",
+                    f"Answer relevancy lên {fmt(self.gate['summary']['answer_relevancy'])}, "
+                    "đạt gate, chuyển production",
                 ],
                 [
                     "Truy xuất nhầm trang bìa, nhầm văn bản",
