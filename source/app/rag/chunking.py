@@ -18,11 +18,26 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 _ARTICLE_HEADING = re.compile(r"^[\s#*]*(Điều\s+\d+[a-z]?)\s*[.:]?\s*\**\s*(.*)$", re.MULTILINE)
 _SEPARATORS = ["\nChương ", "\nĐiều ", "\n\n", "\n", ". ", " ", ""]
 _MAX_ARTICLE_CHARS = 120
+_STRUCTURAL_PREFIX = re.compile(r"^(Chương|Mục|Phần)\s+[\dIVXLC]+\b", re.IGNORECASE)
 
 
 def _format_article(match: re.Match[str]) -> str:
     title = match.group(2).strip(" *")
     return (f"{match.group(1)}. {title}" if title else match.group(1))[:_MAX_ARTICLE_CHARS]
+
+
+def _is_structural_line(line: str) -> bool:
+    """Dòng không phải nội dung của Điều: trống, tiêu đề Chương/Mục, dòng in hoa toàn bộ.
+
+    Trang thường mở đầu bằng "Chương III" + tên chương in hoa rồi mới tới "Điều 8"; các
+    dòng này thuộc Điều mới chứ không phải phần đuôi của Điều trang trước.
+    """
+    stripped = line.strip(" \t#*_")
+    if not stripped:
+        return True
+    if _STRUCTURAL_PREFIX.match(stripped):
+        return True
+    return not any(char.islower() for char in stripped)
 
 
 def _resolve_article(text: str, inherited: str | None) -> tuple[str | None, str | None]:
@@ -35,7 +50,9 @@ def _resolve_article(text: str, inherited: str | None) -> tuple[str | None, str 
     matches = list(_ARTICLE_HEADING.finditer(text))
     if not matches:
         return inherited, inherited
-    starts_with_heading = not text[: matches[0].start()].strip()
+    starts_with_heading = all(
+        _is_structural_line(line) for line in text[: matches[0].start()].splitlines()
+    )
     article = _format_article(matches[0]) if starts_with_heading else inherited
     return article or _format_article(matches[0]), _format_article(matches[-1])
 

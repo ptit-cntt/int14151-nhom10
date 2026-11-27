@@ -53,6 +53,29 @@ def test_split_documents_chunk_starting_mid_article_keeps_previous_article():
     assert chunks[-1].metadata["article"].startswith("Điều 16")
 
 
+def test_split_documents_chapter_title_before_heading_uses_new_article():
+    # Trang mở đầu bằng tiêu đề Chương rồi mới tới Điều mới: chunk thuộc Điều mới
+    pages = [
+        _page("Điều 7. Chuẩn đầu ra\nNội dung điều 7.", 1),
+        _page(
+            "**Chương III**\n\n**TỔ CHỨC ĐÀO TẠO**\n\n**Điều 8. Thời gian đào tạo**\n"
+            "Thời gian tối đa không vượt quá 02 lần.",
+            2,
+        ),
+    ]
+    chunks = split_documents(pages, 500, 0)
+    assert chunks[-1].metadata["article"] == "Điều 8. Thời gian đào tạo"
+
+
+def test_split_documents_uppercase_page_header_before_heading_uses_new_article():
+    pages = [
+        _page("Điều 2. Phạm vi\nNội dung điều 2.", 1),
+        _page("BỘ GIÁO DỤC VÀ ĐÀO TẠO\nĐiều 3. Đối tượng\nÁp dụng cho sinh viên.", 2),
+    ]
+    chunks = split_documents(pages, 500, 0)
+    assert chunks[-1].metadata["article"] == "Điều 3. Đối tượng"
+
+
 def test_split_documents_markdown_bold_heading_parsed():
     chunks = split_documents([_page("**Điều 9.** Học phí\nMức thu theo tín chỉ.")], 200, 0)
     assert chunks[0].metadata["article"] == "Điều 9. Học phí"
