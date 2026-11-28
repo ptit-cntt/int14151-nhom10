@@ -21,13 +21,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from report_data import (  # noqa: E402
     DOCS_DIR,
     PROJECT_TITLE,
-    REPO_DIR,
     TASKS,
     TEAM_NAME,
+    TEMPLATES_DIR,
     working_dates,
 )
 
-TEMPLATE = REPO_DIR / "Project_Work Breakdown Structure.xlsx"
+TEMPLATE = TEMPLATES_DIR / "Project_Work Breakdown Structure.xlsx"
 OUTPUT = DOCS_DIR / "Project_Work Breakdown Structure.xlsx"
 FONT_NAME = "Times New Roman"
 FIRST_TASK_ROW = 14

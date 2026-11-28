@@ -36,12 +36,12 @@ from report_data import (  # noqa: E402
     PLACE_DATE,
     PROJECT_TITLE,
     PROJECT_TITLE_LINES,
-    REPO_DIR,
     REPO_URL,
     SCREENSHOTS_DIR,
     SLIDES_FILE,
     SOURCE_URL,
     TEAM_NAME,
+    TEMPLATES_DIR,
     fmt,
     fmt_int,
     load_csv,
@@ -51,7 +51,7 @@ from report_data import (  # noqa: E402
     week_range,
 )
 
-COVER_TEMPLATE = REPO_DIR / "Project_Final Report_Bia.docx"
+COVER_TEMPLATE = TEMPLATES_DIR / "Project_Final Report_Bia.docx"
 OUTPUT = DOCS_DIR / "Project_Final Report.docx"
 TOC_PLACEHOLDER = "0"
 COVER_BLANK_LINES_KEPT = 3  # số dòng trống giữ lại trước "Hà Nội, tháng ..." để bìa vừa 1 trang

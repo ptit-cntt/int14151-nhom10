@@ -24,13 +24,13 @@ from report_data import (  # noqa: E402
     DOCS_DIR,
     MEMBERS,
     PROJECT_TITLE,
-    REPO_DIR,
     REPO_URL,
     TEAM_NAME,
+    TEMPLATES_DIR,
     week_range,
 )
 
-TEMPLATE = REPO_DIR / "Project_Action Plan.docx"
+TEMPLATE = TEMPLATES_DIR / "Project_Action Plan.docx"
 OUTPUT = DOCS_DIR / "Project_Action Plan.docx"
 CELL_SIZE = 12
 

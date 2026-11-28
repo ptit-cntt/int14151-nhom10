@@ -176,7 +176,8 @@ ra để chặn lỗi lặp. Giám khảo dự phòng `deepseek-judge` (DeepSeek
 ### Dựng tài liệu (báo cáo, Action Plan, WBS, slide)
 
 Yêu cầu ONLYOFFICE Desktop Editors (bộ chuyển đổi `x2t` xuất PDF) và Microsoft Edge (chụp
-màn hình); số liệu lấy trực tiếp từ `reports/`.
+màn hình); số liệu lấy trực tiếp từ `reports/`. Mẫu của môn học (bìa báo cáo, Action Plan,
+WBS) nằm sẵn trong `source/scripts/docs/templates/`.
 
 ```bash
 uv pip install --python .venv -r requirements-docs.txt

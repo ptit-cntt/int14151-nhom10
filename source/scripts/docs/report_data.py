@@ -15,6 +15,8 @@ REPORTS_DIR = SOURCE_DIR / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
 SCREENSHOTS_DIR = REPORTS_DIR / "screenshots"
 DOCS_DIR = REPO_DIR / "BaoCao"
+# Mẫu do môn học cung cấp (bìa, Action Plan, WBS): để trong repo để máy khác build được
+TEMPLATES_DIR = Path(__file__).resolve().parent / "templates"
 
 PROJECT_TITLE = "HỆ THỐNG TRỢ LÝ TỰ ĐỘNG TRẢ LỜI CÂU HỎI DỰA TRÊN TÀI LIỆU NỘI BỘ (DOCQA)"
 PROJECT_TITLE_LINES = (
