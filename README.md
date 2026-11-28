@@ -11,7 +11,7 @@ container hóa, CI/CD và giám sát.
 
 - Ứng dụng: https://docqa-nhom10.pages.dev
 - Mã nguồn: https://github.com/ptit-cntt/int14151-nhom10
-- Tài liệu (thư mục `docs/`): Báo cáo cuối khóa (.docx/.pdf), Action Plan, WBS (.xlsx),
+- Tài liệu (thư mục `BaoCao/`): Báo cáo cuối khóa (.docx/.pdf), Action Plan, WBS (.xlsx),
   slide trình bày `DocQA_Slides.pptx`/`.pdf`
 
 | Thành viên | Mã SV | Vai trò |
@@ -44,7 +44,7 @@ câu trả lời + trích dẫn [n].
 
 ```
 README.md
-docs/                       Báo cáo (.docx/.pdf), Action Plan, WBS, Slide (.pptx/.pdf)
+BaoCao/                     Báo cáo (.docx/.pdf), Action Plan, WBS, Slide (.pptx/.pdf)
 source/
   app/                      Mã nguồn API: rag/ (loaders, chunking, models, pipeline, prompts),
                             api/ (FastAPI, schemas, feedback), monitoring/ (Prometheus metrics)
@@ -181,7 +181,7 @@ màn hình); số liệu lấy trực tiếp từ `reports/`.
 ```bash
 uv pip install --python .venv -r requirements-docs.txt
 python scripts/docs/take_screenshots.py   # cần stack Docker đang chạy
-python scripts/docs/build_report.py       # docs/Project_Final Report.docx + .pdf (mục lục có số trang)
+python scripts/docs/build_report.py       # BaoCao/Project_Final Report.docx + .pdf (mục lục có số trang)
 python scripts/docs/build_action_plan.py
 python scripts/docs/build_wbs.py
 python scripts/docs/build_slides.py

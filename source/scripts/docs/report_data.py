@@ -14,7 +14,7 @@ REPO_DIR = SOURCE_DIR.parent
 REPORTS_DIR = SOURCE_DIR / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
 SCREENSHOTS_DIR = REPORTS_DIR / "screenshots"
-DOCS_DIR = REPO_DIR / "docs"
+DOCS_DIR = REPO_DIR / "BaoCao"
 
 PROJECT_TITLE = "HỆ THỐNG TRỢ LÝ TỰ ĐỘNG TRẢ LỜI CÂU HỎI DỰA TRÊN TÀI LIỆU NỘI BỘ (DOCQA)"
 PROJECT_TITLE_LINES = (
@@ -32,7 +32,7 @@ PLACE_DATE = "Hà Nội, tháng 11/2026"
 DEMO_URL = "https://docqa-nhom10.pages.dev"
 REPO_URL = "https://github.com/ptit-cntt/int14151-nhom10"
 SOURCE_URL = f"{REPO_URL}/tree/main/source"
-DOCS_URL = f"{REPO_URL}/tree/main/docs"
+DOCS_URL = f"{REPO_URL}/tree/main/BaoCao"
 SLIDES_FILE = "DocQA_Slides.pptx"
 
 

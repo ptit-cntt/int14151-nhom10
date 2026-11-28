@@ -781,7 +781,7 @@ def build() -> Deck:
         [
             f"Hệ thống: {DEMO_URL}",
             f"Mã nguồn: {REPO_URL}",
-            "Tài liệu, slide: thư mục docs trong repository",
+            "Tài liệu, slide: thư mục BaoCao trong repository",
             "Hướng dẫn chạy, triển khai: README.md",
         ],
         size=16,

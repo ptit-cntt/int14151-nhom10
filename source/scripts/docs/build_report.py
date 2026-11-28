@@ -1369,10 +1369,10 @@ class Report:
                 ["Hệ thống DocQA (web chatbot)", DEMO_URL],
                 ["Repository", REPO_URL],
                 ["Mã nguồn (thư mục source)", SOURCE_URL],
-                ["Báo cáo, kế hoạch, WBS, slide (thư mục docs)", DOCS_URL],
+                ["Báo cáo, kế hoạch, WBS, slide (thư mục BaoCao)", DOCS_URL],
                 [
                     "Slide trình bày",
-                    f"docs/{SLIDES_FILE} và docs/{SLIDES_FILE.replace('.pptx', '.pdf')}",
+                    f"BaoCao/{SLIDES_FILE} và BaoCao/{SLIDES_FILE.replace('.pptx', '.pdf')}",
                 ],
                 ["Hướng dẫn cài đặt, chạy, triển khai", "README.md tại thư mục gốc repository"],
             ],
